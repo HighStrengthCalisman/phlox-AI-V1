@@ -18,6 +18,9 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
     if (pathname === '/') return 'Home';
     if (pathname.startsWith('/explore')) return 'Explore';
     if (pathname.startsWith('/skills')) return 'Skills';
+    if (pathname.startsWith('/courses')) return 'Courses';
+    if (pathname.startsWith('/assignments')) return 'Assignments';
+    if (pathname.startsWith('/saved')) return 'Saved Items';
     if (pathname.startsWith('/templates')) return 'Templates';
     if (pathname.startsWith('/tournaments')) return 'Tournaments';
     if (pathname.startsWith('/profile')) return 'Profile';

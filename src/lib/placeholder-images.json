@@ -60,6 +60,26 @@
       "url": "https://picsum.photos/seed/305/600/400",
       "hint": "abstract lines"
     },
+    "course-06": {
+      "url": "https://picsum.photos/seed/306/600/400",
+      "hint": "generative art"
+    },
+    "course-07": {
+      "url": "https://picsum.photos/seed/307/600/400",
+      "hint": "text processing"
+    },
+    "course-08": {
+      "url": "https://picsum.photos/seed/308/600/400",
+      "hint": "computer vision"
+    },
+    "course-09": {
+      "url": "https://picsum.photos/seed/309/600/400",
+      "hint": "robot learning"
+    },
+    "course-10": {
+      "url": "https://picsum.photos/seed/310/600/400",
+      "hint": "language model"
+    },
     "course-11": {
       "url": "https://picsum.photos/seed/311/200/200",
       "hint": "abstract shape"
@@ -115,6 +135,10 @@
     "note-01": {
       "url": "https://picsum.photos/seed/501/1200/400",
       "hint": "brain illustration"
+    },
+    "note-vibecoding": {
+      "url": "https://picsum.photos/seed/502/600/300",
+      "hint": "abstract technology"
     }
   }
 }

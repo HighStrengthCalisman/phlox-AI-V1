@@ -17,6 +17,10 @@ import {
   Trophy,
   User as UserIcon,
   LogOut,
+  Book,
+  Briefcase,
+  Bookmark,
+  FileText,
 } from 'lucide-react';
 import { useAuth } from '@/lib/auth';
 import { auth } from '@/lib/firebase';
@@ -35,8 +39,12 @@ import { Button } from '../ui/button';
 const navItems = [
   { href: '/', label: 'Home', icon: Home },
   { href: '/explore', label: 'Explore', icon: Compass },
+  { href: '/courses', label: 'Courses', icon: Book },
+  { href: '/notes', label: 'Notes', icon: FileText },
   { href: '/templates', label: 'Templates', icon: LayoutTemplate },
   { href: '/tournaments', label: 'Tournaments', icon: Trophy },
+  { href: '/assignments', label: 'Assignments', icon: Briefcase },
+  { href: '/saved', label: 'Saved', icon: Bookmark },
 ];
 
 export function AppSidebar() {
