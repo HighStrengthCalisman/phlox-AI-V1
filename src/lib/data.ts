@@ -1,0 +1,124 @@
+import type { Template, Tournament, Skill, Course, Note } from './types';
+import placeholderImages from './placeholder-images.json';
+
+export const skills: Skill[] = [
+  { id: 'ml', name: 'Machine Learning', description: 'Teach machines to learn from data and make predictions.', gradient: 'from-blue-500 to-purple-600' },
+  { id: 'nlp', name: 'Natural Language Processing', description: 'Enable computers to understand and process human language.', gradient: 'from-green-400 to-blue-500' },
+  { id: 'cv', name: 'Computer Vision', description: 'Allow machines to interpret and understand the visual world.', gradient: 'from-yellow-400 to-orange-500' },
+  { id: 'ds', name: 'Data Science', description: 'Extract insights and knowledge from structured and unstructured data.', gradient: 'from-red-500 to-pink-500' },
+  { id: 'rl', name: 'Reinforcement Learning', description: 'Train agents to make sequences of decisions in an environment.', gradient: 'from-indigo-500 to-violet-600' },
+  { id: 'genai', name: 'Generative AI', description: 'Create new, original content, from text to images and music.', gradient: 'from-pink-500 to-rose-500' },
+];
+
+export const templates: Template[] = [
+  {
+    id: 'template-01',
+    name: 'AI Chatbot Prompt',
+    description: 'A comprehensive prompt template for building advanced customer service chatbots.',
+    price: 20,
+    imageUrl: placeholderImages.templates['template-01'].url,
+    imageHint: placeholderImages.templates['template-01'].hint,
+  },
+  {
+    id: 'template-02',
+    name: 'Image Recognition Model',
+    description: 'Pre-configured template for a high-accuracy image recognition model.',
+    price: 50,
+    imageUrl: placeholderImages.templates['template-02'].url,
+    imageHint: placeholderImages.templates['template-02'].hint,
+  },
+  {
+    id: 'template-03',
+    name: 'Sentiment Analysis API',
+    description: 'A template for deploying a real-time sentiment analysis API.',
+    price: 35,
+    imageUrl: placeholderImages.templates['template-03'].url,
+    imageHint: placeholderImages.templates['template-03'].hint,
+  },
+  {
+    id: 'template-04',
+    name: 'Generative Art Engine',
+    description: 'Create stunning visuals with this generative art engine template.',
+    price: 45,
+    imageUrl: placeholderImages.templates['template-04'].url,
+    imageHint: placeholderImages.templates['template-04'].hint,
+  },
+];
+
+export const tournaments: Tournament[] = [
+  {
+    id: 'tourney-01',
+    name: 'ML Prediction Challenge',
+    description: 'Compete to build the most accurate prediction model.',
+    prize: 1000,
+    skill: 'Machine Learning',
+    imageUrl: placeholderImages.tournaments['tourney-01'].url,
+    imageHint: placeholderImages.tournaments['tourney-01'].hint,
+  },
+  {
+    id: 'tourney-02',
+    name: 'NLP Hackathon',
+    description: 'Develop innovative solutions using natural language processing.',
+    prize: 1500,
+    skill: 'Natural Language Processing',
+    imageUrl: placeholderImages.tournaments['tourney-02'].url,
+    imageHint: placeholderImages.tournaments['tourney-02'].hint,
+  },
+  {
+    id: 'tourney-03',
+    name: 'CV Object Detection',
+    description: 'The ultimate object detection accuracy competition.',
+    prize: 1200,
+    skill: 'Computer Vision',
+    imageUrl: placeholderImages.tournaments['tourney-03'].url,
+    imageHint: placeholderImages.tournaments['tourney-03'].hint,
+  },
+  {
+    id: 'tourney-04',
+    name: 'GenAI Creative Contest',
+    description: 'Showcase your creativity with generative AI tools.',
+    prize: 2000,
+    skill: 'Generative AI',
+    imageUrl: placeholderImages.tournaments['tourney-04'].url,
+    imageHint: placeholderImages.tournaments['tourney-04'].hint,
+  },
+  {
+    id: 'tourney-05',
+    name: 'Data Science Showdown',
+    description: 'Solve complex data problems and present your findings.',
+    prize: 1800,
+    skill: 'Data Science',
+    imageUrl: placeholderImages.tournaments['tourney-05'].url,
+    imageHint: placeholderImages.tournaments['tourney-05'].hint,
+  },
+];
+
+export const courses: Course[] = [
+    { id: 'course-01', title: 'Intro to Neural Networks', skill: 'Machine Learning', type: 'horizontal', badge: 'Beginner' },
+    { id: 'course-02', title: 'Python for Data Science', skill: 'Data Science', type: 'horizontal', badge: 'Essentials' },
+    { id: 'course-03', title: 'Understanding Transformers', skill: 'Natural Language Processing', type: 'horizontal' },
+    { id: 'course-04', title: 'Computer Vision Fundamentals', skill: 'Computer Vision', type: 'horizontal', badge: 'Popular' },
+    { id: 'course-05', title: 'Q-Learning Explained', skill: 'Reinforcement Learning', type: 'horizontal' },
+    { id: 'course-06', title: 'GANs for Image Generation', skill: 'Generative AI', type: 'horizontal' },
+    { id: 'course-07', title: 'Advanced NLP with SpaCy', skill: 'Natural Language Processing', type: 'horizontal' },
+    { id: 'course-08', title: 'Object Detection with YOLO', skill: 'Computer Vision', type: 'horizontal' },
+    { id: 'course-09', title: 'Deep Reinforcement Learning', skill: 'Reinforcement Learning', type: 'horizontal' },
+    { id: 'course-10', title: 'Fine-tuning LLMs', skill: 'Generative AI', type: 'horizontal' },
+
+    { id: 'course-11', title: 'TensorFlow', skill: 'Machine Learning', type: 'circle' },
+    { id: 'course-12', title: 'PyTorch', skill: 'Machine Learning', type: 'circle' },
+    { id: 'course-13', title: 'Scikit-learn', skill: 'Data Science', type: 'circle' },
+    { id: 'course-14', title: 'Hugging Face', skill: 'Natural Language Processing', type: 'circle' },
+    { id: 'course-15', title: 'OpenCV', skill: 'Computer Vision', type: 'circle' },
+    { id: 'course-16', title: 'Pandas', skill: 'Data Science', type: 'circle' },
+];
+
+export const notes: Note[] = [
+  {
+    id: 'note-01',
+    title: 'The Unreasonable Effectiveness of Recurrent Neural Networks',
+    tags: ['NLP', 'Deep Learning', 'Architecture'],
+    price: 15,
+    content: 'The world of sequential data is vast and complex, and RNNs provide a powerful tool to navigate it. This note explores the fundamental architecture of RNNs, their applications in natural language processing, and the challenges they face, such as vanishing gradients. We will delve into variants like LSTMs and GRUs that were developed to overcome these limitations, providing a comprehensive overview for both beginners and practitioners.'
+  }
+];

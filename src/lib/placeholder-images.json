@@ -1,3 +1,120 @@
 {
-  "placeholderImages": []
+  "templates": {
+    "template-01": {
+      "url": "https://picsum.photos/seed/101/600/400",
+      "hint": "abstract code"
+    },
+    "template-02": {
+      "url": "https://picsum.photos/seed/102/600/400",
+      "hint": "futuristic technology"
+    },
+    "template-03": {
+      "url": "https://picsum.photos/seed/103/600/400",
+      "hint": "data graph"
+    },
+    "template-04": {
+      "url": "https://picsum.photos/seed/104/600/400",
+      "hint": "colorful abstract"
+    }
+  },
+  "tournaments": {
+    "tourney-01": {
+      "url": "https://picsum.photos/seed/201/600/400",
+      "hint": "digital brain"
+    },
+    "tourney-02": {
+      "url": "https://picsum.photos/seed/202/600/400",
+      "hint": "glowing text"
+    },
+    "tourney-03": {
+      "url": "https://picsum.photos/seed/203/600/400",
+      "hint": "robotic eye"
+    },
+    "tourney-04": {
+      "url": "https://picsum.photos/seed/204/600/400",
+      "hint": "ai art"
+    },
+    "tourney-05": {
+      "url": "https://picsum.photos/seed/205/600/400",
+      "hint": "data visualization"
+    }
+  },
+  "courses": {
+    "course-01": {
+      "url": "https://picsum.photos/seed/301/600/400",
+      "hint": "neural network"
+    },
+    "course-02": {
+      "url": "https://picsum.photos/seed/302/600/400",
+      "hint": "python code"
+    },
+    "course-03": {
+      "url": "https://picsum.photos/seed/303/600/400",
+      "hint": "data charts"
+    },
+    "course-04": {
+      "url": "https://picsum.photos/seed/304/600/400",
+      "hint": "robot hand"
+    },
+    "course-05": {
+      "url": "https://picsum.photos/seed/305/600/400",
+      "hint": "abstract lines"
+    },
+    "course-11": {
+      "url": "https://picsum.photos/seed/311/200/200",
+      "hint": "abstract shape"
+    },
+    "course-12": {
+      "url": "https://picsum.photos/seed/312/200/200",
+      "hint": "geometric pattern"
+    },
+    "course-13": {
+      "url": "https://picsum.photos/seed/313/200/200",
+      "hint": "tech lines"
+    },
+    "course-14": {
+      "url": "https://picsum.photos/seed/314/200/200",
+      "hint": "friendly robot"
+    },
+    "course-15": {
+      "url": "https://picsum.photos/seed/315/200/200",
+      "hint": "digital eye"
+    },
+    "course-16": {
+      "url": "https://picsum.photos/seed/316/200/200",
+      "hint": "animal illustration"
+    }
+  },
+  "skills": {
+    "ml": {
+      "url": "https://picsum.photos/seed/401/800/600",
+      "hint": "machine learning"
+    },
+    "nlp": {
+      "url": "https://picsum.photos/seed/402/800/600",
+      "hint": "text analysis"
+    },
+    "cv": {
+      "url": "https://picsum.photos/seed/403/800/600",
+      "hint": "image detection"
+    },
+    "ds": {
+      "url": "https://picsum.photos/seed/404/800/600",
+      "hint": "data analytics"
+    },
+    "rl": {
+      "url": "https://picsum.photos/seed/405/800/600",
+      "hint": "game strategy"
+    },
+    "genai": {
+      "url": "https://picsum.photos/seed/406/800/600",
+      "hint": "artificial intelligence"
+    }
+  },
+  "notes": {
+    "note-01": {
+      "url": "https://picsum.photos/seed/501/1200/400",
+      "hint": "brain illustration"
+    }
+  }
 }
