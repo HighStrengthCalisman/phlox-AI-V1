@@ -5,14 +5,10 @@ import { SidebarProvider } from '@/components/ui/sidebar';
 import { AppSidebar } from '@/components/layout/AppSidebar';
 import { Header } from '@/components/layout/Header';
 import { usePathname } from 'next/navigation';
-import { useAuth } from '@/lib/auth';
-import { useRouter } from 'next/navigation';
 import { AppBottomNav } from '@/components/layout/AppBottomNav';
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
-  const { user, loading } = useAuth();
-  const router = useRouter();
 
   const title = useMemo(() => {
     if (pathname === '/') return 'Home';
@@ -27,20 +23,6 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
     if (pathname.startsWith('/notes')) return 'Notes';
     return 'Aifluence';
   }, [pathname]);
-
-  React.useEffect(() => {
-    if (!loading && !user) {
-      router.replace('/login');
-    }
-  }, [user, loading, router]);
-
-  if (loading || !user) {
-    return (
-      <div className="flex h-screen w-full items-center justify-center bg-background">
-        <div className="h-16 w-16 animate-spin rounded-full border-4 border-primary border-t-transparent" />
-      </div>
-    );
-  }
 
   return (
     <SidebarProvider>

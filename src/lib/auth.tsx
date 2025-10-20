@@ -1,9 +1,7 @@
 'use client';
 
 import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
-import { onAuthStateChanged, User } from 'firebase/auth';
-import { auth, db } from './firebase';
-import { doc, onSnapshot } from 'firebase/firestore';
+import type { User } from 'firebase/auth';
 import type { UserProfile } from './types';
 
 interface AuthContextType {
@@ -18,37 +16,28 @@ const AuthContext = createContext<AuthContextType>({
   loading: true,
 });
 
+const mockUser = {
+  uid: 'mock-user-id',
+  email: 'test@example.com',
+  displayName: 'Aifluencer',
+  photoURL: null,
+} as User;
+
+const mockUserProfile = {
+    uid: 'mock-user-id',
+    email: 'test@example.com',
+    displayName: 'Aifluencer',
+    credits: 100,
+    purchasedNotes: [],
+    purchasedTemplates: [],
+    purchasedCourses: [],
+    selectedSkills: ['Machine Learning', 'Data Science', 'Generative AI'],
+};
+
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
-  const [user, setUser] = useState<User | null>(null);
-  const [userProfile, setUserProfile] = useState<UserProfile | null>(null);
-  const [loading, setLoading] = useState(true);
-
-  useEffect(() => {
-    const unsubscribeAuth = onAuthStateChanged(auth, (user) => {
-      setUser(user);
-      if (!user) {
-        setUserProfile(null);
-        setLoading(false);
-      }
-    });
-
-    return () => unsubscribeAuth();
-  }, []);
-
-  useEffect(() => {
-    if (user) {
-      const userDocRef = doc(db, 'credits', user.uid);
-      const unsubscribeFirestore = onSnapshot(userDocRef, (doc) => {
-        if (doc.exists()) {
-          setUserProfile(doc.data() as UserProfile);
-        } else {
-          setUserProfile(null);
-        }
-        setLoading(false);
-      });
-      return () => unsubscribeFirestore();
-    }
-  }, [user]);
+  const [user, setUser] = useState<User | null>(mockUser);
+  const [userProfile, setUserProfile] = useState<UserProfile | null>(mockUserProfile);
+  const [loading, setLoading] = useState(false);
 
   return (
     <AuthContext.Provider value={{ user, userProfile, loading }}>
