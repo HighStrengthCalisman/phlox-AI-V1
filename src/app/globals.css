@@ -80,11 +80,6 @@
   }
   body {
     @apply bg-transparent text-foreground;
-    background-image: url('/background.svg');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    background-attachment: fixed;
   }
 }
 
