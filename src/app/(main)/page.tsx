@@ -39,10 +39,9 @@ export default function HomePage() {
         <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
         <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
         <div className="relative">
-          <div className="absolute -inset-0.5 rounded-lg bg-gradient-to-r from-black via-primary to-black opacity-75 blur"></div>
           <Button
             variant="outline"
-            className="relative w-full justify-start text-muted-foreground bg-background border-primary/30 hover:border-primary/60 transition-colors"
+            className="search-gradient relative w-full justify-start border-0 text-white"
             onClick={() => setIsSearchOpen(true)}
           >
             <Search className="mr-2 h-4 w-4" />

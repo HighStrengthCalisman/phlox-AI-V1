@@ -88,4 +88,8 @@
     @apply bg-gradient-to-b from-[#F7F7F7] via-[#1F0385] to-[#1F0385] text-transparent bg-clip-text;
     background-image: linear-gradient(to bottom, #F7F7F7 0%, #1F0385 88%);
   }
+
+  .search-gradient {
+    background-image: linear-gradient(to right, #151414 43%, #1F0385 100%);
+  }
 }
