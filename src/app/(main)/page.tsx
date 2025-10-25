@@ -102,7 +102,7 @@ export default function HomePage() {
       )}
 
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline icon-gradient">Beginner Friendly</h2>
+        <h2 className="text-3xl font-headline icon-gradient">Beginner Friendly</h2>
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
             {quickStartCourses.map((course) => (
