@@ -97,7 +97,7 @@
   }
 
   .pill-gradient {
-    background-image: radial-gradient(circle, hsl(var(--accent)) 0%, hsl(var(--primary)) 100%);
+    background-image: radial-gradient(circle, #FFFFFF 8%, #1F04BC 100%);
   }
 
   /* Visually hidden but accessible to screen readers */
