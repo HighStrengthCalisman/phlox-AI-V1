@@ -5,7 +5,7 @@ import { useAuth } from '@/lib/auth';
 import { SkillSelector } from '@/components/dashboard/SkillSelector';
 import { SearchOverlay } from '@/components/home/SearchOverlay';
 import { Button } from '@/components/ui/button';
-import { Search, LogOut, User as UserIcon } from 'lucide-react';
+import { Search, LogOut, User as UserIcon, Heart, UserCheck, ListOrdered } from 'lucide-react';
 import {
   Carousel,
   CarouselContent,
@@ -58,7 +58,7 @@ export default function HomePage() {
     <div className="container mx-auto space-y-12">
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
-      <div className="space-y-2">
+      <div className="space-y-4">
         <div className="flex justify-between items-center">
             <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
             {user && userProfile && (
@@ -103,6 +103,17 @@ export default function HomePage() {
 
       <section className="space-y-6">
         <h2 className="text-3xl font-headline icon-gradient">Beginner Friendly</h2>
+        <div className="flex items-center gap-2">
+            <Button size="sm" className="pill-gradient rounded-full border border-primary/50 text-white font-semibold">
+                <Heart className="mr-2 h-4 w-4" /> Most Trending
+            </Button>
+            <Button size="sm" className="pill-gradient rounded-full border border-primary/50 text-white font-semibold">
+                <UserCheck className="mr-2 h-4 w-4" /> Following
+            </Button>
+            <Button size="sm" className="pill-gradient rounded-full border border-primary/50 text-white font-semibold">
+                <ListOrdered className="mr-2 h-4 w-4" /> Newest
+            </Button>
+        </div>
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
             {quickStartCourses.map((course) => (

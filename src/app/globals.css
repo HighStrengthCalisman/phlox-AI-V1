@@ -96,6 +96,10 @@
     background-image: linear-gradient(to right, #000000 55%, #210099 100%);
   }
 
+  .pill-gradient {
+    background-image: radial-gradient(circle, hsl(var(--accent) / 0.6) 0%, hsl(var(--primary)) 100%);
+  }
+
   /* Visually hidden but accessible to screen readers */
   .sr-only {
     position: absolute;
