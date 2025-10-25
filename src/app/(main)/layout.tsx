@@ -24,9 +24,8 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
   }, [pathname]);
 
   return (
-    <SidebarProvider>
       <div className="flex min-h-screen w-full">
-        <div className="flex flex-1 flex-col">
+        <div className="flex flex-1 flex-col bg-transparent">
           <Header title={title} />
           <main className="flex-1 overflow-y-auto p-4 pb-24 md:p-6 md:pb-8 lg:p-8">
             {children}
@@ -36,6 +35,5 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
           <AppBottomNav />
         </div>
       </div>
-    </SidebarProvider>
   );
 }
