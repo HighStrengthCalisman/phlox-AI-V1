@@ -104,13 +104,13 @@ export default function HomePage() {
       <section className="space-y-6">
         <h2 className="text-3xl font-headline icon-gradient">Beginner Friendly</h2>
         <div className="flex items-center gap-2">
-            <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
+            <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
                 <Heart className="mr-2 h-4 w-4" /> Most Trending
             </Button>
-            <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
+            <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
                 <UserCheck className="mr-2 h-4 w-4" /> Following
             </Button>
-            <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
+            <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold">
                 <ListOrdered className="mr-2 h-4 w-4" /> Newest
             </Button>
         </div>
