@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import { useAuth } from '@/lib/auth';
 import { SkillSelector } from '@/components/dashboard/SkillSelector';
-import { AiJourneySection } from '@/components/home/AiJourneySection';
 import { SearchOverlay } from '@/components/home/SearchOverlay';
 import { Button } from '@/components/ui/button';
 import { Search, LogOut, User as UserIcon } from 'lucide-react';
@@ -15,7 +14,6 @@ import {
 import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
 import { courses } from '@/lib/data';
-import { cn } from '@/lib/utils';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -99,9 +97,7 @@ export default function HomePage() {
         </div>
       </div>
 
-      {skillsSelected ? (
-        <AiJourneySection skills={userProfile?.selectedSkills || []} />
-      ) : (
+      {!skillsSelected && (
         <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />
       )}
 
