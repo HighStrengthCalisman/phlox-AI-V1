@@ -41,7 +41,7 @@ export default function HomePage() {
         <div className="relative">
           <Button
             variant="outline"
-            className="search-gradient relative w-full justify-start border-0 text-white"
+            className="search-gradient relative w-full justify-start text-white border border-primary"
             onClick={() => setIsSearchOpen(true)}
           >
             <Search className="mr-2 h-4 w-4" />
