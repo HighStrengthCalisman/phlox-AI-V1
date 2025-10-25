@@ -6,7 +6,7 @@ import { SkillSelector } from '@/components/dashboard/SkillSelector';
 import { AiJourneySection } from '@/components/home/AiJourneySection';
 import { SearchOverlay } from '@/components/home/SearchOverlay';
 import { Button } from '@/components/ui/button';
-import { Search } from 'lucide-react';
+import { Search, LogOut, User as UserIcon } from 'lucide-react';
 import {
   Carousel,
   CarouselContent,
@@ -16,17 +16,42 @@ import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
 import { courses } from '@/lib/data';
 import { cn } from '@/lib/utils';
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu';
+import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
+import { useRouter } from 'next/navigation';
+import { auth } from '@/lib/firebase';
+import { signOut } from 'firebase/auth';
 
 export default function HomePage() {
-  const { userProfile } = useAuth();
+  const { user, userProfile } = useAuth();
   const [skillsSelected, setSkillsSelected] = useState(false);
   const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const router = useRouter();
 
   useEffect(() => {
     if (userProfile?.selectedSkills && userProfile.selectedSkills.length >= 3) {
       setSkillsSelected(true);
     }
   }, [userProfile]);
+  
+  const handleLogout = async () => {
+    await signOut(auth);
+    router.push('/login');
+  };
+
+  const getInitials = (name: string | null | undefined) => {
+    if (!name) return 'AI';
+    const names = name.split(' ');
+    if (names.length > 1) {
+      return names[0][0] + names[names.length - 1][0];
+    }
+    return name.slice(0, 2);
+  };
 
   const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 5);
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
@@ -35,10 +60,34 @@ export default function HomePage() {
     <div className="container mx-auto space-y-12">
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
-      <div className="space-y-4">
-        <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
-        <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
-        <div className="relative">
+      <div className="space-y-2">
+        <div className="flex justify-between items-center">
+            <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+            {user && userProfile && (
+                <DropdownMenu>
+                    <DropdownMenuTrigger asChild>
+                        <Button variant="ghost" className="relative h-10 w-10 rounded-full">
+                            <Avatar className="h-10 w-10">
+                                <AvatarImage src={user.photoURL ?? undefined} alt={userProfile.displayName ?? 'User'} />
+                                <AvatarFallback>{getInitials(userProfile.displayName)}</AvatarFallback>
+                            </Avatar>
+                        </Button>
+                    </DropdownMenuTrigger>
+                    <DropdownMenuContent className="w-56" align="end" forceMount>
+                        <DropdownMenuItem onClick={() => router.push('/profile')}>
+                            <UserIcon className="mr-2 h-4 w-4" />
+                            <span>View Profile</span>
+                        </DropdownMenuItem>
+                        <DropdownMenuItem onClick={handleLogout}>
+                            <LogOut className="mr-2 h-4 w-4" />
+                            <span>Sign Out</span>
+                        </DropdownMenuItem>
+                    </DropdownMenuContent>
+                </DropdownMenu>
+            )}
+        </div>
+        <p className="text-white">Let's start your AI journey today. What will you learn?</p>
+        <div className="relative pt-2">
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
