@@ -15,6 +15,7 @@ import {
 import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
 import { courses } from '@/lib/data';
+import { cn } from '@/lib/utils';
 
 export default function HomePage() {
   const { userProfile } = useAuth();
@@ -37,10 +38,17 @@ export default function HomePage() {
       <div className="space-y-4">
         <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
         <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
-        <Button variant="outline" className="w-full justify-start text-muted-foreground md:w-auto" onClick={() => setIsSearchOpen(true)}>
-          <Search className="mr-2 h-4 w-4" />
-          Search courses, templates, and more...
-        </Button>
+        <div className="relative w-full md:w-auto">
+          <div className="absolute inset-0 bg-gradient-to-r from-black to-primary/50 rounded-full blur-sm"></div>
+          <Button
+            variant="outline"
+            className="relative w-full justify-start text-muted-foreground md:w-auto bg-background border-primary/30 hover:border-primary/60 transition-colors"
+            onClick={() => setIsSearchOpen(true)}
+          >
+            <Search className="mr-2 h-4 w-4" />
+            Search courses, templates, and more...
+          </Button>
+        </div>
       </div>
 
       {skillsSelected ? (
