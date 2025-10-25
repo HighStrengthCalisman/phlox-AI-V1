@@ -21,7 +21,7 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@700&family=Inter:wght@400;500;600;700&family=Kaisei+Tokumin:wght@400;700;800&family=Lobster&display=swap" rel="stylesheet" />
       </head>
       <body className="font-body antialiased bg-transparent">
-        <div className="absolute inset-0 -z-10 h-full w-full bg-[url(/background.svg)] bg-cover bg-center bg-no-repeat"></div>
+        <div className="fixed inset-0 -z-10 h-full w-full bg-[url(/background.svg)] bg-cover bg-center bg-no-repeat"></div>
         <AuthProvider>
           {children}
           <Toaster />

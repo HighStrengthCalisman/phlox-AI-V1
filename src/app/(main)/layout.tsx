@@ -1,7 +1,6 @@
 'use client';
 
 import React, { useMemo } from 'react';
-import { SidebarProvider } from '@/components/ui/sidebar';
 import { Header } from '@/components/layout/Header';
 import { usePathname } from 'next/navigation';
 import { AppBottomNav } from '@/components/layout/AppBottomNav';
@@ -24,16 +23,12 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
   }, [pathname]);
 
   return (
-      <div className="flex min-h-screen w-full">
-        <div className="flex flex-1 flex-col bg-transparent">
-          <Header title={title} />
-          <main className="flex-1 overflow-y-auto p-4 pb-24 md:p-6 md:pb-8 lg:p-8">
-            {children}
-          </main>
-        </div>
-        <div>
-          <AppBottomNav />
-        </div>
+      <div className="flex min-h-screen w-full flex-col bg-transparent">
+        <Header title={title} />
+        <main className="flex-1 overflow-y-auto p-4 pb-24 md:p-6 md:pb-8 lg:p-8">
+          {children}
+        </main>
+        <AppBottomNav />
       </div>
   );
 }

@@ -27,7 +27,7 @@ export default function AuthLayout({
   }
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center p-4">
+    <main className="flex min-h-screen flex-col items-center justify-center bg-transparent p-4">
       {children}
     </main>
   );
