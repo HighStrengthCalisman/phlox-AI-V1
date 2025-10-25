@@ -17,7 +17,7 @@ export function AppBottomNav() {
   const router = useRouter();
 
   return (
-    <nav className="fixed bottom-0 left-0 right-0 z-20 border-t bg-background/80 backdrop-blur-sm">
+    <nav className="fixed bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-transparent backdrop-blur-sm">
       <div className="mx-auto grid h-16 max-w-md grid-cols-5 items-center px-2">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
