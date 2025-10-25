@@ -11,7 +11,7 @@ export function Logo({ className, iconOnly = false }: LogoProps) {
     <div className={cn("flex items-center gap-2", className)}>
       <BotMessageSquare className="h-8 w-8 text-primary" />
       {!iconOnly && (
-        <span className="text-2xl font-wordmark text-white">
+        <span className="text-2xl font-wordmark text-white icon-gradient">
           Aifluence
         </span>
       )}
