@@ -85,6 +85,7 @@
 
 @layer components {
   .icon-gradient {
-    @apply bg-gradient-to-b from-white to-[#7009E3] text-transparent bg-clip-text;
+    @apply bg-gradient-to-b from-[#F7F7F7] via-[#1F0385] to-[#1F0385] text-transparent bg-clip-text;
+    background-image: linear-gradient(to bottom, #F7F7F7 0%, #1F0385 88%);
   }
 }
