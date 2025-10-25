@@ -35,7 +35,7 @@ export default function HomePage() {
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
       <div className="space-y-4">
-        <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+        <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
         <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
         <Button variant="outline" className="w-full justify-start text-muted-foreground md:w-auto" onClick={() => setIsSearchOpen(true)}>
           <Search className="mr-2 h-4 w-4" />
@@ -50,7 +50,7 @@ export default function HomePage() {
       )}
 
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline">Quick start with basics</h2>
+        <h2 className="text-2xl font-headline icon-gradient">Quick start with basics</h2>
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
             {quickStartCourses.map((course) => (
@@ -63,7 +63,7 @@ export default function HomePage() {
       </section>
 
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline">A.I software to learn in 2025</h2>
+        <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
         <Carousel opts={{ align: 'start' }} className="w-full">
           <CarouselContent>
             {softwareCourses.map((course) => (
