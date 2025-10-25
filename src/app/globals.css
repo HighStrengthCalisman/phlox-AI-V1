@@ -79,7 +79,7 @@
     @apply border-border;
   }
   body {
-    @apply text-foreground;
+    @apply bg-transparent text-foreground;
     background-image: url('/background.svg');
     background-size: cover;
     background-position: center;
