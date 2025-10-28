@@ -11,7 +11,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['"Abhaya Libre"', 'serif'],
+        headline: ['"Kaisei Tokumin"', 'serif'],
         wordmark: ['Lobster', 'sans-serif'],
         code: ['monospace'],
       },
