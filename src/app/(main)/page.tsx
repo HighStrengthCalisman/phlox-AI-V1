@@ -58,7 +58,7 @@ export default function HomePage() {
     <div className="container mx-auto space-y-12">
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
-      <div className="space-y-4">
+      <div className="space-y-4 pt-4">
         <div className="flex justify-between items-center">
             <h1 className="text-4xl font-bold tracking-tight md:text-5xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
             {user && userProfile && (
