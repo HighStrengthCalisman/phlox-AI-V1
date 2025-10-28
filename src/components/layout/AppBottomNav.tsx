@@ -1,11 +1,11 @@
 'use client';
 
 import { usePathname, useRouter } from 'next/navigation';
-import { Home, Compass, LayoutTemplate, Trophy, User } from 'lucide-react';
+import { Home, Compass, LayoutTemplate, Trophy, User, FileText } from 'lucide-react';
 import { cn } from '@/lib/utils';
 
 const navItems = [
-  { href: '/', label: 'Notes', icon: Home },
+  { href: '/', label: 'Notes', icon: FileText },
   { href: '/explore', label: 'Explore', icon: Compass },
   { href: '/templates', label: 'Templates', icon: LayoutTemplate },
   { href: '/tournaments', label: 'Tournaments', icon: Trophy },
@@ -13,7 +13,7 @@ const navItems = [
 ];
 
 const GradientIcon = ({ icon: Icon, isActive }: { icon: React.ElementType, isActive: boolean }) => {
-  const id = `icon-gradient-${Math.random().toString(36).substring(7)}`;
+  const id = `icon-gradient-${Icon.displayName || Math.random().toString(36).substring(7)}`;
   return (
     <svg
       width="28"
@@ -44,7 +44,7 @@ export function AppBottomNav() {
     <nav className="fixed bottom-0 left-0 right-0 z-20 border-t border-white/10 bg-black">
       <div className="mx-auto grid h-16 max-w-md grid-cols-5 items-center px-2">
         {navItems.map((item) => {
-          const isActive = pathname.startsWith(item.href) && (item.href !== '/' || pathname === '/');
+          const isActive = pathname === item.href;
           const Icon = item.icon;
           return (
             <button
@@ -52,17 +52,7 @@ export function AppBottomNav() {
               onClick={() => router.push(item.href)}
               className="flex flex-col items-center justify-center gap-1 text-xs text-muted-foreground transition-colors hover:text-foreground"
             >
-                {isActive ? (
-                  <GradientIcon icon={Icon} isActive={isActive} />
-                ) : (
-                  <Icon
-                    className={cn(
-                      'h-7 w-7',
-                      'text-muted-foreground'
-                    )}
-                    strokeWidth={2}
-                  />
-                )}
+              <GradientIcon icon={Icon} isActive={isActive} />
             </button>
           );
         })}
