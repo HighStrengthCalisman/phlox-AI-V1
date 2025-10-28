@@ -105,15 +105,15 @@ export default function HomePage() {
 
       <section className="space-y-4">
         <div className='space-y-2'>
-            <h2 className="text-4xl font-headline icon-gradient">Beginner Friendly</h2>
+            <h2 className="text-2xl font-headline icon-gradient">Beginner Friendly</h2>
             <div className="flex items-center gap-2">
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
                     <Heart className="mr-2 h-4 w-4" /> Most Trending
                 </Button>
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
                     <UserCheck className="mr-2 h-4 w-4" /> Following
                 </Button>
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
                     <ListOrdered className="mr-2 h-4 w-4" /> Newest
                 </Button>
             </div>
