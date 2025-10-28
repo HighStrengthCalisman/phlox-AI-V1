@@ -60,7 +60,7 @@ export default function HomePage() {
       
       <div className="space-y-4">
         <div className="flex justify-between items-center">
-            <h1 className="text-3xl font-bold tracking-tight md:text-4xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+            <h1 className="text-4xl font-bold tracking-tight md:text-5xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
             {user && userProfile && (
                 <DropdownMenu>
                     <DropdownMenuTrigger asChild>
@@ -84,7 +84,7 @@ export default function HomePage() {
                 </DropdownMenu>
             )}
         </div>
-        <p className="text-white">Let's start your AI journey today. What will you learn?</p>
+        <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
         <div className="relative pt-2">
           <Button
             variant="outline"
@@ -101,17 +101,17 @@ export default function HomePage() {
         <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />
       )}
 
-      <section className="space-y-6">
-        <div className='space-y-4'>
-            <h2 className="text-3xl font-headline icon-gradient">Beginner Friendly</h2>
+      <section className="space-y-4">
+        <div className='space-y-2'>
+            <h2 className="text-4xl font-headline icon-gradient">Beginner Friendly</h2>
             <div className="flex items-center gap-2">
-                <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
                     <Heart className="mr-2 h-4 w-4" /> Most Trending
                 </Button>
-                <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
                     <UserCheck className="mr-2 h-4 w-4" /> Following
                 </Button>
-                <Button size="sm" className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
+                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-8">
                     <ListOrdered className="mr-2 h-4 w-4" /> Newest
                 </Button>
             </div>
