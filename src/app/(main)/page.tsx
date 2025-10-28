@@ -58,7 +58,7 @@ export default function HomePage() {
     <div className="container mx-auto space-y-12">
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
-      <div className="space-y-4 pt-2">
+      <div className="space-y-4 pt-8">
         <div className="flex justify-between items-start">
             <div>
                 <h1 className="text-4xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
@@ -87,7 +87,7 @@ export default function HomePage() {
                 </DropdownMenu>
             )}
         </div>
-        <div className="relative pt-2">
+        <div className="relative pt-4">
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
@@ -103,7 +103,7 @@ export default function HomePage() {
         <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />
       )}
 
-      <section className="space-y-2">
+      <section className="space-y-4">
         <div className='space-y-2'>
             <h2 className="text-4xl font-headline icon-gradient">Beginner Friendly</h2>
             <div className="flex items-center gap-2">
