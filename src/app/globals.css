@@ -87,10 +87,6 @@
   .icon-gradient {
     @apply bg-gradient-to-b from-white to-primary text-transparent bg-clip-text;
   }
-  
-  .icon-gradient-nav {
-    @apply bg-gradient-to-b from-white to-primary;
-  }
 
   .background-gradient {
     @apply bg-gradient-to-b from-white to-primary;
