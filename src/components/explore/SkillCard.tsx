@@ -17,7 +17,7 @@ export function SkillCard({ skill }: SkillCardProps) {
       onClick={() => router.push(`/skills/${skill.id}`)}
       className={cn(
         'group aspect-[16/9] cursor-pointer overflow-hidden rounded-xl p-4 text-white transition-all hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center',
-        skill.color
+        skill.gradient
       )}
     >
       <h3 className="text-base font-bold text-center">{skill.name}</h3>
