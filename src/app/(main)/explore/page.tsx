@@ -6,9 +6,11 @@ import { skills } from '@/lib/data';
 import { Search } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
+import { SearchOverlay } from '@/components/home/SearchOverlay';
 
 export default function ExplorePage() {
   const [searchQuery, setSearchQuery] = useState('');
+  const [isSearchOpen, setIsSearchOpen] = useState(false);
 
   const filteredSkills = skills.filter(skill =>
     skill.name.toLowerCase().includes(searchQuery.toLowerCase())
@@ -16,6 +18,7 @@ export default function ExplorePage() {
 
   return (
     <div className="space-y-8">
+      <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       <div>
         <h1 className="text-4xl font-bold font-headline icon-gradient">Explore</h1>
         <p className="mt-2 text-muted-foreground">
@@ -23,15 +26,14 @@ export default function ExplorePage() {
         </p>
       </div>
       <div className="relative pt-4">
-          <div className="relative">
-            <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
-            <Input
-              placeholder="Search for courses, topics, or skills.."
-              className="h-12 w-full rounded-lg border-primary/20 bg-card pl-12 text-base placeholder:text-muted-foreground search-gradient text-white"
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-          </div>
+          <Button
+            variant="outline"
+            className="search-gradient relative w-full justify-start text-white border border-primary"
+            onClick={() => setIsSearchOpen(true)}
+          >
+            <Search className="mr-2 h-4 w-4" />
+            Search courses, templates, and more...
+          </Button>
       </div>
       <div className="grid grid-cols-2 gap-4">
         {filteredSkills.map(skill => (
