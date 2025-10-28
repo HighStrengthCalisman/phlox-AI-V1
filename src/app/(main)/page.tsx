@@ -59,8 +59,11 @@ export default function HomePage() {
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
       <div className="space-y-4 pt-4">
-        <div className="flex justify-between items-center">
-            <h1 className="text-4xl font-bold tracking-tight md:text-5xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+        <div className="flex justify-between items-start">
+            <div>
+                <h1 className="text-4xl font-bold tracking-tight md:text-5xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+                <p className="text-muted-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
+            </div>
             {user && userProfile && (
                 <DropdownMenu>
                     <DropdownMenuTrigger asChild>
@@ -84,7 +87,6 @@ export default function HomePage() {
                 </DropdownMenu>
             )}
         </div>
-        <p className="text-muted-foreground">Let's start your AI journey today. What will you learn?</p>
         <div className="relative pt-2">
           <Button
             variant="outline"
