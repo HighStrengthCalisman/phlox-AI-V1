@@ -2,12 +2,16 @@ import type { Template, Tournament, Skill, Course, Note } from './types';
 import placeholderImages from './placeholder-images.json';
 
 export const skills: Skill[] = [
-  { id: 'ml', name: 'Machine Learning', description: 'Teach machines to learn from data and make predictions.', gradient: 'from-blue-500 to-purple-600' },
-  { id: 'nlp', name: 'Natural Language Processing', description: 'Enable computers to understand and process human language.', gradient: 'from-green-400 to-blue-500' },
-  { id: 'cv', name: 'Computer Vision', description: 'Allow machines to interpret and understand the visual world.', gradient: 'from-yellow-400 to-orange-500' },
-  { id: 'ds', name: 'Data Science', description: 'Extract insights and knowledge from structured and unstructured data.', gradient: 'from-red-500 to-pink-500' },
-  { id: 'rl', name: 'Reinforcement Learning', description: 'Train agents to make sequences of decisions in an environment.', gradient: 'from-indigo-500 to-violet-600' },
-  { id: 'genai', name: 'Generative AI', description: 'Create new, original content, from text to images and music.', gradient: 'from-pink-500 to-rose-500' },
+  { id: 'vibecoding', name: 'Vibecoding', description: 'An immersive learning experience designed to fuse code with creativity.', gradient: 'from-purple-500 to-indigo-600', color: 'bg-purple-600' },
+  { id: 'uiux', name: 'UI/UX Design with AI', description: 'Leverage AI to create stunning and intuitive user interfaces.', gradient: 'from-pink-500 to-red-500', color: 'bg-red-500' },
+  { id: 'voice-ai', name: 'Voice AI', description: 'Build voice-controlled applications and conversational agents.', gradient: 'from-cyan-400 to-sky-500', color: 'bg-cyan-500' },
+  { id: 'visual-generation', name: 'Visual Generation with AI', description: 'Create and manipulate images and videos with generative models.', gradient: 'from-orange-400 to-amber-500', color: 'bg-orange-500' },
+  { id: 'automation-generation', name: 'Automation Generation', description: 'Automate complex tasks and workflows using AI.', gradient: 'from-blue-500 to-sky-600', color: 'bg-blue-600' },
+  { id: 'content-writing', name: 'Content Writing with AI', description: 'Generate high-quality written content for any purpose.', gradient: 'from-green-500 to-emerald-600', color: 'bg-green-600' },
+  { id: 'marketing-ads', name: 'AI for Marketing & Ads', description: 'Optimize your marketing campaigns and ad spend with AI.', gradient: 'from-rose-500 to-red-600', color: 'bg-red-600' },
+  { id: 'social-media', name: 'AI for Social Media Content', description: 'Create engaging social media content at scale.', gradient: 'from-fuchsia-500 to-pink-600', color: 'bg-pink-600' },
+  { id: 'presentations', name: 'AI for Presentations', description: 'Craft compelling presentations with AI-powered tools.', gradient: 'from-yellow-500 to-amber-600', color: 'bg-yellow-600' },
+  { id: 'data-analysis', name: 'Data Analysis with AI', description: 'Uncover insights from your data using machine learning.', gradient: 'from-indigo-400 to-purple-500', color: 'bg-indigo-500' },
 ];
 
 export const templates: Template[] = [

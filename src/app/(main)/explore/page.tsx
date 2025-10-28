@@ -16,21 +16,21 @@ export default function ExplorePage() {
   return (
     <div className="space-y-8">
       <div>
-        <h1 className="text-4xl font-bold font-headline">Explore Skills</h1>
+        <h1 className="text-4xl font-bold font-headline icon-gradient">Explore</h1>
         <p className="mt-2 text-muted-foreground">
-          Dive into the world of AI. Choose a skill to start your learning journey.
+          Discover new courses and content by searching or selecting a skill.
         </p>
       </div>
       <div className="relative">
-        <Search className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
+        <Search className="absolute left-4 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
         <Input
-          placeholder="Search for a skill..."
-          className="pl-10"
+          placeholder="Search for courses, topics, or skills.."
+          className="h-12 w-full rounded-lg border-primary/20 bg-card pl-12 text-base placeholder:text-muted-foreground"
           value={searchQuery}
           onChange={(e) => setSearchQuery(e.target.value)}
         />
       </div>
-      <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5">
+      <div className="grid grid-cols-2 gap-4">
         {filteredSkills.map(skill => (
           <SkillCard key={skill.id} skill={skill} />
         ))}

@@ -33,6 +33,7 @@ export type Skill = {
   name: string;
   description: string;
   gradient: string;
+  color: string;
 };
 
 export type Course = {
@@ -52,10 +53,14 @@ export type Note = {
 };
 
 export const ALL_SKILLS = [
-  'Machine Learning',
-  'Natural Language Processing',
-  'Computer Vision',
-  'Data Science',
-  'Reinforcement Learning',
-  'Generative AI',
+  'Vibecoding',
+  'UI/UX Design with AI',
+  'Voice AI',
+  'Visual Generation with AI',
+  'Automation Generation',
+  'Content Writing with AI',
+  'AI for Marketing & Ads',
+  'AI for Social Media Content',
+  'AI for Presentations',
+  'Data Analysis with AI',
 ];
