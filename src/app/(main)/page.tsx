@@ -61,8 +61,8 @@ export default function HomePage() {
       <div className="space-y-4 pt-4">
         <div className="flex justify-between items-start">
             <div>
-                <h1 className="text-4xl font-bold tracking-tight md:text-5xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
-                <p className="text-muted-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
+                <h1 className="text-5xl font-bold tracking-tight md:text-6xl font-headline icon-gradient">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+                <p className="text-sm text-muted-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
             </div>
             {user && userProfile && (
                 <DropdownMenu>
@@ -103,7 +103,7 @@ export default function HomePage() {
         <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />
       )}
 
-      <section className="space-y-4">
+      <section className="space-y-2">
         <div className='space-y-2'>
             <h2 className="text-4xl font-headline icon-gradient">Beginner Friendly</h2>
             <div className="flex items-center gap-2">
