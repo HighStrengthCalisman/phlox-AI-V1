@@ -13,7 +13,8 @@ const navItems = [
 ];
 
 const GradientIcon = ({ icon: Icon, isActive }: { icon: React.ElementType, isActive: boolean }) => {
-  const id = `icon-gradient-${Icon.displayName || Math.random().toString(36).substring(7)}`;
+  // Use the icon's name for a consistent ID to prevent hydration mismatch.
+  const id = `icon-gradient-${Icon.displayName}`;
   return (
     <svg
       width="28"
