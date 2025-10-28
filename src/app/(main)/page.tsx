@@ -58,10 +58,10 @@ export default function HomePage() {
     <div className="container mx-auto space-y-12">
       <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
-      <div className="space-y-4 pt-4">
+      <div className="space-y-4 pt-2">
         <div className="flex justify-between items-start">
             <div>
-                <h1 className="text-7xl font-bold tracking-tighter md:text-8xl font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+                <h1 className="text-7xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
                 <p className="text-xs text-muted-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
             </div>
             {user && userProfile && (
