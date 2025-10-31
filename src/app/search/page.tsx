@@ -38,7 +38,7 @@ export default function SearchPage() {
       transition={{ duration: 0.3 }}
       className="fixed inset-0 z-50 flex flex-col bg-background"
     >
-      <motion.header layoutId="search-bar" className="flex h-16 items-center gap-4 border-b px-4 bg-background">
+      <motion.header className="flex h-16 items-center gap-4 border-b px-4 bg-background">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
           <ArrowLeft />
         </Button>

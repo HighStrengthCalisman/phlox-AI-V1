@@ -85,7 +85,7 @@ export default function HomePage() {
                 </DropdownMenu>
             )}
         </div>
-        <motion.div layoutId="search-bar" className="relative pt-4">
+        <motion.div className="relative pt-4">
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
