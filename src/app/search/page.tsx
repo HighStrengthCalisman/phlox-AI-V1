@@ -35,7 +35,7 @@ export default function SearchPage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.3 }}
+      transition={{ duration: 0.15 }}
       className="fixed inset-0 z-50 flex flex-col bg-background"
     >
       <motion.header className="flex h-16 items-center gap-4 border-b px-4 bg-background">
