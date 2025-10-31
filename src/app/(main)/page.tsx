@@ -24,6 +24,7 @@ import { useRouter } from 'next/navigation';
 import { auth } from '@/lib/firebase';
 import { signOut } from 'firebase/auth';
 import { motion } from 'framer-motion';
+import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
@@ -91,7 +92,7 @@ export default function HomePage() {
             className="search-gradient relative w-full justify-start text-white border border-primary"
             onClick={() => router.push('/search')}
           >
-            <Search className="mr-2 h-4 w-4" />
+            <GradientSearchIcon className="mr-2" />
             Search courses, templates, and more...
           </Button>
         </motion.div>

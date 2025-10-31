@@ -7,6 +7,7 @@ import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useRouter } from 'next/navigation';
 import { motion } from 'framer-motion';
+import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 
 export default function ExplorePage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -30,7 +31,7 @@ export default function ExplorePage() {
             className="search-gradient relative w-full justify-start text-white border border-primary"
             onClick={() => router.push('/search')}
           >
-            <Search className="mr-2 h-4 w-4" />
+            <GradientSearchIcon className="mr-2" />
             Search courses, templates, and more...
           </Button>
       </motion.div>
