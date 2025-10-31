@@ -1,16 +1,15 @@
 'use client';
 
 import { SkillCard } from '@/components/explore/SkillCard';
-import { Input } from '@/components/ui/input';
 import { skills } from '@/lib/data';
 import { Search } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
-import { SearchOverlay } from '@/components/home/SearchOverlay';
+import { useRouter } from 'next/navigation';
 
 export default function ExplorePage() {
   const [searchQuery, setSearchQuery] = useState('');
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
+  const router = useRouter();
 
   const filteredSkills = skills.filter(skill =>
     skill.name.toLowerCase().includes(searchQuery.toLowerCase())
@@ -18,7 +17,6 @@ export default function ExplorePage() {
 
   return (
     <div className="space-y-8">
-      <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       <div>
         <h1 className="text-4xl font-bold font-headline icon-gradient">Explore</h1>
         <p className="mt-2 text-muted-foreground">
@@ -29,7 +27,7 @@ export default function ExplorePage() {
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
-            onClick={() => setIsSearchOpen(true)}
+            onClick={() => router.push('/search')}
           >
             <Search className="mr-2 h-4 w-4" />
             Search courses, templates, and more...

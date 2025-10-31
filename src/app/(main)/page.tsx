@@ -3,7 +3,6 @@
 import { useState, useEffect } from 'react';
 import { useAuth } from '@/lib/auth';
 import { SkillSelector } from '@/components/dashboard/SkillSelector';
-import { SearchOverlay } from '@/components/home/SearchOverlay';
 import { Button } from '@/components/ui/button';
 import { Search, LogOut, User as UserIcon, Heart, UserCheck, ListOrdered } from 'lucide-react';
 import {
@@ -28,7 +27,6 @@ import { signOut } from 'firebase/auth';
 export default function HomePage() {
   const { user, userProfile } = useAuth();
   const [skillsSelected, setSkillsSelected] = useState(false);
-  const [isSearchOpen, setIsSearchOpen] = useState(false);
   const router = useRouter();
 
   useEffect(() => {
@@ -56,7 +54,6 @@ export default function HomePage() {
 
   return (
     <div className="container mx-auto space-y-12">
-      <SearchOverlay open={isSearchOpen} onOpenChange={setIsSearchOpen} />
       
       <div className="space-y-4 pt-8">
         <div className="flex justify-between items-start">
@@ -91,7 +88,7 @@ export default function HomePage() {
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
-            onClick={() => setIsSearchOpen(true)}
+            onClick={() => router.push('/search')}
           >
             <Search className="mr-2 h-4 w-4" />
             Search courses, templates, and more...
