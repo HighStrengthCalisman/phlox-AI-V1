@@ -30,7 +30,7 @@ export default function SearchPage() {
   }, [query]);
 
   return (
-    <div className="flex h-full flex-col bg-card">
+    <div className="fixed inset-0 z-50 flex flex-col bg-card">
       <header className="flex h-16 items-center gap-4 border-b px-4">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
           <ArrowLeft />

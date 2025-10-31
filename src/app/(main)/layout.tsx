@@ -18,6 +18,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
     if (pathname.startsWith('/tournaments')) return 'Tournaments';
     if (pathname.startsWith('/profile')) return 'Profile';
     if (pathname.startsWith('/notes')) return 'Notes';
+    if (pathname.startsWith('/search')) return 'Search';
     return 'Aifluence';
   }, [pathname]);
 
