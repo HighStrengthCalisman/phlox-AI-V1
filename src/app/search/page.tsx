@@ -48,7 +48,7 @@ export default function SearchPage() {
             value={query}
             onChange={e => setQuery(e.target.value)}
             placeholder="Search..."
-            className="h-10 w-full rounded-full border-none bg-secondary pl-4 pr-10 text-base"
+            className="h-10 w-full rounded-full border-primary/50 search-gradient pl-4 pr-10 text-base text-white"
           />
           {query && (
             <Button
