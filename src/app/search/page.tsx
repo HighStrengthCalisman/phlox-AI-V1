@@ -8,6 +8,7 @@ import { courses } from '@/lib/data';
 import Image from 'next/image';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { Button } from '@/components/ui/button';
+import { motion } from 'framer-motion';
 
 const recentSearches = [
   'light switch',
@@ -30,7 +31,12 @@ export default function SearchPage() {
   }, [query]);
 
   return (
-    <div className="fixed inset-0 z-50 flex flex-col bg-background">
+    <motion.div 
+      className="fixed inset-0 z-50 flex flex-col bg-background"
+      initial={{ opacity: 0, scale: 0.98 }}
+      animate={{ opacity: 1, scale: 1 }}
+      transition={{ duration: 0.2, ease: 'easeOut' }}
+    >
       <header className="flex h-16 items-center gap-4 border-b px-4">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
           <ArrowLeft />
@@ -102,6 +108,6 @@ export default function SearchPage() {
           </div>
         )}
       </main>
-    </div>
+    </motion.div>
   );
 }
