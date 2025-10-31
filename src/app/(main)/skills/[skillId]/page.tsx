@@ -1,5 +1,3 @@
-'use client';
-
 import { notFound } from 'next/navigation';
 import { skills, courses } from '@/lib/data';
 import Image from 'next/image';
@@ -10,9 +8,11 @@ import {
   CarouselItem,
 } from '@/components/ui/carousel';
 import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
+import React from 'react';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
-  const skill = skills.find(s => s.id === params.skillId);
+  const resolvedParams = React.use(Promise.resolve(params));
+  const skill = skills.find(s => s.id === resolvedParams.skillId);
 
   if (!skill) {
     notFound();
@@ -63,7 +63,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
           <Carousel opts={{ align: 'start' }} className="w-full">
             <CarouselContent>
               {advancedCourses.map((course) => (
-                <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-1/3">
+                <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg-basis-1/3">
                   <HorizontalCourseCard course={course} />
                 </CarouselItem>
               ))}
