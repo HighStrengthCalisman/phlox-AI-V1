@@ -32,12 +32,13 @@ export default function SearchPage() {
 
   return (
     <motion.div 
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      exit={{ opacity: 0 }}
+      transition={{ duration: 0.3 }}
       className="fixed inset-0 z-50 flex flex-col bg-background"
-      initial={{ opacity: 0, scale: 0.98 }}
-      animate={{ opacity: 1, scale: 1 }}
-      transition={{ duration: 0.2, ease: 'easeOut' }}
     >
-      <header className="flex h-16 items-center gap-4 border-b px-4">
+      <motion.header layoutId="search-bar" className="flex h-16 items-center gap-4 border-b px-4 bg-background">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
           <ArrowLeft />
         </Button>
@@ -60,7 +61,7 @@ export default function SearchPage() {
             </Button>
           )}
         </div>
-      </header>
+      </motion.header>
 
       <main className="flex-1 overflow-y-auto p-4">
         {query ? (

@@ -6,6 +6,7 @@ import { Search } from 'lucide-react';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { useRouter } from 'next/navigation';
+import { motion } from 'framer-motion';
 
 export default function ExplorePage() {
   const [searchQuery, setSearchQuery] = useState('');
@@ -23,7 +24,7 @@ export default function ExplorePage() {
           Discover new courses and content by searching or selecting a skill.
         </p>
       </div>
-      <div className="relative pt-4">
+      <motion.div layoutId="search-bar" className="relative pt-4">
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
@@ -32,7 +33,7 @@ export default function ExplorePage() {
             <Search className="mr-2 h-4 w-4" />
             Search courses, templates, and more...
           </Button>
-      </div>
+      </motion.div>
       <div className="grid grid-cols-2 gap-4">
         {filteredSkills.map(skill => (
           <SkillCard key={skill.id} skill={skill} />

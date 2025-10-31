@@ -23,6 +23,7 @@ import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { useRouter } from 'next/navigation';
 import { auth } from '@/lib/firebase';
 import { signOut } from 'firebase/auth';
+import { motion } from 'framer-motion';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
@@ -84,7 +85,7 @@ export default function HomePage() {
                 </DropdownMenu>
             )}
         </div>
-        <div className="relative pt-4">
+        <motion.div layoutId="search-bar" className="relative pt-4">
           <Button
             variant="outline"
             className="search-gradient relative w-full justify-start text-white border border-primary"
@@ -93,7 +94,7 @@ export default function HomePage() {
             <Search className="mr-2 h-4 w-4" />
             Search courses, templates, and more...
           </Button>
-        </div>
+        </motion.div>
       </div>
 
       {!skillsSelected && (
