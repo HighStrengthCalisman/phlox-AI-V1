@@ -9,10 +9,6 @@ import { Badge } from '@/components/ui/badge';
 import { VibecodingExperience } from '@/components/notes/VibecodingExperience';
 
 export default function NotePage({ params }: { params: { noteId: string } }) {
-  if (params.noteId === 'note-vibecoding') {
-    return <VibecodingExperience />;
-  }
-  
   const note = notes.find(n => n.id === params.noteId);
 
   if (!note) {
