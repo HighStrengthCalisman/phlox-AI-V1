@@ -23,16 +23,27 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
     return 'Aifluence';
   }, [pathname]);
 
+  const variants = {
+    hidden: { opacity: 0, x: 200, y: 0 },
+    enter: { opacity: 1, x: 0, y: 0 },
+    exit: { opacity: 0, x: 0, y: -100 },
+  };
+
   return (
       <div className="flex min-h-screen w-full flex-col bg-transparent">
         <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8 pb-24">
-            <AnimatePresence mode="wait" initial={false}>
+            <AnimatePresence
+              mode="wait"
+              initial={false}
+              onExitComplete={() => window.scrollTo(0, 0)}
+            >
               <motion.div
                 key={pathname}
-                initial={{ opacity: 0 }}
-                animate={{ opacity: 1 }}
-                exit={{ opacity: 0 }}
-                transition={{ duration: 0.2, ease: 'easeOut' }}
+                variants={variants}
+                initial="hidden"
+                animate="enter"
+                exit="exit"
+                transition={{ type: 'linear', duration: 0.2 }}
               >
                 {children}
               </motion.div>
