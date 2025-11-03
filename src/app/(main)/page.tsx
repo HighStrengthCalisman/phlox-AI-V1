@@ -122,7 +122,7 @@ export default function HomePage() {
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
             {vibecodingNote && (
-                <CarouselItem className="basis-full md:basis-1/2 lg:basis-1/3">
+                <CarouselItem className="basis-2/3 md:basis-1/2 lg:basis-1/3">
                     <NoteCarouselCard note={vibecodingNote} />
                 </CarouselItem>
             )}
