@@ -1,4 +1,3 @@
-// src/components/notes/VibecodingCarouselCard.tsx
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -9,11 +8,11 @@ import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { useRouter } from 'next/navigation';
 
-interface VibecodingCarouselCardProps {
+interface WhyEverybodyIsTalkingAboutVibecodingProps {
   note: Note;
 }
 
-export function VibecodingCarouselCard({ note }: VibecodingCarouselCardProps) {
+export function WhyEverybodyIsTalkingAboutVibecoding({ note }: WhyEverybodyIsTalkingAboutVibecodingProps) {
   const router = useRouter();
   const [isLiked, setIsLiked] = useState(false);
 
@@ -35,7 +34,7 @@ export function VibecodingCarouselCard({ note }: VibecodingCarouselCardProps) {
         style={{ zIndex: -1 }}
       ></div>
 
-      <div className="relative z-10 space-y-2 flex-grow flex flex-col">
+      <div className="relative z-10 space-y-1 flex-grow flex flex-col p-1">
         <Badge
           variant="secondary"
           className="bg-primary/20 text-primary-foreground border-primary/30 text-xs w-fit"
@@ -43,7 +42,7 @@ export function VibecodingCarouselCard({ note }: VibecodingCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-xl font-bold font-body text-white flex-grow h-12">
+        <h3 className="text-base font-bold font-body text-white flex-grow h-8">
           {note.title}
         </h3>
 

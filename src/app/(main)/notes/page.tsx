@@ -3,7 +3,7 @@
 import { notes } from '@/lib/data';
 import { useRouter } from 'next/navigation';
 import { NoteCard } from '@/components/notes/NoteCard';
-import { VibecodingCarouselCard } from '@/components/notes/VibecodingCarouselCard';
+import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 
 export default function NotesPage() {
   const router = useRouter();
@@ -41,7 +41,7 @@ export default function NotesPage() {
           />
         ))}
         <div onClick={() => handleNoteClick(vibecodingNote.id)}>
-          <VibecodingCarouselCard note={vibecodingNote} />
+          <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
         </div>
       </div>
     </div>

@@ -25,7 +25,7 @@ import { auth } from '@/lib/firebase';
 import { signOut } from 'firebase/auth';
 import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
-import { VibecodingCarouselCard } from '@/components/notes/VibecodingCarouselCard';
+import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
@@ -122,8 +122,8 @@ export default function HomePage() {
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
             {vibecodingNote && (
-                <CarouselItem className="basis-11/12 md:basis-1/2 lg:basis-1/3">
-                    <VibecodingCarouselCard note={vibecodingNote} />
+                <CarouselItem className="basis-10/12 md:basis-1/2 lg:basis-1/3">
+                    <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
             {quickStartCourses.map((course) => (
