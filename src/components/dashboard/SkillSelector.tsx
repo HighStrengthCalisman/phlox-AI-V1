@@ -69,7 +69,7 @@ export function SkillSelector({ onSkillsUpdated }: SkillSelectorProps) {
         </CardDescription>
       </CardHeader>
       <CardContent>
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
+        <div className="grid grid-cols-2 gap-4">
           {skills.map(skill => {
             const isSelected = selectedSkills.includes(skill.name);
             return (
@@ -79,7 +79,9 @@ export function SkillSelector({ onSkillsUpdated }: SkillSelectorProps) {
                     className="relative"
                     whileTap={{ scale: 0.95 }}
                 >
-                    <SkillCard skill={skill} />
+                    <div data-skill-selector-card>
+                        <SkillCard skill={skill} />
+                    </div>
                     {isSelected && (
                         <div className="absolute inset-0 flex items-center justify-center rounded-xl bg-black/60">
                             <CheckCircle className="h-8 w-8 text-white" />

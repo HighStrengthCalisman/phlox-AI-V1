@@ -131,8 +131,6 @@ export default function HomePage() {
         </motion.div>
       </div>
 
-      <YourPersonalizedJourney />
-
       <section className="space-y-4">
         <div className='space-y-2'>
             <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
@@ -157,7 +155,7 @@ export default function HomePage() {
           </CarouselContent>
         </Carousel>
       </section>
-
+      
       <section className="space-y-6">
         <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
         <Carousel opts={{ align: 'start' }} className="w-full">
@@ -170,6 +168,8 @@ export default function HomePage() {
           </CarouselContent>
         </Carousel>
       </section>
+
+      <YourPersonalizedJourney />
 
     </div>
   );

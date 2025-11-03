@@ -54,7 +54,7 @@ export function SkillCard({ skill }: SkillCardProps) {
     <Card
       onClick={handleClick}
       className={cn(
-        'group aspect-[16/9] cursor-pointer overflow-hidden rounded-xl p-4 text-white transition-all hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center'
+        'group aspect-video cursor-pointer overflow-hidden rounded-xl p-4 text-white transition-all hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center'
       )}
       style={style}
     >
