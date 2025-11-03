@@ -124,5 +124,13 @@ export const notes: Note[] = [
     tags: ['NLP', 'Deep Learning', 'Architecture'],
     price: 15,
     content: 'The world of sequential data is vast and complex, and RNNs provide a powerful tool to navigate it. This note explores the fundamental architecture of RNNs, their applications in natural language processing, and the challenges they face, such as vanishing gradients. We will delve into variants like LSTMs and GRUs that were developed to overcome these limitations, providing a comprehensive overview for both beginners and practitioners.'
+  },
+  {
+    id: 'note-vibecoding',
+    title: 'Why Everyone is Talking About Vibecoding',
+    tags: ['Immersive', 'Creative', 'Code'],
+    price: 0,
+    content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
+    badge: 'Featured'
   }
 ];

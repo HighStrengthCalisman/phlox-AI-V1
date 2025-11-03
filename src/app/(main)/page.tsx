@@ -12,7 +12,7 @@ import {
 } from '@/components/ui/carousel';
 import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
-import { courses } from '@/lib/data';
+import { courses, notes } from '@/lib/data';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -25,6 +25,7 @@ import { auth } from '@/lib/firebase';
 import { signOut } from 'firebase/auth';
 import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
+import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
@@ -51,8 +52,9 @@ export default function HomePage() {
     return name.slice(0, 2);
   };
 
-  const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 5);
+  const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 4);
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
+  const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
 
   return (
     <div className="space-y-8">
@@ -119,6 +121,11 @@ export default function HomePage() {
         </div>
         <Carousel opts={{ align: 'start', loop: true }} className="w-full">
           <CarouselContent>
+            {vibecodingNote && (
+                <CarouselItem className="basis-full md:basis-1/2 lg:basis-1/3">
+                    <NoteCarouselCard note={vibecodingNote} />
+                </CarouselItem>
+            )}
             {quickStartCourses.map((course) => (
               <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-1/3">
                 <HorizontalCourseCard course={course} />

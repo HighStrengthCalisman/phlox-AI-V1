@@ -50,6 +50,7 @@ export type Note = {
   tags: string[];
   price: number;
   content: string;
+  badge?: string;
 };
 
 export const ALL_SKILLS = [
