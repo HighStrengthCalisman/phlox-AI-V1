@@ -31,8 +31,7 @@ export function AppBottomNav() {
               key={item.href}
               onClick={() => router.push(item.href)}
               className={cn(
-                'flex flex-col items-center justify-center gap-1 text-xs font-medium transition-colors',
-                isActive ? 'text-primary' : 'text-muted-foreground hover:text-foreground'
+                'flex flex-col items-center justify-center gap-1 text-xs font-medium transition-colors text-muted-foreground hover:text-foreground'
               )}
             >
               <item.icon className="h-7 w-7" isActive={isActive} />
