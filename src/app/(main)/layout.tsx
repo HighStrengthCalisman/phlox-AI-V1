@@ -24,9 +24,9 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
   }, [pathname]);
 
   const variants = {
-    hidden: { opacity: 0, x: 200, y: 0 },
-    enter: { opacity: 1, x: 0, y: 0 },
-    exit: { opacity: 0, x: 0, y: -100 },
+    hidden: { opacity: 0 },
+    enter: { opacity: 1 },
+    exit: { opacity: 0 },
   };
 
   return (
@@ -43,7 +43,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
                 initial="hidden"
                 animate="enter"
                 exit="exit"
-                transition={{ type: 'linear', duration: 0.2 }}
+                transition={{ duration: 0.3, ease: 'easeInOut' }}
               >
                 {children}
               </motion.div>
