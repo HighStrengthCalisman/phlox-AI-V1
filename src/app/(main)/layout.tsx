@@ -2,7 +2,6 @@
 
 import React, { useMemo } from 'react';
 import { usePathname } from 'next/navigation';
-import { AppBottomNav } from '@/components/layout/AppBottomNav';
 import { AnimatePresence, motion } from 'framer-motion';
 
 export default function MainLayout({ children }: { children: React.ReactNode }) {
@@ -25,7 +24,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
 
   return (
       <div className="flex min-h-screen w-full flex-col bg-transparent">
-        <main className="flex-1 overflow-y-auto p-4 pb-24 md:p-6 md:pb-8 lg:p-8">
+        <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8">
             <AnimatePresence mode="wait" initial={false}>
               <motion.div
                 key={pathname}
@@ -38,7 +37,6 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
               </motion.div>
             </AnimatePresence>
         </main>
-        <AppBottomNav />
       </div>
   );
 }
