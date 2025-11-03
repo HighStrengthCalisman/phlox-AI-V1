@@ -26,24 +26,18 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
   const variants = {
     hidden: { opacity: 0 },
     enter: { opacity: 1 },
-    exit: { opacity: 0 },
   };
 
   return (
       <div className="flex min-h-screen w-full flex-col bg-transparent">
         <main className="flex-1 overflow-y-auto p-4 md:p-6 lg:p-8 pb-24">
-            <AnimatePresence
-              mode="wait"
-              initial={false}
-              onExitComplete={() => window.scrollTo(0, 0)}
-            >
+            <AnimatePresence mode="wait">
               <motion.div
                 key={pathname}
-                variants={variants}
                 initial="hidden"
                 animate="enter"
-                exit="exit"
-                transition={{ duration: 0.3, ease: 'easeInOut' }}
+                variants={variants}
+                transition={{ duration: 0.3 }}
               >
                 {children}
               </motion.div>
