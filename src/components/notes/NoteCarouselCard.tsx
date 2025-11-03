@@ -27,7 +27,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer p-3 bg-black rounded-xl border border-accent/50 transition-colors duration-300 h-full flex flex-col shadow-lg shadow-primary/40"
+      className="relative group cursor-pointer p-3 bg-black rounded-xl border border-transparent hover:border-primary/50 transition-colors duration-300 h-full flex flex-col"
     >
       <div
         className="absolute -inset-px bg-gradient-to-r from-primary to-accent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -42,7 +42,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-base font-bold font-body text-white flex-grow h-10">
+        <h3 className="text-base font-bold font-body text-white flex-grow">
           {note.title}
         </h3>
 
@@ -51,7 +51,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
             variant="outline"
             size="icon"
             className={cn(
-              'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-7 h-7',
+              'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-8 h-8',
               isLiked && 'bg-accent/20 text-accent fill-accent'
             )}
             onClick={e => {
@@ -59,11 +59,11 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
               setIsLiked(!isLiked);
             }}
           >
-            <Heart className="h-3 w-3" />
+            <Heart className="h-4 w-4" />
           </Button>
-          <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-xs font-semibold h-7">
+          <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-sm font-semibold h-8">
             Read
-            <ArrowRight className="ml-1 h-3 w-3" />
+            <ArrowRight className="ml-1 h-4 w-4" />
           </Button>
         </div>
       </div>
