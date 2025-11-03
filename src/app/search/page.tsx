@@ -9,6 +9,7 @@ import Image from 'next/image';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { Button } from '@/components/ui/button';
 import { motion } from 'framer-motion';
+import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 
 const recentSearches = [
   'light switch',
@@ -40,7 +41,7 @@ export default function SearchPage() {
     >
       <motion.header className="flex h-16 items-center gap-4 border-b px-4 bg-background">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
-          <ArrowLeft className="icon-gradient" />
+          <ArrowLeft className="text-white" />
         </Button>
         <div className="relative w-full">
           <Input
@@ -82,27 +83,27 @@ export default function SearchPage() {
                   />
                   <div className="flex-1">
                     <p className="font-semibold icon-gradient">{course.title}</p>
-                    <p className="text-sm text-muted-foreground">Course &middot; {course.skill}</p>
+                    <p className="text-sm icon-gradient">{course.skill}</p>
                   </div>
                 </div>
               );
             })}
              {filteredCourses.length === 0 && (
-                <p className="text-center text-muted-foreground">No results found for &quot;{query}&quot;</p>
+                <p className="text-center icon-gradient">No results found for &quot;{query}&quot;</p>
             )}
           </div>
         ) : (
           // Display recent searches
           <div className="space-y-2">
-            <h2 className="px-2 text-sm font-semibold text-muted-foreground">Recent</h2>
+            <h2 className="px-2 text-sm font-semibold icon-gradient">Recent</h2>
             {recentSearches.map(term => (
               <div key={term} className="flex items-center justify-between rounded-lg p-2 hover:bg-secondary">
                 <button onClick={() => setQuery(term)} className="flex flex-1 items-center gap-4 text-left">
-                  <Search className="h-5 w-5 text-muted-foreground icon-gradient" />
+                  <GradientSearchIcon className="h-5 w-5" />
                   <span className="flex-1 icon-gradient">{term}</span>
                 </button>
                 <button onClick={() => setQuery(term)}>
-                    <ArrowUpLeft className="h-5 w-5 text-muted-foreground transform -rotate-45 icon-gradient" />
+                    <ArrowUpLeft className="h-5 w-5 transform -rotate-45 icon-gradient" />
                 </button>
               </div>
             ))}
