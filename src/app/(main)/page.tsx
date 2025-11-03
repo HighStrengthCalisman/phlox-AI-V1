@@ -55,13 +55,13 @@ export default function HomePage() {
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
 
   return (
-    <div className="container mx-auto space-y-12">
+    <div className="space-y-12">
       
       <div className="space-y-4 pt-8">
         <div className="flex justify-between items-start">
             <div>
-                <h1 className="text-3xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
-                <p className="text-sm text-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
+                <h1 className="text-2xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+                <p className="text-base text-foreground mt-1">Let's start your AI journey today. What will you learn?</p>
             </div>
             {user && userProfile && (
                 <DropdownMenu>
@@ -89,7 +89,7 @@ export default function HomePage() {
         <motion.div className="relative pt-4">
           <Button
             variant="outline"
-            className="search-gradient relative w-full justify-start text-white border border-primary h-10 text-sm"
+            className="search-gradient relative w-full justify-start text-white border border-primary h-10 text-xs"
             onClick={() => router.push('/search')}
           >
             <GradientSearchIcon className="mr-2" />
