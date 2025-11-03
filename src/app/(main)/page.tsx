@@ -61,7 +61,7 @@ export default function HomePage() {
         <div className="flex justify-between items-start">
             <div>
                 <h1 className="text-3xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
-                <p className="text-lg text-foreground mt-1">Ready to start your journey?</p>
+                <p className="text-base text-foreground">Ready to start your journey?</p>
             </div>
             {user && userProfile && (
                 <DropdownMenu>
