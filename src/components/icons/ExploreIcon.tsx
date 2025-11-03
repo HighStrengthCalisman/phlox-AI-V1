@@ -11,7 +11,7 @@ export function ExploreIcon({ className, isActive }: { className?: string, isAct
           <stop offset="100%" stopColor="hsl(var(--primary))" />
         </linearGradient>
       </defs>
-      <Compass stroke={isActive ? 'white' : `url(#${iconId})`} strokeWidth="2" />
+      <Compass stroke={`url(#${iconId})`} strokeWidth="2" />
     </svg>
   );
 }
