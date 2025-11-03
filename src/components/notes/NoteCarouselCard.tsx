@@ -18,7 +18,11 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   const [isLiked, setIsLiked] = useState(false);
 
   const handleNoteClick = () => {
-    router.push(`/notes/view/${note.id}`);
+    if (note.id === 'note-vibecoding') {
+      router.push(`/notes/view/what-is-vibecoding`);
+    } else {
+      router.push(`/notes/view/${note.id}`);
+    }
   };
 
   return (
@@ -39,7 +43,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-3xl font-bold font-headline text-white flex-grow">
+        <h3 className="text-3xl font-bold font-headline text-white flex-grow h-24">
           {note.title}
         </h3>
 
