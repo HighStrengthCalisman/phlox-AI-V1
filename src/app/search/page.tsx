@@ -32,16 +32,29 @@ export default function SearchPage() {
   }, [query]);
 
   return (
-    <motion.div 
+    <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
       transition={{ duration: 0.3 }}
       className="fixed inset-0 z-50 flex flex-col bg-background"
     >
-      <motion.header className="flex h-16 items-center gap-4 border-b px-4 bg-background">
+      <motion.header 
+        initial={{ opacity: 0, y: -20 }}
+        animate={{ opacity: 1, y: 0 }}
+        transition={{ delay: 0.1 }}
+        className="flex h-16 items-center gap-4 border-b px-4 bg-background"
+      >
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
-          <ArrowLeft className="text-white" />
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="arrow-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" style={{ stopColor: 'white' }} />
+                <stop offset="100%" style={{ stopColor: 'hsl(var(--primary))' }} />
+              </linearGradient>
+            </defs>
+            <ArrowLeft stroke="url(#arrow-gradient)" strokeWidth="2" />
+          </svg>
         </Button>
         <div className="relative w-full">
           <Input
@@ -49,7 +62,7 @@ export default function SearchPage() {
             value={query}
             onChange={e => setQuery(e.target.value)}
             placeholder="Search..."
-            className="h-10 w-full rounded-full border-primary/50 search-gradient pl-4 pr-10 text-sm text-white"
+            className="h-10 w-full rounded-full border-primary/50 search-gradient pl-4 pr-10 text-sm icon-gradient placeholder:text-muted-foreground/50"
           />
           {query && (
             <Button
@@ -58,7 +71,7 @@ export default function SearchPage() {
               className="absolute right-1 top-1/2 -translate-y-1/2 h-8 w-8 rounded-full"
               onClick={() => setQuery('')}
             >
-              <X className="h-4 w-4" />
+              <X className="h-4 w-4 icon-gradient" />
             </Button>
           )}
         </div>
