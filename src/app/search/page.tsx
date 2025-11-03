@@ -35,12 +35,12 @@ export default function SearchPage() {
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
       exit={{ opacity: 0 }}
-      transition={{ duration: 0.15 }}
+      transition={{ duration: 0.2, ease: 'easeOut' }}
       className="fixed inset-0 z-50 flex flex-col bg-background"
     >
       <motion.header className="flex h-16 items-center gap-4 border-b px-4 bg-background">
         <Button variant="ghost" size="icon" onClick={() => router.back()}>
-          <ArrowLeft />
+          <ArrowLeft className="icon-gradient" />
         </Button>
         <div className="relative w-full">
           <Input
@@ -81,7 +81,7 @@ export default function SearchPage() {
                     data-ai-hint={image.hint}
                   />
                   <div className="flex-1">
-                    <p className="font-semibold">{course.title}</p>
+                    <p className="font-semibold icon-gradient">{course.title}</p>
                     <p className="text-sm text-muted-foreground">Course &middot; {course.skill}</p>
                   </div>
                 </div>
@@ -98,11 +98,11 @@ export default function SearchPage() {
             {recentSearches.map(term => (
               <div key={term} className="flex items-center justify-between rounded-lg p-2 hover:bg-secondary">
                 <button onClick={() => setQuery(term)} className="flex flex-1 items-center gap-4 text-left">
-                  <Search className="h-5 w-5 text-muted-foreground" />
-                  <span className="flex-1">{term}</span>
+                  <Search className="h-5 w-5 text-muted-foreground icon-gradient" />
+                  <span className="flex-1 icon-gradient">{term}</span>
                 </button>
                 <button onClick={() => setQuery(term)}>
-                    <ArrowUpLeft className="h-5 w-5 text-muted-foreground transform -rotate-45" />
+                    <ArrowUpLeft className="h-5 w-5 text-muted-foreground transform -rotate-45 icon-gradient" />
                 </button>
               </div>
             ))}
