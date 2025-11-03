@@ -27,14 +27,14 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer p-4 bg-black rounded-xl border border-transparent hover:border-accent/50 transition-colors duration-300 h-full flex flex-col shadow-lg shadow-primary/20"
+      className="relative group cursor-pointer p-3 bg-black rounded-xl border border-accent/50 transition-colors duration-300 h-full flex flex-col shadow-lg shadow-primary/40"
     >
       <div
         className="absolute -inset-px bg-gradient-to-r from-primary to-accent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
         style={{ zIndex: -1 }}
       ></div>
 
-      <div className="relative z-10 space-y-3 flex-grow flex flex-col">
+      <div className="relative z-10 space-y-2 flex-grow flex flex-col">
         <Badge
           variant="secondary"
           className="bg-primary/20 text-primary-foreground border-primary/30 text-xs w-fit"
@@ -42,7 +42,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-lg font-bold font-body text-white flex-grow h-12">
+        <h3 className="text-base font-bold font-body text-white flex-grow h-10">
           {note.title}
         </h3>
 
@@ -51,7 +51,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
             variant="outline"
             size="icon"
             className={cn(
-              'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-8 h-8',
+              'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-7 h-7',
               isLiked && 'bg-accent/20 text-accent fill-accent'
             )}
             onClick={e => {
@@ -59,9 +59,9 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
               setIsLiked(!isLiked);
             }}
           >
-            <Heart className="h-4 w-4" />
+            <Heart className="h-3 w-3" />
           </Button>
-          <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-xs font-semibold h-8">
+          <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-xs font-semibold h-7">
             Read
             <ArrowRight className="ml-1 h-3 w-3" />
           </Button>
