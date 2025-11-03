@@ -27,7 +27,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer p-4 bg-black rounded-xl border border-transparent hover:border-accent/50 transition-colors duration-300 h-full flex flex-col"
+      className="relative group cursor-pointer p-4 bg-black rounded-xl border border-transparent hover:border-accent/50 transition-colors duration-300 h-full flex flex-col shadow-lg shadow-primary/20"
     >
       <div
         className="absolute -inset-px bg-gradient-to-r from-primary to-accent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
