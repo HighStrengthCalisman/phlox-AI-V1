@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { useAuth } from '@/lib/auth';
 import { SkillSelector } from '@/components/dashboard/SkillSelector';
 import { Button } from '@/components/ui/button';
-import { Search, LogOut, User as UserIcon, Heart, UserCheck, ListOrdered } from 'lucide-react';
+import { LogOut, User as UserIcon } from 'lucide-react';
 import {
   Carousel,
   CarouselContent,
@@ -12,7 +12,7 @@ import {
 } from '@/components/ui/carousel';
 import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
-import { courses, notes } from '@/lib/data';
+import { courses, notes, skills } from '@/lib/data';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -26,6 +26,8 @@ import { signOut } from 'firebase/auth';
 import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
@@ -55,6 +57,35 @@ export default function HomePage() {
   const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 4);
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
+  const otherNotes = notes.filter(n => n.id !== 'note-vibecoding');
+
+
+  const YourPersonalizedJourney = () => {
+    if (skillsSelected) {
+      const selectedSkillDetails = skills.filter(skill => userProfile?.selectedSkills.includes(skill.name));
+
+      return (
+        <section className="space-y-6">
+            <h2 className="text-2xl font-headline icon-gradient">Your Personalized Journey</h2>
+            <Card>
+                <CardHeader>
+                    <CardTitle>Curated For You</CardTitle>
+                    <CardDescription>Content, challenges, and projects based on your selected skills.</CardDescription>
+                </CardHeader>
+                <CardContent>
+                    <div className="flex flex-col items-center justify-center rounded-lg border-2 border-dashed border-muted-foreground/30 py-12 text-center">
+                        <h3 className="text-lg font-headline">Personalized Content Coming Soon!</h3>
+                        <p className="mt-2 max-w-md text-sm text-muted-foreground">
+                            You&apos;ve selected: {selectedSkillDetails.map(s => s.name).join(', ')}. We are preparing your personalized learning path.
+                        </p>
+                    </div>
+                </CardContent>
+            </Card>
+        </section>
+      );
+    }
+    return <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />;
+  }
 
   return (
     <div className="space-y-8">
@@ -100,34 +131,26 @@ export default function HomePage() {
         </motion.div>
       </div>
 
-      {!skillsSelected && (
-        <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />
-      )}
+      <YourPersonalizedJourney />
 
       <section className="space-y-4">
         <div className='space-y-2'>
-            <h2 className="text-3xl font-headline icon-gradient">Beginner Friendly</h2>
-            <div className="flex items-center gap-2">
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
-                    <Heart className="mr-2 h-4 w-4" /> Most Trending
-                </Button>
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
-                    <UserCheck className="mr-2 h-4 w-4" /> Following
-                </Button>
-                <Button className="pill-gradient rounded-lg border border-primary/50 text-black font-semibold h-7 text-xs px-3">
-                    <ListOrdered className="mr-2 h-4 w-4" /> Newest
-                </Button>
-            </div>
+            <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
         </div>
-        <Carousel opts={{ align: 'start', loop: true }} className="w-full">
-          <CarouselContent>
+        <Carousel opts={{ align: 'start', loop: false }} className="w-full">
+          <CarouselContent className="-ml-2">
             {vibecodingNote && (
-                <CarouselItem className="basis-10/12 md:basis-1/2 lg:basis-1/3">
+                <CarouselItem className="basis-1/2 md:basis-1/3 pl-2">
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
+            {otherNotes.map((note) => (
+              <CarouselItem key={note.id} className="basis-1/2 md:basis-1/3 pl-2">
+                <NoteCarouselCard note={note} />
+              </CarouselItem>
+            ))}
             {quickStartCourses.map((course) => (
-              <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-1/3">
+              <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-2/3 pl-2">
                 <HorizontalCourseCard course={course} />
               </CarouselItem>
             ))}

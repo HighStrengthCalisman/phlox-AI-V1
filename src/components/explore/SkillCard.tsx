@@ -12,9 +12,6 @@ interface SkillCardProps {
 export function SkillCard({ skill }: SkillCardProps) {
   const router = useRouter();
 
-  // The 'gradient' property in data.ts is like "from-purple-500 to-indigo-600"
-  // We need to convert this to actual CSS colors for the inline style.
-  // This is a simple way to map the class names to hex values.
   const colorMap: { [key: string]: string } = {
     'from-purple-500': '#a855f7',
     'to-indigo-600': '#4f46e5',
@@ -46,9 +43,16 @@ export function SkillCard({ skill }: SkillCardProps) {
     backgroundImage: `linear-gradient(to bottom right, ${fromColor}, ${toColor})`,
   };
 
+  const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
+    // Prevent navigation if the click is coming from within the skill selector
+    if (!(e.currentTarget.closest('[data-skill-selector-card]'))) {
+      router.push(`/skills/${skill.id}`);
+    }
+  };
+
   return (
     <Card
-      onClick={() => router.push(`/skills/${skill.id}`)}
+      onClick={handleClick}
       className={cn(
         'group aspect-[16/9] cursor-pointer overflow-hidden rounded-xl p-4 text-white transition-all hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center'
       )}

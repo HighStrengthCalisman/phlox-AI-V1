@@ -3,13 +3,14 @@
 import { useState, useMemo } from 'react';
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
-import { Checkbox } from '@/components/ui/checkbox';
-import { Label } from '@/components/ui/label';
-import { ALL_SKILLS } from '@/lib/types';
+import { skills } from '@/lib/data';
 import { updateUserSkills } from '@/lib/firestore';
 import { useAuth } from '@/lib/auth';
 import { useToast } from '@/hooks/use-toast';
-import { Sparkles, Info } from 'lucide-react';
+import { Sparkles, Info, CheckCircle } from 'lucide-react';
+import { SkillCard } from '../explore/SkillCard';
+import { cn } from '@/lib/utils';
+import { motion } from 'framer-motion';
 
 interface SkillSelectorProps {
   onSkillsUpdated: (skills: string[]) => void;
@@ -21,10 +22,16 @@ export function SkillSelector({ onSkillsUpdated }: SkillSelectorProps) {
   const [selectedSkills, setSelectedSkills] = useState<string[]>(userProfile?.selectedSkills || []);
   const [loading, setLoading] = useState(false);
 
-  const handleSkillChange = (skill: string, checked: boolean) => {
-    setSelectedSkills(prev =>
-      checked ? [...prev, skill] : prev.filter(s => s !== skill)
-    );
+  const handleSkillClick = (skillName: string) => {
+    setSelectedSkills(prev => {
+      if (prev.includes(skillName)) {
+        return prev.filter(s => s !== skillName);
+      }
+      if (prev.length < 3) {
+        return [...prev, skillName];
+      }
+      return prev;
+    });
   };
 
   const handleSaveChanges = async () => {
@@ -53,28 +60,34 @@ export function SkillSelector({ onSkillsUpdated }: SkillSelectorProps) {
   return (
     <Card className="border-primary/20 shadow-lg shadow-primary/10">
       <CardHeader>
-        <CardTitle className="font-headline flex items-center gap-2">
+        <CardTitle className="font-headline flex items-center gap-2 text-2xl">
           <Sparkles className="h-6 w-6 text-accent" />
-          Craft Your AI Journey
+          Your Personalized Journey
         </CardTitle>
         <CardDescription>
           Select exactly 3 skills you want to master. This will personalize your learning path and content recommendations.
         </CardDescription>
       </CardHeader>
       <CardContent>
-        <div className="grid grid-cols-2 gap-4 md:grid-cols-3">
-          {ALL_SKILLS.map(skill => (
-            <div key={skill} className="flex items-center space-x-2 rounded-md border p-3 has-[:checked]:bg-secondary has-[:checked]:border-primary transition-colors">
-              <Checkbox
-                id={skill}
-                checked={selectedSkills.includes(skill)}
-                onCheckedChange={(checked) => handleSkillChange(skill, !!checked)}
-              />
-              <Label htmlFor={skill} className="w-full cursor-pointer text-sm font-medium">
-                {skill}
-              </Label>
-            </div>
-          ))}
+        <div className="grid grid-cols-2 gap-4 md:grid-cols-3 lg:grid-cols-5">
+          {skills.map(skill => {
+            const isSelected = selectedSkills.includes(skill.name);
+            return (
+                <motion.div
+                    key={skill.id}
+                    onClick={() => handleSkillClick(skill.name)}
+                    className="relative"
+                    whileTap={{ scale: 0.95 }}
+                >
+                    <SkillCard skill={skill} />
+                    {isSelected && (
+                        <div className="absolute inset-0 flex items-center justify-center rounded-xl bg-black/60">
+                            <CheckCircle className="h-8 w-8 text-white" />
+                        </div>
+                    )}
+                </motion.div>
+            )
+          })}
         </div>
         <div className="mt-6 space-y-4">
           {!canSave && (
