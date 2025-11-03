@@ -1,13 +1,12 @@
 'use client';
 
-import { Card } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import type { Note } from '@/lib/types';
 import { ArrowRight, Heart } from 'lucide-react';
-import { useRouter } from 'next/navigation';
+import type { Note } from '@/lib/types';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
+import { useRouter } from 'next/navigation';
 
 interface NoteCarouselCardProps {
   note: Note;
@@ -28,7 +27,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer p-6 bg-black rounded-2xl border border-transparent hover:border-primary/50 transition-colors duration-300 h-full flex flex-col"
+      className="relative group cursor-pointer p-6 bg-black rounded-2xl border border-transparent hover:border-accent/50 transition-colors duration-300 h-full flex flex-col"
     >
       <div
         className="absolute -inset-px bg-gradient-to-r from-primary to-accent rounded-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
@@ -43,7 +42,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-3xl font-bold font-headline text-white flex-grow h-24">
+        <h3 className="text-3xl font-bold font-body text-white flex-grow h-24">
           {note.title}
         </h3>
 
@@ -52,8 +51,8 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
             variant="outline"
             size="icon"
             className={cn(
-              'rounded-lg border-primary/50 text-primary bg-primary/10 hover:bg-primary/20',
-              isLiked && 'bg-primary/20 text-primary fill-primary'
+              'rounded-lg border-accent/50 text-accent bg-accent/10 hover:bg-accent/20',
+              isLiked && 'bg-accent/20 text-accent fill-accent'
             )}
             onClick={e => {
               e.stopPropagation();
@@ -62,7 +61,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           >
             <Heart className="h-5 w-5" />
           </Button>
-          <Button className="w-full rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-base font-semibold">
+          <Button className="w-full rounded-lg bg-accent hover:bg-accent/90 text-accent-foreground text-base font-semibold">
             Read
             <ArrowRight className="ml-2 h-5 w-5" />
           </Button>
