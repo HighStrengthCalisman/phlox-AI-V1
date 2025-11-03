@@ -14,11 +14,6 @@ export function HomeIcon({ className, isActive }: { className?: string, isActive
             </defs>
             <Home stroke={`url(#${iconId})`} strokeWidth="2" />
         </svg>
-        {isActive && (
-            <div className="absolute -top-1 -right-1 flex h-5 w-5 items-center justify-center rounded-full bg-background border-2 border-primary">
-                <span className="text-xs font-bold icon-gradient">N</span>
-            </div>
-        )}
     </div>
   );
 }
