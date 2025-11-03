@@ -42,7 +42,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
           Note
         </Badge>
 
-        <h3 className="text-lg font-bold font-body text-white flex-grow h-16">
+        <h3 className="text-lg font-bold font-body text-white flex-grow h-12">
           {note.title}
         </h3>
 
