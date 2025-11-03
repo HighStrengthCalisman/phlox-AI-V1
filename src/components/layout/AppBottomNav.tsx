@@ -23,6 +23,14 @@ export function AppBottomNav() {
 
   return (
     <div className="fixed bottom-0 left-0 right-0 z-50 h-16 border-t border-primary/20 bg-black md:hidden">
+      <svg width="0" height="0" className="absolute">
+        <defs>
+          <linearGradient id="icon-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" stopColor="white" />
+            <stop offset="100%" stopColor="hsl(var(--primary))" />
+          </linearGradient>
+        </defs>
+      </svg>
       <div className="grid h-full grid-cols-5">
         {navItems.map((item) => {
           const isActive = pathname === item.href;
