@@ -85,7 +85,7 @@
 
 @layer components {
   .icon-gradient {
-    @apply bg-gradient-to-b from-white to-primary text-transparent bg-clip-text;
+    @apply bg-gradient-to-b from-white from-30% to-primary text-transparent bg-clip-text;
   }
 
   .background-gradient {
