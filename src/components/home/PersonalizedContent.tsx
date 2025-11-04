@@ -8,7 +8,6 @@ import {
 } from '@/ai/flows/personalized-learning-path-suggestions';
 import { getSkillBasedContent, SkillBasedContentOutput } from '@/ai/flows/skill-based-content-retrieval';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Badge } from '@/components/ui/badge';
 import { Skeleton } from '@/components/ui/skeleton';
 
 interface PersonalizedContentProps {
@@ -43,19 +42,6 @@ export function PersonalizedContent({ selectedSkills }: PersonalizedContentProps
 
   return (
     <div className="space-y-6">
-      <Card>
-        <CardHeader>
-          <CardTitle className="font-headline">Your Selected Skills</CardTitle>
-        </CardHeader>
-        <CardContent>
-          <div className="flex flex-wrap gap-2">
-            {selectedSkills.map(skill => (
-              <Badge key={skill} variant="secondary">{skill}</Badge>
-            ))}
-          </div>
-        </CardContent>
-      </Card>
-      
       <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
         <Card>
           <CardHeader>

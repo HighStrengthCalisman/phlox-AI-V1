@@ -34,7 +34,7 @@ import { updateUserSkills } from '@/lib/firestore';
 export default function HomePage() {
   const { user, userProfile, loading } = useAuth();
   const router = useRouter();
-  const [selectedSkills, setSelectedSkills] = useState<string[]>(userProfile?.selectedSkills || []);
+  const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
 
   useEffect(() => {
     if (userProfile?.selectedSkills) {
@@ -162,13 +162,17 @@ export default function HomePage() {
         <div className="space-y-2">
           <h2 className="text-3xl font-headline icon-gradient">Your personalized journey</h2>
           <p className="text-muted-foreground">
-            {selectedSkills.length === 0 ? "choose any 3 skills at a time that's fits your interest" : "Your personalized learning path is ready. Explore curated content based on your selections."}
+            choose any 3 skills at a time that you want to learn
           </p>
         </div>
-        {selectedSkills.length === 0 ? (
-          <SkillSelector onSkillsSelected={handleSkillsSelected} />
-        ) : (
-          <PersonalizedContent selectedSkills={selectedSkills} />
+        <SkillSelector 
+          initialSkills={selectedSkills} 
+          onSkillsSelected={handleSkillsSelected} 
+        />
+        {selectedSkills.length > 0 && (
+          <div className="pt-6">
+            <PersonalizedContent selectedSkills={selectedSkills} />
+          </div>
         )}
       </section>
 

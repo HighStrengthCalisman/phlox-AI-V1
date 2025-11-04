@@ -7,14 +7,14 @@ import { skills } from '@/lib/data';
 import { SkillCard } from '@/components/explore/SkillCard';
 import { cn } from '@/lib/utils';
 import { motion, AnimatePresence } from 'framer-motion';
-import { Card, CardContent } from '@/components/ui/card';
 
 interface SkillSelectorProps {
+  initialSkills: string[];
   onSkillsSelected: (selectedSkills: string[]) => void;
 }
 
-export function SkillSelector({ onSkillsSelected }: SkillSelectorProps) {
-  const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
+export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelectorProps) {
+  const [selectedSkills, setSelectedSkills] = useState<string[]>(initialSkills);
   const [showError, setShowError] = useState(false);
 
   const handleSkillClick = (skillName: string) => {
@@ -66,7 +66,7 @@ export function SkillSelector({ onSkillsSelected }: SkillSelectorProps) {
           disabled={selectedSkills.length !== 3}
           className="w-full max-w-sm"
         >
-          Generate My Learning Path
+          Update My Learning Path
         </Button>
         <AnimatePresence>
           {showError && (
