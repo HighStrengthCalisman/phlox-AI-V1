@@ -30,11 +30,15 @@ import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
 import { SkillSelector } from '@/components/home/SkillSelector';
 import { PersonalizedContent } from '@/components/home/PersonalizedContent';
 import { updateUserSkills } from '@/lib/firestore';
+import { cn } from '@/lib/utils';
+
+type FilterType = 'all' | 'notes' | 'courses';
 
 export default function HomePage() {
   const { user, userProfile, loading } = useAuth();
   const router = useRouter();
   const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
+  const [activeFilter, setActiveFilter] = useState<FilterType>('all');
 
   useEffect(() => {
     if (userProfile?.selectedSkills) {
@@ -75,6 +79,21 @@ export default function HomePage() {
       </div>
     );
   }
+
+  const PillButton = ({ filter, label }: { filter: FilterType; label: string }) => (
+    <Button
+      onClick={() => setActiveFilter(filter)}
+      variant="outline"
+      className={cn(
+        "rounded-full border-primary/30 text-sm h-8 transition-all duration-300",
+        activeFilter === filter
+          ? "pill-gradient text-black font-semibold border-transparent"
+          : "bg-transparent text-muted-foreground"
+      )}
+    >
+      {label}
+    </Button>
+  );
 
   return (
     <div className="space-y-8">
@@ -121,22 +140,27 @@ export default function HomePage() {
       </div>
 
       <section className="space-y-4">
-        <div className='space-y-2'>
+        <div className='space-y-4'>
             <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
+            <div className="flex gap-2">
+                <PillButton filter="all" label="All" />
+                <PillButton filter="notes" label="Notes" />
+                <PillButton filter="courses" label="Courses" />
+            </div>
         </div>
         <Carousel opts={{ align: 'start', loop: false }} className="w-full">
           <CarouselContent className="-ml-2">
-            {vibecodingNote && (
+            {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
                 <CarouselItem className="basis-1/2 md:basis-1/3 pl-2">
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
-            {otherNotes.map((note) => (
+            {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map((note) => (
               <CarouselItem key={note.id} className="basis-1/2 md:basis-1/3 pl-2">
                 <NoteCarouselCard note={note} />
               </CarouselItem>
             ))}
-            {quickStartCourses.map((course) => (
+            {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
               <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-2/3 pl-2">
                 <HorizontalCourseCard course={course} />
               </CarouselItem>
