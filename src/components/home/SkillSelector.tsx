@@ -76,7 +76,8 @@ export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelector
             >
               <Button
                 onClick={handleSubmit}
-                className="w-full"
+                variant="outline"
+                className="search-gradient relative w-full justify-center text-white border border-primary/50 h-10 text-sm"
               >
                 Update My Learning Path
               </Button>
