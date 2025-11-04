@@ -12,6 +12,15 @@ export const skills: Skill[] = [
   { id: 'social-media', name: 'AI for Social Media Content', description: 'Create engaging social media content at scale.', gradient: 'from-fuchsia-500 to-pink-600', color: 'bg-pink-600' },
   { id: 'presentations', name: 'AI for Presentations', description: 'Craft compelling presentations with AI-powered tools.', gradient: 'from-yellow-500 to-amber-600', color: 'bg-yellow-600' },
   { id: 'data-analysis', name: 'Data Analysis with AI', description: 'Uncover insights from your data using machine learning.', gradient: 'from-indigo-400 to-purple-500', color: 'bg-indigo-500' },
+  { id: 'presentations-docs', name: 'AI for Presentations & Documents', description: 'Craft compelling presentations and documents with AI-powered tools.', gradient: 'from-yellow-500 to-amber-600', color: 'bg-yellow-600'},
+  { id: 'chatbot-creation', name: 'Chatbot Creation', description: 'Build and deploy intelligent and conversational chatbots.', gradient: 'from-blue-500 to-cyan-500', color: 'bg-blue-500'},
+  { id: 'business-productivity', name: 'AI in Business & Productivity', description: 'Enhance your business operations and personal productivity with AI.', gradient: 'from-green-500 to-teal-500', color: 'bg-green-500'},
+  { id: 'research-learning', name: 'AI for Research & Learning', description: 'Accelerate your research and learning process with AI assistants.', gradient: 'from-indigo-500 to-blue-600', color: 'bg-indigo-500'},
+  { id: 'personal-branding', name: 'AI for Personal Branding & Portfolio', description: 'Build and manage your personal brand with AI-driven insights.', gradient: 'from-pink-500 to-rose-500', color: 'bg-pink-500'},
+  { id: 'video-editing', name: 'AI for Video Editing & Motion Graphics', description: 'Automate and enhance your video editing and motion graphics workflow.', gradient: 'from-red-500 to-orange-600', color: 'bg-red-500'},
+  { id: 'music-audio', name: 'AI in Music & Audio Generation', description: 'Create and manipulate music and audio with generative AI models.', gradient: 'from-purple-500 to-fuchsia-500', color: 'bg-purple-500'},
+  { id: 'e-commerce', name: 'AI for E-Commerce', description: 'Optimize your e-commerce business with AI-powered solutions.', gradient: 'from-cyan-500 to-sky-500', color: 'bg-cyan-500'},
+  { id: 'everyday-life', name: 'AI for Everyday Life', description: 'Discover how AI can assist you in your daily routines and tasks.', gradient: 'from-lime-500 to-green-600', color: 'bg-lime-500'},
 ];
 
 export const templates: Template[] = [

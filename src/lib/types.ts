@@ -64,4 +64,13 @@ export const ALL_SKILLS = [
   'AI for Social Media Content',
   'AI for Presentations',
   'Data Analysis with AI',
+  'AI for Presentations & Documents',
+  'Chatbot Creation',
+  'AI in Business & Productivity',
+  'AI for Research & Learning',
+  'AI for Personal Branding & Portfolio',
+  'AI for Video Editing & Motion Graphics',
+  'AI in Music & Audio Generation',
+  'AI for E-Commerce',
+  'AI for Everyday Life',
 ];
