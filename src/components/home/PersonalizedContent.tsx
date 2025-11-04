@@ -9,6 +9,7 @@ import {
 import { getSkillBasedContent, SkillBasedContentOutput } from '@/ai/flows/skill-based-content-retrieval';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
+import { motion } from 'framer-motion';
 
 interface PersonalizedContentProps {
   selectedSkills: string[];
