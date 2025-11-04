@@ -1,3 +1,4 @@
+
 export type UserProfile = {
   uid: string;
   email: string | null;
@@ -62,7 +63,6 @@ export const ALL_SKILLS = [
   'Content Writing with AI',
   'AI for Marketing & Ads',
   'AI for Social Media Content',
-  'AI for Presentations',
   'Data Analysis with AI',
   'AI for Presentations & Documents',
   'Chatbot Creation',

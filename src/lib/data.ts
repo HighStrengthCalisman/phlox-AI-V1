@@ -1,3 +1,4 @@
+
 import type { Template, Tournament, Skill, Course, Note } from './types';
 import placeholderImages from './placeholder-images.json';
 
@@ -10,7 +11,6 @@ export const skills: Skill[] = [
   { id: 'content-writing', name: 'Content Writing with AI', description: 'Generate high-quality written content for any purpose.', gradient: 'from-green-500 to-emerald-600', color: 'bg-green-600' },
   { id: 'marketing-ads', name: 'AI for Marketing & Ads', description: 'Optimize your marketing campaigns and ad spend with AI.', gradient: 'from-rose-500 to-red-600', color: 'bg-red-600' },
   { id: 'social-media', name: 'AI for Social Media Content', description: 'Create engaging social media content at scale.', gradient: 'from-fuchsia-500 to-pink-600', color: 'bg-pink-600' },
-  { id: 'presentations', name: 'AI for Presentations', description: 'Craft compelling presentations with AI-powered tools.', gradient: 'from-yellow-500 to-amber-600', color: 'bg-yellow-600' },
   { id: 'data-analysis', name: 'Data Analysis with AI', description: 'Uncover insights from your data using machine learning.', gradient: 'from-indigo-400 to-purple-500', color: 'bg-indigo-500' },
   { id: 'presentations-docs', name: 'AI for Presentations & Documents', description: 'Craft compelling presentations and documents with AI-powered tools.', gradient: 'from-yellow-500 to-amber-600', color: 'bg-yellow-600'},
   { id: 'chatbot-creation', name: 'Chatbot Creation', description: 'Build and deploy intelligent and conversational chatbots.', gradient: 'from-blue-500 to-cyan-500', color: 'bg-blue-500'},
