@@ -33,12 +33,15 @@ import { updateUserSkills } from '@/lib/firestore';
 import { cn } from '@/lib/utils';
 
 type FilterType = 'all' | 'notes' | 'courses';
+type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
+
 
 export default function HomePage() {
   const { user, userProfile, loading } = useAuth();
   const router = useRouter();
   const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
+  const [activeSoftwareFilter, setActiveSoftwareFilter] = useState<SoftwareFilterType>('all');
 
   useEffect(() => {
     if (userProfile?.selectedSkills) {
@@ -68,7 +71,17 @@ export default function HomePage() {
   };
 
   const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 4);
-  const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
+  
+  const allSoftwareCourses = courses.filter(c => c.type === 'circle');
+  const softwareCourses = allSoftwareCourses.filter(course => {
+    if (activeSoftwareFilter === 'all') return true;
+    if (activeSoftwareFilter === 'ML') return course.skill === 'Machine Learning';
+    if (activeSoftwareFilter === 'Data') return course.skill === 'Data Science';
+    if (activeSoftwareFilter === 'NLP') return course.skill === 'Natural Language Processing';
+    if (activeSoftwareFilter === 'CV') return course.skill === 'Computer Vision';
+    return false;
+  });
+
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
   const otherNotes = notes.filter(n => n.id !== 'note-vibecoding');
   
@@ -80,13 +93,13 @@ export default function HomePage() {
     );
   }
 
-  const PillButton = ({ filter, label }: { filter: FilterType; label: string }) => (
+  const PillButton = ({ filter, label, action, active }: { filter: any; label: string, action: (f: any) => void, active: boolean }) => (
     <Button
-      onClick={() => setActiveFilter(filter)}
+      onClick={() => action(filter)}
       variant="outline"
       className={cn(
         "rounded-full border-primary/30 text-sm h-8 transition-all duration-300",
-        activeFilter === filter
+        active
           ? "pill-gradient text-black font-semibold border-transparent"
           : "bg-transparent text-muted-foreground"
       )}
@@ -142,10 +155,10 @@ export default function HomePage() {
       <section className="space-y-4">
         <div className='space-y-4'>
             <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
-            <div className="flex gap-2">
-                <PillButton filter="all" label="All" />
-                <PillButton filter="notes" label="Notes" />
-                <PillButton filter="courses" label="Courses" />
+            <div className="flex gap-2 flex-wrap">
+                <PillButton filter="all" label="All" action={setActiveFilter} active={activeFilter === 'all'} />
+                <PillButton filter="notes" label="Notes" action={setActiveFilter} active={activeFilter === 'notes'} />
+                <PillButton filter="courses" label="Courses" action={setActiveFilter} active={activeFilter === 'courses'} />
             </div>
         </div>
         <Carousel opts={{ align: 'start', loop: false }} className="w-full">
@@ -170,7 +183,16 @@ export default function HomePage() {
       </section>
       
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
+        <div className='space-y-4'>
+            <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
+            <div className="flex gap-2 flex-wrap">
+                <PillButton filter="all" label="All" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'all'} />
+                <PillButton filter="ML" label="ML" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'ML'} />
+                <PillButton filter="Data" label="Data" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'Data'} />
+                <PillButton filter="NLP" label="NLP" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'NLP'} />
+                <PillButton filter="CV" label="CV" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'CV'} />
+            </div>
+        </div>
         <Carousel opts={{ align: 'start' }} className="w-full">
           <CarouselContent>
             {softwareCourses.map((course) => (
@@ -184,7 +206,7 @@ export default function HomePage() {
       
       <section className="space-y-6">
         <div className="space-y-2">
-          <h2 className="text-3xl font-headline icon-gradient">Your personalized journey</h2>
+          <h2 className="text-2xl font-headline icon-gradient">Your personalized journey</h2>
           <p className="text-muted-foreground">
             choose any 3 skills at a time that you want to learn
           </p>
@@ -203,3 +225,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
