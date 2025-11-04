@@ -11,7 +11,7 @@ import { VibecodingExperience } from '@/components/notes/VibecodingExperience';
 export default function NotePage({ params }: { params: { noteId: string } }) {
   const note = notes.find(n => n.id === params.noteId);
 
-  if (!note) {
+  if (!note || note.id === 'note-vibecoding') {
     notFound();
   }
 

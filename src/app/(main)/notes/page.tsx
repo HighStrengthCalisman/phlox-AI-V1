@@ -16,13 +16,13 @@ export default function NotesPage() {
     }
   };
 
-  const vibecodingNote = {
-      id: 'note-vibecoding',
-      title: 'Why Everyone is Talking About Vibecoding',
-      tags: ['Immersive', 'Creative', 'Code'],
-      price: 0,
-      content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.'
-    };
+  const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
+
+  if (!vibecodingNote) {
+      // Handle case where vibecoding note is not found, though it should be in data
+      return <div>Error: Vibecoding note not found.</div>
+  }
+
 
   return (
     <div className="space-y-8">
@@ -33,7 +33,7 @@ export default function NotesPage() {
         </p>
       </div>
       <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-        {notes.map(note => (
+        {notes.filter(n => n.id !== 'note-vibecoding').map(note => (
           <NoteCard 
             key={note.id} 
             note={note} 
