@@ -23,12 +23,14 @@ export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelector
       if (isSelected) {
         return prev.filter(s => s !== skillName);
       }
+      // Prevent selecting more than 3 skills
       if (prev.length < 3) {
         return [...prev, skillName];
       }
       return prev;
     });
-    setShowError(false);
+    // Reset error message if user modifies selection
+    if (showError) setShowError(false);
   };
 
   const handleSubmit = () => {
@@ -38,6 +40,8 @@ export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelector
       setShowError(true);
     }
   };
+
+  const isSelectionComplete = selectedSkills.length === 3;
 
   return (
     <div className="space-y-6">
@@ -50,7 +54,8 @@ export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelector
               onClick={() => handleSkillClick(skill.name)}
               className={cn(
                 'rounded-xl transition-all duration-300',
-                isSelected ? 'ring-2 ring-primary ring-offset-2 ring-offset-background' : 'ring-0'
+                isSelected ? 'ring-2 ring-primary ring-offset-2 ring-offset-background' : 'ring-0',
+                isSelectionComplete && !isSelected ? 'opacity-50' : 'opacity-100'
               )}
               whileHover={{ scale: 1.05 }}
               whileTap={{ scale: 0.95 }}
@@ -61,13 +66,23 @@ export function SkillSelector({ initialSkills, onSkillsSelected }: SkillSelector
         })}
       </div>
       <div className="flex flex-col items-center gap-4">
-        <Button
-          onClick={handleSubmit}
-          disabled={selectedSkills.length !== 3}
-          className="w-full max-w-sm"
-        >
-          Update My Learning Path
-        </Button>
+        <AnimatePresence>
+          {isSelectionComplete && (
+            <motion.div
+              initial={{ opacity: 0, y: 10 }}
+              animate={{ opacity: 1, y: 0 }}
+              exit={{ opacity: 0, y: -10 }}
+              className="w-full max-w-sm"
+            >
+              <Button
+                onClick={handleSubmit}
+                className="w-full"
+              >
+                Update My Learning Path
+              </Button>
+            </motion.div>
+          )}
+        </AnimatePresence>
         <AnimatePresence>
           {showError && (
             <motion.p
