@@ -27,14 +27,31 @@ import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
+import { SkillSelector } from '@/components/home/SkillSelector';
+import { PersonalizedContent } from '@/components/home/PersonalizedContent';
+import { updateUserSkills } from '@/lib/firestore';
 
 export default function HomePage() {
-  const { user, userProfile } = useAuth();
+  const { user, userProfile, loading } = useAuth();
   const router = useRouter();
+  const [selectedSkills, setSelectedSkills] = useState<string[]>(userProfile?.selectedSkills || []);
+
+  useEffect(() => {
+    if (userProfile?.selectedSkills) {
+      setSelectedSkills(userProfile.selectedSkills);
+    }
+  }, [userProfile?.selectedSkills]);
 
   const handleLogout = async () => {
     await signOut(auth);
     router.push('/login');
+  };
+  
+  const handleSkillsSelected = async (skills: string[]) => {
+    if (user) {
+      await updateUserSkills(user.uid, skills);
+    }
+    setSelectedSkills(skills);
   };
 
   const getInitials = (name: string | null | undefined) => {
@@ -50,6 +67,14 @@ export default function HomePage() {
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
   const otherNotes = notes.filter(n => n.id !== 'note-vibecoding');
+  
+  if (loading) {
+    return (
+      <div className="flex h-screen w-full items-center justify-center">
+        <div className="h-16 w-16 animate-spin rounded-full border-4 border-primary border-t-transparent" />
+      </div>
+    );
+  }
 
   return (
     <div className="space-y-8">
@@ -131,6 +156,20 @@ export default function HomePage() {
             ))}
           </CarouselContent>
         </Carousel>
+      </section>
+      
+      <section className="space-y-6">
+        <div className="space-y-2">
+          <h2 className="text-3xl font-headline icon-gradient">Your personalized journey</h2>
+          <p className="text-muted-foreground">
+            {selectedSkills.length === 0 ? "choose any 3 skills at a time that's fits your interest" : "Your personalized learning path is ready. Explore curated content based on your selections."}
+          </p>
+        </div>
+        {selectedSkills.length === 0 ? (
+          <SkillSelector onSkillsSelected={handleSkillsSelected} />
+        ) : (
+          <PersonalizedContent selectedSkills={selectedSkills} />
+        )}
       </section>
 
     </div>
