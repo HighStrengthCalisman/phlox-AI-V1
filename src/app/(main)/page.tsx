@@ -1,8 +1,8 @@
+
 'use client';
 
 import { useState, useEffect } from 'react';
 import { useAuth } from '@/lib/auth';
-import { SkillSelector } from '@/components/dashboard/SkillSelector';
 import { Button } from '@/components/ui/button';
 import { LogOut, User as UserIcon } from 'lucide-react';
 import {
@@ -26,20 +26,12 @@ import { signOut } from 'firebase/auth';
 import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
-import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
 import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
 
 export default function HomePage() {
   const { user, userProfile } = useAuth();
-  const [skillsSelected, setSkillsSelected] = useState(false);
   const router = useRouter();
 
-  useEffect(() => {
-    if (userProfile?.selectedSkills && userProfile.selectedSkills.length >= 3) {
-      setSkillsSelected(true);
-    }
-  }, [userProfile]);
-  
   const handleLogout = async () => {
     await signOut(auth);
     router.push('/login');
@@ -58,34 +50,6 @@ export default function HomePage() {
   const softwareCourses = courses.filter(c => c.type === 'circle').slice(0, 5);
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
   const otherNotes = notes.filter(n => n.id !== 'note-vibecoding');
-
-
-  const YourPersonalizedJourney = () => {
-    if (skillsSelected) {
-      const selectedSkillDetails = skills.filter(skill => userProfile?.selectedSkills.includes(skill.name));
-
-      return (
-        <section className="space-y-6">
-            <h2 className="text-2xl font-headline icon-gradient">Your Personalized Journey</h2>
-            <Card>
-                <CardHeader>
-                    <CardTitle>Curated For You</CardTitle>
-                    <CardDescription>Content, challenges, and projects based on your selected skills.</CardDescription>
-                </CardHeader>
-                <CardContent>
-                    <div className="flex flex-col items-center justify-center rounded-lg border-2 border-dashed border-muted-foreground/30 py-12 text-center">
-                        <h3 className="text-lg font-headline">Personalized Content Coming Soon!</h3>
-                        <p className="mt-2 max-w-md text-sm text-muted-foreground">
-                            You&apos;ve selected: {selectedSkillDetails.map(s => s.name).join(', ')}. We are preparing your personalized learning path.
-                        </p>
-                    </div>
-                </CardContent>
-            </Card>
-        </section>
-      );
-    }
-    return <SkillSelector onSkillsUpdated={() => setSkillsSelected(true)} />;
-  }
 
   return (
     <div className="space-y-8">
@@ -168,8 +132,6 @@ export default function HomePage() {
           </CarouselContent>
         </Carousel>
       </section>
-
-      <YourPersonalizedJourney />
 
     </div>
   );
