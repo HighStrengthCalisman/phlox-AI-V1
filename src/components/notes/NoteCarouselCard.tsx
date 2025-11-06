@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -18,6 +19,10 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   const [isLiked, setIsLiked] = useState(false);
 
   const handleNoteClick = () => {
+    if (note.id.startsWith('note-quickstart')) {
+      // For now, don't navigate anywhere for quickstart notes
+      return;
+    }
     if (note.id === 'note-vibecoding') {
       router.push(`/notes/view/what-is-vibecoding`);
     } else {
@@ -28,7 +33,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full"
+      className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full aspect-video"
     >
       <Card className="bg-black !border-none !shadow-none h-full flex flex-col px-6 pt-6 pb-4 rounded-3xl">
         <div className="relative z-10 space-y-4 flex-grow flex flex-col h-full">

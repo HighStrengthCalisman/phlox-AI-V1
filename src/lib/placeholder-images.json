@@ -143,6 +143,14 @@
     "note-vibecoding": {
       "url": "https://picsum.photos/seed/502/600/300",
       "hint": "abstract technology"
+    },
+    "note-quickstart-1": {
+      "url": "https://picsum.photos/seed/503/600/400",
+      "hint": "light bulb"
+    },
+    "note-quickstart-2": {
+      "url": "https://picsum.photos/seed/504/600/400",
+      "hint": "abstract waves"
     }
   }
 }

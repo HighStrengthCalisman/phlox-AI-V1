@@ -10,7 +10,6 @@ import {
   CarouselContent,
   CarouselItem,
 } from '@/components/ui/carousel';
-import { HorizontalCourseCard } from '@/components/shared/HorizontalCourseCard';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
 import { courses, notes, skills } from '@/lib/data';
 import {
@@ -69,8 +68,6 @@ export default function HomePage() {
     }
     return name.slice(0, 2);
   };
-
-  const quickStartCourses = courses.filter(c => c.type === 'horizontal').slice(0, 4);
   
   const allSoftwareCourses = courses.filter(c => c.type === 'circle');
   const softwareCourses = allSoftwareCourses.filter(course => {
@@ -83,6 +80,7 @@ export default function HomePage() {
   });
 
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
+  const otherNotes = notes.filter(n => n.id.startsWith('note-quickstart'));
   
   if (loading) {
     return (
@@ -168,7 +166,11 @@ export default function HomePage() {
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
-            
+            {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map(note => (
+                <CarouselItem key={note.id} className="pl-4 basis-[80%] md:basis-1/3">
+                    <NoteCarouselCard note={note} />
+                </CarouselItem>
+            ))}
           </CarouselContent>
         </Carousel>
       </section>
@@ -218,15 +220,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
-
-    
-
-    
-
-    
-
-    
-
-    

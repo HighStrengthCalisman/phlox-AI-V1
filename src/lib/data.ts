@@ -141,5 +141,19 @@ export const notes: Note[] = [
     price: 0,
     content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
     badge: 'Featured'
+  },
+  {
+    id: 'note-quickstart-1',
+    title: 'The Art of the Prompt',
+    tags: ['Prompt Engineering', 'GenAI', 'Beginner'],
+    price: 0,
+    content: 'Learn how to craft effective prompts to get the most out of large language models. This note covers the basics of prompt engineering, including techniques like zero-shot, few-shot, and chain-of-thought prompting.'
+  },
+  {
+    id: 'note-quickstart-2',
+    title: 'Getting Started with Generative AI',
+    tags: ['GenAI', 'Introduction', 'Images'],
+    price: 0,
+    content: 'A beginner-friendly introduction to the world of generative AI. This note explores what generative AI is, how it works, and how you can start creating your own images, text, and more.'
   }
 ];
