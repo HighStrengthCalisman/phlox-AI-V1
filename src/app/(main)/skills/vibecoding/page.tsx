@@ -72,8 +72,8 @@ export default function VibecodingPage() {
             Software
           </Button>
         </div>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {note && <div className='h-[160px] w-[240px]'><NoteCard note={note} onClick={() => handleNoteClick(note.id)} /></div>}
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+          {note && <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />}
         </div>
       </section>
 
@@ -95,8 +95,8 @@ export default function VibecodingPage() {
             Order
           </Button>
         </div>
-         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-           <div className='h-[160px] w-[240px]'><NoteCard note={fineTuningNote} onClick={() => {}} /></div>
+         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+           <NoteCard note={fineTuningNote} onClick={() => {}} />
         </div>
       </section>
     </div>

@@ -1,3 +1,4 @@
+
 'use client';
 
 import { Button } from '@/components/ui/button';
@@ -19,15 +20,15 @@ export function NoteCard({ note, onClick }: NoteCardProps) {
   return (
     <div 
         onClick={onClick}
-        className="relative group cursor-pointer rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]"
+        className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]"
     >
-      <Card className="p-6 bg-black !border-none !shadow-none h-full">
+      <Card className="p-6 bg-black !border-none !shadow-none h-full rounded-3xl">
         <div className="relative z-10 space-y-6">
           <Badge variant="secondary" className="bg-primary/20 text-primary-foreground border-primary/30 text-sm">
             Note
           </Badge>
           
-          <h3 className="text-3xl font-bold font-headline text-white h-24">
+          <h3 className="text-xl font-bold font-headline text-white h-20">
               {note.title}
           </h3>
           
