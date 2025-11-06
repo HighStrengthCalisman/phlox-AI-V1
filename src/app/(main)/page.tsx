@@ -168,11 +168,7 @@ export default function HomePage() {
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
-            {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
-              <CarouselItem key={course.id} className="pl-4 basis-full md:basis-1/2">
-                 <HorizontalCourseCard course={course} />
-              </CarouselItem>
-            ))}
+            
           </CarouselContent>
         </Carousel>
       </section>
