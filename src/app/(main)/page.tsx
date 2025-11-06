@@ -83,7 +83,6 @@ export default function HomePage() {
   });
 
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
-  const otherNotes = notes.filter(n => n.id !== 'note-vibecoding');
   
   if (loading) {
     return (
@@ -223,8 +222,6 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
 
     
 
