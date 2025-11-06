@@ -17,7 +17,7 @@ export function HorizontalCourseCard({ course }: HorizontalCourseCardProps) {
 
   return (
     <div className="group relative rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]">
-      <Card className="bg-card !border-none !shadow-none">
+      <Card className="bg-black !border-none !shadow-none">
         <div className="relative">
           <Image
             src={image.url}

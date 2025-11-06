@@ -44,6 +44,26 @@ export function PersonalizedContent({ selectedSkills }: PersonalizedContentProps
   if (loading) {
     return (
         <div className="space-y-6">
+            <Card>
+                <CardHeader>
+                    <Skeleton className="h-6 w-2/3" />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                    <Skeleton className="h-4 w-full" />
+                    <Skeleton className="h-4 w-full" />
+                    <Skeleton className="h-4 w-3/4" />
+                </CardContent>
+            </Card>
+             <Card>
+                <CardHeader>
+                    <Skeleton className="h-6 w-1/2" />
+                </CardHeader>
+                <CardContent className="space-y-2">
+                    <Skeleton className="h-4 w-full" />
+                    <Skeleton className="h-4 w-full" />
+                    <Skeleton className="h-4 w-5/6" />
+                </CardContent>
+            </Card>
         </div>
     );
   }
@@ -53,7 +73,32 @@ export function PersonalizedContent({ selectedSkills }: PersonalizedContentProps
   }
 
   return (
-    <div className="space-y-6">
-    </div>
+    <motion.div 
+        className="space-y-6"
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        transition={{ duration: 0.5 }}
+    >
+      <Card>
+        <CardHeader>
+          <CardTitle>Your Learning Path</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <ul className="list-decimal list-inside space-y-2">
+            {learningPath.suggestions.map((suggestion, index) => (
+              <li key={index}>{suggestion.replace(/^\d+\.\s/, '')}</li>
+            ))}
+          </ul>
+        </CardContent>
+      </Card>
+       <Card>
+        <CardHeader>
+          <CardTitle>Curated Content for You</CardTitle>
+        </CardHeader>
+        <CardContent>
+          <p className="text-muted-foreground">{curatedContent.curatedContent}</p>
+        </CardContent>
+      </Card>
+    </motion.div>
   );
 }
