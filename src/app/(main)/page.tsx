@@ -27,7 +27,7 @@ import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
 import { SkillSelector } from '@/components/home/SkillSelector';
-import { PersonalizedContent } from '@/components/home/PersonalizedContent';
+import { PersonalizedJourney } from '@/components/home/PersonalizedJourney';
 import { updateUserSkills } from '@/lib/firestore';
 import { cn } from '@/lib/utils';
 import React from 'react';
@@ -174,7 +174,7 @@ export default function HomePage() {
             >
               <CarouselContent>
                 {allNotes.map((note) => (
-                  <CarouselItem key={note.id} className="basis-[90%] md:basis-1/2">
+                  <CarouselItem key={note.id} className="basis-[90%] md:basis-1/2 lg:basis-1/3">
                     {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
                   </CarouselItem>
                 ))}
@@ -220,7 +220,7 @@ export default function HomePage() {
         />
         {selectedSkills.length > 0 && (
           <div className="pt-6">
-            <PersonalizedContent selectedSkills={selectedSkills} />
+            <PersonalizedJourney selectedSkills={selectedSkills} />
           </div>
         )}
       </section>
@@ -228,7 +228,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
-    
-    

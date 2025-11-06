@@ -11,11 +11,11 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Skeleton } from '@/components/ui/skeleton';
 import { motion } from 'framer-motion';
 
-interface PersonalizedContentProps {
+interface StartWithBasicsProps {
   selectedSkills: string[];
 }
 
-export function PersonalizedContent({ selectedSkills }: PersonalizedContentProps) {
+export function StartWithBasics({ selectedSkills }: StartWithBasicsProps) {
   const [learningPath, setLearningPath] = useState<PersonalizedLearningPathSuggestionsOutput | null>(null);
   const [curatedContent, setCuratedContent] = useState<SkillBasedContentOutput | null>(null);
   const [loading, setLoading] = useState(true);
