@@ -98,10 +98,10 @@ export default function HomePage() {
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-lg border-primary/30 text-sm h-8 transition-all duration-300",
+        "rounded-lg text-sm h-8 transition-all duration-300",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white"
+          : "bg-transparent text-white border border-primary/30"
       )}
     >
       {label}
@@ -197,7 +197,9 @@ export default function HomePage() {
           <CarouselContent>
             {softwareCourses.map((course) => (
               <CarouselItem key={course.id} className="basis-1/3 sm:basis-1/4 md:basis-1/5 lg:basis-1/6">
-                <CircleCourseCard course={course} />
+                <div className="rounded-full bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] transition-all group-hover:from-[rgba(131,97,255,0.7)] group-hover:to-[rgba(55,6,235,0.7)]">
+                  <CircleCourseCard course={course} />
+                </div>
               </CarouselItem>
             ))}
           </CarouselContent>
