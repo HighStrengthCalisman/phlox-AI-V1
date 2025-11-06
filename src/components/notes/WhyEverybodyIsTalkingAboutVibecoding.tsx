@@ -71,3 +71,4 @@ export function WhyEverybodyIsTalkingAboutVibecoding({ note }: WhyEverybodyIsTal
 }
 
     
+    
