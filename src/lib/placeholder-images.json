@@ -106,6 +106,10 @@
     }
   },
   "skills": {
+    "vibecoding": {
+      "url": "https://picsum.photos/seed/400/800/600",
+      "hint": "pine needles"
+    },
     "ml": {
       "url": "https://picsum.photos/seed/401/800/600",
       "hint": "machine learning"

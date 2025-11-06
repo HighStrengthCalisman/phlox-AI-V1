@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useRouter } from 'next/navigation';
@@ -14,7 +15,13 @@ export function SkillCard({ skill }: SkillCardProps) {
 
   const handleClick = (e: React.MouseEvent<HTMLDivElement>) => {
     // Prevent navigation if the click is coming from within the skill selector
-    if (!(e.currentTarget.closest('[data-skill-selector-card]'))) {
+    if (e.currentTarget.closest('[data-skill-selector-card]')) {
+      return;
+    }
+    
+    if (skill.id === 'vibecoding') {
+      router.push(`/skills/vibecoding`);
+    } else {
       router.push(`/skills/${skill.id}`);
     }
   };
@@ -29,7 +36,6 @@ export function SkillCard({ skill }: SkillCardProps) {
     'marketing-ads': { from: '#ef4444', to: '#e11d48' },
     'social-media': { from: '#d946ef', to: '#ec4899' },
     'data-analysis': { from: '#facc15', to: '#f59e0b' },
-    'presentations': { from: '#818cf8', to: '#3b82f6' },
     'presentations-docs': { from: '#818cf8', to: '#3b82f6' },
     'chatbot-creation': { from: '#38bdf8', to: '#06b6d4' },
     'business-productivity': { from: '#a3e635', to: '#22c55e' },
