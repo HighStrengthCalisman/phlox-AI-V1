@@ -165,7 +165,7 @@ export default function HomePage() {
         <Carousel opts={{ align: 'start', loop: false }} className="w-full">
           <CarouselContent className="-ml-4">
             {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
-                <CarouselItem className="pl-4 basis-full md:basis-1/2">
+                <CarouselItem className="pl-4 basis-[90%] md:basis-1/2">
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
@@ -223,6 +223,8 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
 
     
 
