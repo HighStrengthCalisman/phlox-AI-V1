@@ -101,7 +101,7 @@ export default function HomePage() {
         "rounded-lg border-primary/30 text-sm h-8 transition-all duration-300",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "search-gradient text-white"
+          : "bg-transparent text-white"
       )}
     >
       {label}
@@ -165,17 +165,17 @@ export default function HomePage() {
           <CarouselContent className="-ml-2">
             {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
                 <CarouselItem className="basis-1/2 md:basis-1/3 pl-2">
-                    <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
+                    <div className='h-[160px] w-full'><WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} /></div>
                 </CarouselItem>
             )}
             {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map((note) => (
               <CarouselItem key={note.id} className="basis-1/2 md:basis-1/3 pl-2">
-                <NoteCarouselCard note={note} />
+                <div className='h-[160px] w-full'><NoteCarouselCard note={note} /></div>
               </CarouselItem>
             ))}
             {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
               <CarouselItem key={course.id} className="basis-full md:basis-1/2 pl-2">
-                <HorizontalCourseCard course={course} />
+                 <div className='h-[160px] w-full'><HorizontalCourseCard course={course} /></div>
               </CarouselItem>
             ))}
           </CarouselContent>
@@ -225,6 +225,8 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
 
     
 
