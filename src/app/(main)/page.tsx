@@ -148,7 +148,7 @@ export default function HomePage() {
         <motion.div className="relative pt-4">
           <Button
             variant="outline"
-            className="search-gradient relative w-full justify-start text-white border border-primary/50 h-10 text-sm"
+            className="search-gradient relative w-full justify-start text-white border-2 border-primary/50 h-10 text-sm"
             onClick={() => router.push('/search')}
           >
             <GradientSearchIcon className="mr-2" />
@@ -229,5 +229,6 @@ export default function HomePage() {
   );
 }
 
+    
     
     
