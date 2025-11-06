@@ -101,7 +101,7 @@ export default function HomePage() {
         "rounded-full text-sm h-9 transition-all duration-300 px-4",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white border-2 border-accent"
+          : "bg-transparent text-white border border-accent"
       )}
     >
       {label}
