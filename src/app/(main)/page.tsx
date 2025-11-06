@@ -101,7 +101,7 @@ export default function HomePage() {
         "rounded-full text-sm h-9 transition-all duration-300 px-4 border",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white border-accent"
+          : "bg-transparent text-white border-accent font-semibold"
       )}
     >
       <Icon className="mr-2 h-4 w-4" />
@@ -228,6 +228,8 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
 
     
 
