@@ -98,10 +98,10 @@ export default function HomePage() {
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-full text-sm h-9 transition-all duration-300 px-4",
+        "rounded-full text-sm h-9 transition-all duration-300 px-4 border",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white border border-accent font-semibold"
+          : "bg-transparent text-white border-accent font-semibold"
       )}
     >
       <Icon className="mr-2 h-4 w-4" />
@@ -169,11 +169,6 @@ export default function HomePage() {
                     <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
-            {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map((note) => (
-              <CarouselItem key={note.id} className="pl-4 basis-full md:basis-1/2">
-                <NoteCarouselCard note={note} />
-              </CarouselItem>
-            ))}
             {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
               <CarouselItem key={course.id} className="pl-4 basis-full md:basis-1/2">
                  <HorizontalCourseCard course={course} />
