@@ -36,7 +36,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
       className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] aspect-video w-[350px]"
     >
       <Card className="bg-black !border-none !shadow-none flex flex-col px-6 pt-6 pb-4 rounded-3xl">
-        <div className="relative z-10 space-y-4 flex-grow flex flex-col h-full">
+        <div className="relative z-10 space-y-4 flex-grow flex flex-col">
           <Badge
             variant="secondary"
             className="bg-primary/20 text-primary-foreground border-primary/30 text-sm w-fit"
@@ -63,7 +63,7 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
             >
               <Heart className="h-5 w-5" />
             </Button>
-            <Button className="w-full rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-base font-semibold">
+            <Button onClick={handleNoteClick} className="w-full rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-base font-semibold">
               Read
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>

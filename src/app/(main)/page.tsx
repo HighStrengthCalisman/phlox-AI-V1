@@ -162,15 +162,15 @@ export default function HomePage() {
             </div>
         </div>
         {(activeFilter === 'all' || activeFilter === 'notes') && (
-           <div className="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
-                <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee">
+           <div className="group w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+                <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee group-hover:[animation-play-state:paused]">
                     {allNotes.map((note) => (
                         <li key={`${note.id}-1`}>
                             {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
                         </li>
                     ))}
                 </ul>
-                 <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee" aria-hidden="true">
+                 <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee group-hover:[animation-play-state:paused]" aria-hidden="true">
                     {allNotes.map((note) => (
                         <li key={`${note.id}-2`}>
                             {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
