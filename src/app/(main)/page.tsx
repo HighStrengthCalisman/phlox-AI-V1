@@ -30,6 +30,7 @@ import { SkillSelector } from '@/components/home/SkillSelector';
 import { PersonalizedContent } from '@/components/home/PersonalizedContent';
 import { updateUserSkills } from '@/lib/firestore';
 import { cn } from '@/lib/utils';
+import React from 'react';
 
 type FilterType = 'all' | 'notes' | 'courses';
 type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
@@ -81,6 +82,7 @@ export default function HomePage() {
 
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
   const otherNotes = notes.filter(n => n.id.startsWith('note-quickstart'));
+  const allNotes = vibecodingNote ? [vibecodingNote, ...otherNotes] : otherNotes;
   
   if (loading) {
     return (
@@ -159,20 +161,24 @@ export default function HomePage() {
                 <PillButton filter="courses" label="Courses" action={setActiveFilter} active={activeFilter === 'courses'} icon={BookOpen} />
             </div>
         </div>
-        <Carousel opts={{ align: 'start', loop: false }} className="w-full">
-          <CarouselContent className="-ml-4">
-            {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
-                <CarouselItem className="pl-4 basis-[90%] md:basis-1/2">
-                    <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
-                </CarouselItem>
-            )}
-            {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map(note => (
-                <CarouselItem key={note.id} className="pl-4 basis-[80%] md:basis-1/3">
-                    <NoteCarouselCard note={note} />
-                </CarouselItem>
-            ))}
-          </CarouselContent>
-        </Carousel>
+        {(activeFilter === 'all' || activeFilter === 'notes') && (
+           <div className="w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
+                <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee">
+                    {allNotes.map((note) => (
+                        <li key={`${note.id}-1`}>
+                            {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
+                        </li>
+                    ))}
+                </ul>
+                 <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee" aria-hidden="true">
+                    {allNotes.map((note) => (
+                        <li key={`${note.id}-2`}>
+                            {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        )}
       </section>
       
       <section className="space-y-6">
