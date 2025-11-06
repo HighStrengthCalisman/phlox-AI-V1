@@ -4,7 +4,7 @@
 import { useState, useEffect } from 'react';
 import { useAuth } from '@/lib/auth';
 import { Button } from '@/components/ui/button';
-import { LogOut, User as UserIcon } from 'lucide-react';
+import { LogOut, User as UserIcon, LayoutGrid, FileText, BookOpen } from 'lucide-react';
 import {
   Carousel,
   CarouselContent,
@@ -93,17 +93,18 @@ export default function HomePage() {
     );
   }
 
-  const PillButton = ({ filter, label, action, active }: { filter: any; label: string, action: (f: any) => void, active: boolean }) => (
+  const PillButton = ({ filter, label, action, active, icon: Icon }: { filter: any; label: string, action: (f: any) => void, active: boolean, icon: React.ElementType }) => (
     <Button
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-full text-sm h-9 transition-all duration-300 px-4",
+        "rounded-full text-sm h-9 transition-all duration-300 px-4 border",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white border border-accent"
+          : "bg-transparent text-white border-accent"
       )}
     >
+      <Icon className="mr-2 h-4 w-4" />
       {label}
     </Button>
   );
@@ -156,9 +157,9 @@ export default function HomePage() {
         <div className='space-y-4'>
             <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
             <div className="flex gap-2 flex-wrap">
-                <PillButton filter="all" label="All" action={setActiveFilter} active={activeFilter === 'all'} />
-                <PillButton filter="notes" label="Notes" action={setActiveFilter} active={activeFilter === 'notes'} />
-                <PillButton filter="courses" label="Courses" action={setActiveFilter} active={activeFilter === 'courses'} />
+                <PillButton filter="all" label="All" action={setActiveFilter} active={activeFilter === 'all'} icon={LayoutGrid} />
+                <PillButton filter="notes" label="Notes" action={setActiveFilter} active={activeFilter === 'notes'} icon={FileText} />
+                <PillButton filter="courses" label="Courses" action={setActiveFilter} active={activeFilter === 'courses'} icon={BookOpen} />
             </div>
         </div>
         <Carousel opts={{ align: 'start', loop: false }} className="w-full">
@@ -186,11 +187,11 @@ export default function HomePage() {
         <div className='space-y-4'>
             <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
             <div className="flex gap-2 flex-wrap">
-                <PillButton filter="all" label="All" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'all'} />
-                <PillButton filter="ML" label="ML" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'ML'} />
-                <PillButton filter="Data" label="Data" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'Data'} />
-                <PillButton filter="NLP" label="NLP" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'NLP'} />
-                <PillButton filter="CV" label="CV" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'CV'} />
+                <PillButton filter="all" label="All" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'all'} icon={LayoutGrid} />
+                <PillButton filter="ML" label="ML" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'ML'} icon={LayoutGrid} />
+                <PillButton filter="Data" label="Data" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'Data'} icon={LayoutGrid} />
+                <PillButton filter="NLP" label="NLP" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'NLP'} icon={LayoutGrid} />
+                <PillButton filter="CV" label="CV" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'CV'} icon={LayoutGrid} />
             </div>
         </div>
         <Carousel opts={{ align: 'start' }} className="w-full">
