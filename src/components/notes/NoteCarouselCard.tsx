@@ -7,6 +7,7 @@ import type { Note } from '@/lib/types';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 import { useRouter } from 'next/navigation';
+import { Card } from '../ui/card';
 
 interface NoteCarouselCardProps {
   note: Note;
@@ -27,46 +28,43 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer p-3 bg-black rounded-xl border border-transparent hover:border-primary/50 transition-colors duration-300 h-full flex flex-col"
+      className="relative group cursor-pointer rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full"
     >
-      <div
-        className="absolute -inset-px bg-gradient-to-r from-primary to-accent rounded-xl opacity-0 group-hover:opacity-100 transition-opacity duration-300"
-        style={{ zIndex: -1 }}
-      ></div>
-
-      <div className="relative z-10 space-y-2 flex-grow flex flex-col">
-        <Badge
-          variant="secondary"
-          className="bg-primary/20 text-primary-foreground border-primary/30 text-xs w-fit"
-        >
-          Note
-        </Badge>
-
-        <h3 className="text-base font-bold font-body text-white flex-grow">
-          {note.title}
-        </h3>
-
-        <div className="flex items-center gap-2 mt-auto">
-          <Button
-            variant="outline"
-            size="icon"
-            className={cn(
-              'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-8 h-8',
-              isLiked && 'bg-accent/20 text-accent fill-accent'
-            )}
-            onClick={e => {
-              e.stopPropagation();
-              setIsLiked(!isLiked);
-            }}
+      <Card className="bg-black !border-none !shadow-none h-full p-3">
+        <div className="relative z-10 space-y-2 flex-grow flex flex-col h-full">
+          <Badge
+            variant="secondary"
+            className="bg-primary/20 text-primary-foreground border-primary/30 text-xs w-fit"
           >
-            <Heart className="h-4 w-4" />
-          </Button>
-          <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-sm font-semibold h-8">
-            Read
-            <ArrowRight className="ml-1 h-4 w-4" />
-          </Button>
+            Note
+          </Badge>
+
+          <h3 className="text-base font-bold font-body text-white flex-grow">
+            {note.title}
+          </h3>
+
+          <div className="flex items-center gap-2 mt-auto">
+            <Button
+              variant="outline"
+              size="icon"
+              className={cn(
+                'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-8 h-8',
+                isLiked && 'bg-accent/20 text-accent fill-accent'
+              )}
+              onClick={e => {
+                e.stopPropagation();
+                setIsLiked(!isLiked);
+              }}
+            >
+              <Heart className="h-4 w-4" />
+            </Button>
+            <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-sm font-semibold h-8">
+              Read
+              <ArrowRight className="ml-1 h-4 w-4" />
+            </Button>
+          </div>
         </div>
-      </div>
+      </Card>
     </div>
   );
 }

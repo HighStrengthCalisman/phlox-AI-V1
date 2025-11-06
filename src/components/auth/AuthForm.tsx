@@ -59,68 +59,70 @@ export function AuthForm({ type, onSubmit, onGoogleSignIn }: AuthFormProps) {
   }
 
   return (
-    <Card className="w-full max-w-sm border-primary/20 shadow-lg shadow-primary/10">
-      <CardHeader>
-        <CardTitle className="text-2xl font-headline">
-          {type === 'login' ? 'Welcome Back' : 'Create an Account'}
-        </CardTitle>
-        <CardDescription>
-          {type === 'login' ? 'Sign in to access your dashboard.' : 'Enter your details to get started.'}
-        </CardDescription>
-      </CardHeader>
-      <CardContent>
-        <Form {...form}>
-          <form onSubmit={form.handleSubmit(handleSubmit)} className="space-y-4">
-            {error && (
-              <Alert variant="destructive">
-                <AlertCircle className="h-4 w-4" />
-                <AlertTitle>Error</AlertTitle>
-                <AlertDescription>{error}</AlertDescription>
-              </Alert>
-            )}
-            <FormField
-              control={form.control}
-              name="email"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>Email</FormLabel>
-                  <FormControl>
-                    <Input placeholder="name@example.com" {...field} />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
+    <div className="w-full max-w-sm rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]">
+      <Card className="border-none bg-card">
+        <CardHeader>
+          <CardTitle className="text-2xl font-headline">
+            {type === 'login' ? 'Welcome Back' : 'Create an Account'}
+          </CardTitle>
+          <CardDescription>
+            {type === 'login' ? 'Sign in to access your dashboard.' : 'Enter your details to get started.'}
+          </CardDescription>
+        </CardHeader>
+        <CardContent>
+          <Form {...form}>
+            <form onSubmit={form.handleSubmit(handleSubmit)} className="space-y-4">
+              {error && (
+                <Alert variant="destructive">
+                  <AlertCircle className="h-4 w-4" />
+                  <AlertTitle>Error</AlertTitle>
+                  <AlertDescription>{error}</AlertDescription>
+                </Alert>
               )}
-            />
-            <FormField
-              control={form.control}
-              name="password"
-              render={({ field }) => (
-                <FormItem>
-                  <FormLabel>Password</FormLabel>
-                  <FormControl>
-                    <Input type="password" placeholder="••••••••" {...field} />
-                  </FormControl>
-                  <FormMessage />
-                </FormItem>
-              )}
-            />
-            <Button type="submit" className="w-full" disabled={loading}>
-              {loading ? (
-                <div className="h-5 w-5 animate-spin rounded-full border-2 border-background border-t-transparent" />
-              ) : (
-                type === 'login' ? 'Login' : 'Sign Up'
-              )}
+              <FormField
+                control={form.control}
+                name="email"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Email</FormLabel>
+                    <FormControl>
+                      <Input placeholder="name@example.com" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <FormField
+                control={form.control}
+                name="password"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Password</FormLabel>
+                    <FormControl>
+                      <Input type="password" placeholder="••••••••" {...field} />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+              <Button type="submit" className="w-full" disabled={loading}>
+                {loading ? (
+                  <div className="h-5 w-5 animate-spin rounded-full border-2 border-background border-t-transparent" />
+                ) : (
+                  type === 'login' ? 'Login' : 'Sign Up'
+                )}
+              </Button>
+            </form>
+          </Form>
+          <Separator className="my-6" />
+          <div className="space-y-4">
+            <Button variant="outline" className="w-full" onClick={handleGoogleSignIn} disabled={loading}>
+              <Chrome className="mr-2 h-4 w-4" />
+              Sign in with Google
             </Button>
-          </form>
-        </Form>
-        <Separator className="my-6" />
-        <div className="space-y-4">
-          <Button variant="outline" className="w-full" onClick={handleGoogleSignIn} disabled={loading}>
-            <Chrome className="mr-2 h-4 w-4" />
-            Sign in with Google
-          </Button>
-        </div>
-      </CardContent>
-    </Card>
+          </div>
+        </CardContent>
+      </Card>
+    </div>
   );
 }

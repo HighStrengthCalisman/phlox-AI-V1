@@ -33,38 +33,40 @@ export default function ProfilePage() {
 
   return (
     <div className="container mx-auto max-w-2xl space-y-8">
-      <Card>
-        <CardHeader className="flex flex-col items-center text-center">
-          <Avatar className="h-24 w-24 mb-4">
-            <AvatarImage src={user?.photoURL ?? undefined} alt={userProfile?.displayName ?? 'User'} />
-            <AvatarFallback className="text-3xl">{getInitials(userProfile?.displayName)}</AvatarFallback>
-          </Avatar>
-          <CardTitle className="text-3xl font-headline">{userProfile?.displayName || 'AI User'}</CardTitle>
-          <CardDescription>{userProfile?.email}</CardDescription>
-        </CardHeader>
-        <CardContent className="space-y-6">
-          <div className="flex justify-around rounded-lg bg-secondary p-4">
-            <div className="text-center">
-              <div className="flex items-center gap-2 text-2xl font-bold text-accent">
-                <Coins />
-                <span>{userProfile?.credits ?? 0}</span>
+      <div className="rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]">
+        <Card className="!border-none !shadow-none bg-card">
+          <CardHeader className="flex flex-col items-center text-center">
+            <Avatar className="h-24 w-24 mb-4">
+              <AvatarImage src={user?.photoURL ?? undefined} alt={userProfile?.displayName ?? 'User'} />
+              <AvatarFallback className="text-3xl">{getInitials(userProfile?.displayName)}</AvatarFallback>
+            </Avatar>
+            <CardTitle className="text-3xl font-headline">{userProfile?.displayName || 'AI User'}</CardTitle>
+            <CardDescription>{userProfile?.email}</CardDescription>
+          </CardHeader>
+          <CardContent className="space-y-6">
+            <div className="flex justify-around rounded-lg bg-secondary p-4">
+              <div className="text-center">
+                <div className="flex items-center gap-2 text-2xl font-bold text-accent">
+                  <Coins />
+                  <span>{userProfile?.credits ?? 0}</span>
+                </div>
+                <p className="text-sm text-muted-foreground">Credits</p>
               </div>
-              <p className="text-sm text-muted-foreground">Credits</p>
-            </div>
-            <div className="text-center">
-              <div className="flex items-center gap-2 text-2xl font-bold text-accent">
-                <ShieldCheck />
-                <span>{unlockedItemsCount}</span>
+              <div className="text-center">
+                <div className="flex items-center gap-2 text-2xl font-bold text-accent">
+                  <ShieldCheck />
+                  <span>{unlockedItemsCount}</span>
+                </div>
+                <p className="text-sm text-muted-foreground">Items Unlocked</p>
               </div>
-              <p className="text-sm text-muted-foreground">Items Unlocked</p>
             </div>
-          </div>
-          <Button onClick={handleLogout} variant="outline" className="w-full">
-            <LogOut className="mr-2 h-4 w-4" />
-            Log Out
-          </Button>
-        </CardContent>
-      </Card>
+            <Button onClick={handleLogout} variant="outline" className="w-full">
+              <LogOut className="mr-2 h-4 w-4" />
+              Log Out
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
     </div>
   );
 }

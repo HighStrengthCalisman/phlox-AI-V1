@@ -54,14 +54,18 @@ export function SkillCard({ skill }: SkillCardProps) {
   };
 
   return (
-    <Card
+    <div
       onClick={handleClick}
       className={cn(
-        'group aspect-video cursor-pointer overflow-hidden rounded-xl p-4 text-white transition-all hover:-translate-y-1 hover:shadow-2xl flex items-center justify-center'
+        'group aspect-video cursor-pointer rounded-2xl p-px transition-all hover:-translate-y-1 bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] shadow-[0_0_15px_rgba(131,97,255,0.5)]'
       )}
-      style={style}
     >
-      <h3 className="text-base font-bold text-center">{skill.name}</h3>
-    </Card>
+      <Card
+        className='h-full w-full flex items-center justify-center !border-none !shadow-none'
+        style={style}
+      >
+        <h3 className="text-base font-bold text-center text-white">{skill.name}</h3>
+      </Card>
+    </div>
   );
 }
