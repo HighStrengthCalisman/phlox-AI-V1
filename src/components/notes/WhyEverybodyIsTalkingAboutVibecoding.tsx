@@ -39,7 +39,7 @@ export function WhyEverybodyIsTalkingAboutVibecoding({ note }: WhyEverybodyIsTal
             Note
           </Badge>
 
-          <h3 className="text-xl font-bold font-headline text-white h-28">
+          <h3 className="text-xl font-bold font-headline text-white h-24">
             {note.title}
           </h3>
 
