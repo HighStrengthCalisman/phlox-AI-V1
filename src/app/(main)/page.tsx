@@ -98,10 +98,10 @@ export default function HomePage() {
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-full text-sm h-9 transition-all duration-300 px-4 border",
+        "rounded-full text-sm h-9 transition-all duration-300 px-4",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
-          : "bg-transparent text-white border-accent font-semibold"
+          : "bg-transparent text-white border border-accent font-semibold"
       )}
     >
       <Icon className="mr-2 h-4 w-4" />
@@ -163,20 +163,20 @@ export default function HomePage() {
             </div>
         </div>
         <Carousel opts={{ align: 'start', loop: false }} className="w-full">
-          <CarouselContent className="-ml-2">
+          <CarouselContent className="-ml-4">
             {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
-                <CarouselItem className="basis-1/2 md:basis-1/3 pl-2">
-                    <div className='h-[160px] w-full'><WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} /></div>
+                <CarouselItem className="pl-4 basis-full md:basis-1/2">
+                    <WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} />
                 </CarouselItem>
             )}
             {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map((note) => (
-              <CarouselItem key={note.id} className="basis-1/2 md:basis-1/3 pl-2">
-                <div className='h-[160px] w-full'><NoteCarouselCard note={note} /></div>
+              <CarouselItem key={note.id} className="pl-4 basis-full md:basis-1/2">
+                <NoteCarouselCard note={note} />
               </CarouselItem>
             ))}
             {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
-              <CarouselItem key={course.id} className="basis-full md:basis-1/2 pl-2">
-                 <div className='h-[160px] w-full'><HorizontalCourseCard course={course} /></div>
+              <CarouselItem key={course.id} className="pl-4 basis-full md:basis-1/2">
+                 <HorizontalCourseCard course={course} />
               </CarouselItem>
             ))}
           </CarouselContent>
@@ -228,8 +228,6 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
 
     
 

@@ -28,39 +28,39 @@ export function WhyEverybodyIsTalkingAboutVibecoding({ note }: WhyEverybodyIsTal
   return (
     <div
       onClick={handleNoteClick}
-      className="relative group cursor-pointer rounded-2xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full"
+      className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full"
     >
-      <Card className="bg-black !border-none !shadow-none h-full flex flex-col p-3">
-        <div className="relative z-10 space-y-1 flex-grow flex flex-col p-1 h-full">
+      <Card className="bg-black !border-none !shadow-none h-full flex flex-col p-6 rounded-3xl">
+        <div className="relative z-10 space-y-4 flex-grow flex flex-col h-full">
           <Badge
             variant="secondary"
-            className="bg-primary/20 text-primary-foreground border-primary/30 text-xs w-fit"
+            className="bg-primary/20 text-primary-foreground border-primary/30 text-sm w-fit"
           >
             Note
           </Badge>
 
-          <h3 className="text-base font-bold font-body text-white flex-grow h-8">
+          <h3 className="text-xl font-bold font-headline text-white h-28">
             {note.title}
           </h3>
 
-          <div className="flex items-center gap-2 mt-auto">
+          <div className="flex items-center gap-4 pt-4 mt-auto">
             <Button
               variant="outline"
               size="icon"
               className={cn(
-                'rounded-md border-accent/50 text-accent bg-accent/10 hover:bg-accent/20 w-6 h-6',
-                isLiked && 'bg-accent/20 text-accent fill-accent'
+                'rounded-lg border-primary/50 text-primary bg-primary/10 hover:bg-primary/20',
+                isLiked && 'bg-primary/20 text-primary fill-primary'
               )}
               onClick={e => {
                 e.stopPropagation();
                 setIsLiked(!isLiked);
               }}
             >
-              <Heart className="h-3 w-3" />
+              <Heart className="h-5 w-5" />
             </Button>
-            <Button className="w-full rounded-md bg-accent hover:bg-accent/90 text-accent-foreground text-xs font-semibold h-6">
+            <Button className="w-full rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-base font-semibold">
               Read
-              <ArrowRight className="ml-1 h-3 w-3" />
+              <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
           </div>
         </div>
