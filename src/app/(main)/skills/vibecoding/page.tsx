@@ -39,7 +39,7 @@ export default function VibecodingPage() {
 
   return (
     <div className="space-y-12">
-      <div className="relative h-[350px] w-full overflow-hidden -mx-4 md:-mx-6 lg:-mx-8 mt-[-32px]">
+      <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
         <Image
           src={heroImage.url}
           alt="Vibecoding"
@@ -48,7 +48,7 @@ export default function VibecodingPage() {
           data-ai-hint={heroImage.hint}
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
-        <div className="absolute bottom-6 left-6 md:left-8">
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
           <h1 className="text-6xl md:text-7xl font-wordmark icon-gradient" style={{ textShadow: '0 0 15px hsl(var(--primary) / 0.5)' }}>
             Vibecoding
           </h1>
