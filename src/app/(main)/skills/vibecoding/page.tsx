@@ -47,7 +47,7 @@ export default function VibecodingPage() {
           className="object-cover"
           data-ai-hint={heroImage.hint}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
           <h1 className="text-6xl md:text-7xl font-wordmark icon-gradient" style={{ textShadow: '0 0 15px hsl(var(--primary) / 0.5)' }}>
             Vibecoding
