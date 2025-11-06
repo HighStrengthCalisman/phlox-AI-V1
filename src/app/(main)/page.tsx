@@ -174,7 +174,7 @@ export default function HomePage() {
               </CarouselItem>
             ))}
             {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
-              <CarouselItem key={course.id} className="basis-full md:basis-1/2 lg:basis-2/3 pl-2">
+              <CarouselItem key={course.id} className="basis-full md:basis-1/2 pl-2">
                 <HorizontalCourseCard course={course} />
               </CarouselItem>
             ))}
