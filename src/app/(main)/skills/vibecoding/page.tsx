@@ -1,3 +1,4 @@
+
 'use client';
 
 import Image from 'next/image';
@@ -72,7 +73,7 @@ export default function VibecodingPage() {
           </Button>
         </div>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-          {note && <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />}
+          {note && <div className='h-[160px] w-[240px]'><NoteCard note={note} onClick={() => handleNoteClick(note.id)} /></div>}
         </div>
       </section>
 
@@ -95,9 +96,11 @@ export default function VibecodingPage() {
           </Button>
         </div>
          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-           <NoteCard note={fineTuningNote} onClick={() => {}} />
+           <div className='h-[160px] w-[240px]'><NoteCard note={fineTuningNote} onClick={() => {}} /></div>
         </div>
       </section>
     </div>
   );
 }
+
+    
