@@ -1,4 +1,3 @@
-
 'use client';
 
 import Image from 'next/image';
@@ -50,7 +49,7 @@ export default function VibecodingPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-background via-background/80 to-transparent" />
         <div className="absolute bottom-6 left-6 md:left-8">
-          <h1 className="text-6xl md:text-7xl font-wordmark icon-gradient">
+          <h1 className="text-6xl md:text-7xl font-wordmark icon-gradient" style={{ textShadow: '0 0 15px hsl(var(--primary) / 0.5)' }}>
             Vibecoding
           </h1>
         </div>
