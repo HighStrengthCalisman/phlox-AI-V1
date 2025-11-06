@@ -30,7 +30,7 @@ export function WhyEverybodyIsTalkingAboutVibecoding({ note }: WhyEverybodyIsTal
       onClick={handleNoteClick}
       className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)] h-full"
     >
-      <Card className="bg-black !border-none !shadow-none h-full flex flex-col p-6 rounded-3xl">
+      <Card className="bg-black !border-none !shadow-none h-full flex flex-col px-6 pt-6 pb-4 rounded-3xl">
         <div className="relative z-10 space-y-4 flex-grow flex flex-col h-full">
           <Badge
             variant="secondary"

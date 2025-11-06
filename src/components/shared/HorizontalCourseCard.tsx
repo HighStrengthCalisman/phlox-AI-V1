@@ -33,7 +33,7 @@ export function HorizontalCourseCard({ course }: HorizontalCourseCardProps) {
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent rounded-t-3xl" />
            {course.badge && <Badge variant="secondary" className="absolute top-3 left-3 bg-accent/20 text-accent border-accent/30 text-xs">{course.badge}</Badge>}
         </div>
-        <CardContent className="p-6 text-white space-y-4">
+        <CardContent className="px-6 pt-6 pb-4 text-white space-y-4">
           <h3 className="text-xl font-bold font-headline h-14">{course.title}</h3>
            <div className="flex items-center gap-4 pt-4">
               <Button 
