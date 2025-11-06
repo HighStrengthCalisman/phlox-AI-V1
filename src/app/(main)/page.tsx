@@ -98,7 +98,7 @@ export default function HomePage() {
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-lg text-sm h-8 transition-all duration-300",
+        "rounded-lg text-sm h-8 transition-all duration-300 px-4",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
           : "bg-transparent text-white border border-primary/30"
@@ -165,12 +165,12 @@ export default function HomePage() {
           <CarouselContent className="-ml-2">
             {(activeFilter === 'all' || activeFilter === 'notes') && vibecodingNote && (
                 <CarouselItem className="basis-1/2 md:basis-1/3 pl-2">
-                    <div className='h-[160px] w-full'><WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} /></div>
+                    <div className='h-full w-full'><WhyEverybodyIsTalkingAboutVibecoding note={vibecodingNote} /></div>
                 </CarouselItem>
             )}
             {(activeFilter === 'all' || activeFilter === 'notes') && otherNotes.map((note) => (
               <CarouselItem key={note.id} className="basis-1/2 md:basis-1/3 pl-2">
-                <div className='h-[160px] w-full'><NoteCarouselCard note={note} /></div>
+                <div className='h-full w-full'><NoteCarouselCard note={note} /></div>
               </CarouselItem>
             ))}
             {(activeFilter === 'all' || activeFilter === 'courses') && quickStartCourses.map((course) => (
@@ -233,3 +233,4 @@ export default function HomePage() {
     
 
     
+
