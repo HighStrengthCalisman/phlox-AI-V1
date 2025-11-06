@@ -22,17 +22,17 @@ export function NoteCard({ note, onClick }: NoteCardProps) {
         onClick={onClick}
         className="relative group cursor-pointer rounded-3xl bg-gradient-to-b from-[rgba(131,97,255,0.5)] to-[rgba(55,6,235,0.5)] p-px shadow-[0_0_15px_rgba(131,97,255,0.5)]"
     >
-      <Card className="p-6 bg-black !border-none !shadow-none h-full rounded-3xl">
-        <div className="relative z-10 space-y-6">
+      <Card className="p-4 bg-black !border-none !shadow-none h-full rounded-3xl">
+        <div className="relative z-10 space-y-4">
           <Badge variant="secondary" className="bg-primary/20 text-primary-foreground border-primary/30 text-sm">
             Note
           </Badge>
           
-          <h3 className="text-xl font-bold font-headline text-white h-20">
+          <h3 className="text-xl font-bold font-headline text-white h-24">
               {note.title}
           </h3>
           
-          <div className="flex items-center gap-4">
+          <div className="flex items-center gap-4 pt-4">
               <Button 
                   variant="outline" 
                   size="icon" 

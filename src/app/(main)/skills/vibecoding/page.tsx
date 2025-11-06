@@ -59,20 +59,20 @@ export default function VibecodingPage() {
       <section className="space-y-6">
         <h2 className="text-2xl font-headline text-white/90">Introduction</h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button variant="outline" className="pill-gradient text-black font-semibold border-transparent h-9 flex-shrink-0">
+          <Button variant="outline" className="pill-gradient text-black font-semibold border-transparent h-10 rounded-full flex-shrink-0">
             <LayoutGrid className="mr-2 h-4 w-4" />
             All
           </Button>
-          <Button variant="outline" className="search-gradient text-white border border-primary/50 h-9 flex-shrink-0">
+          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
             <BookOpen className="mr-2 h-4 w-4" />
             Core Concepts
           </Button>
-          <Button variant="outline" className="search-gradient text-white border border-primary/50 h-9 flex-shrink-0">
+          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
             <Laptop className="mr-2 h-4 w-4" />
             Software
           </Button>
         </div>
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
           {note && <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />}
         </div>
       </section>
@@ -82,20 +82,20 @@ export default function VibecodingPage() {
           Advanced Techniques
         </h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button variant="outline" className="search-gradient text-white border border-primary/50 h-9 flex-shrink-0">
+          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
             <Heart className="mr-2 h-4 w-4" />
             Most trending
           </Button>
-          <Button variant="outline" className="search-gradient text-white border border-primary/50 h-9 flex-shrink-0">
+          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
             <User className="mr-2 h-4 w-4" />
             Following
           </Button>
-          <Button variant="outline" className="search-gradient text-white border border-primary/50 h-9 flex-shrink-0">
+          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
             <ListOrdered className="mr-2 h-4 w-4" />
             Order
           </Button>
         </div>
-         <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
+         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
            <NoteCard note={fineTuningNote} onClick={() => {}} />
         </div>
       </section>
