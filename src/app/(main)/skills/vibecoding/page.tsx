@@ -39,7 +39,7 @@ export default function VibecodingPage() {
 
   return (
     <div className="space-y-12">
-      <div className="relative h-64 md:h-80 w-full overflow-hidden rounded-xl -mx-4 md:-mx-6 lg:-mx-8 mt-[-32px]">
+      <div className="relative h-[350px] w-full overflow-hidden -mx-4 md:-mx-6 lg:-mx-8 mt-[-32px]">
         <Image
           src={heroImage.url}
           alt="Vibecoding"
