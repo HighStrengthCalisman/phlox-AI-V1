@@ -50,7 +50,7 @@ export default function VibecodingPage() {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-          <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', textShadow: '0 0 15px rgba(55, 6, 235, 0.5)' }}>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', textShadow: '0 0 10px rgba(55, 6, 235, 0.3)' }}>
             Vibecoding
           </h1>
         </div>
