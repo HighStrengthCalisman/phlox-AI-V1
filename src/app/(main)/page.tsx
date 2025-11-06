@@ -1,7 +1,7 @@
 
 'use client';
 
-import { useState, useEffect } from 'react';
+import { useState, useEffect, useRef } from 'react';
 import { useAuth } from '@/lib/auth';
 import { Button } from '@/components/ui/button';
 import { LogOut, User as UserIcon, LayoutGrid, FileText, BookOpen } from 'lucide-react';
@@ -31,6 +31,7 @@ import { PersonalizedContent } from '@/components/home/PersonalizedContent';
 import { updateUserSkills } from '@/lib/firestore';
 import { cn } from '@/lib/utils';
 import React from 'react';
+import Autoplay from 'embla-carousel-autoplay';
 
 type FilterType = 'all' | 'notes' | 'courses';
 type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
@@ -42,6 +43,10 @@ export default function HomePage() {
   const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeSoftwareFilter, setActiveSoftwareFilter] = useState<SoftwareFilterType>('all');
+
+  const autoplayPlugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
 
   useEffect(() => {
     if (userProfile?.selectedSkills) {
@@ -162,22 +167,19 @@ export default function HomePage() {
             </div>
         </div>
         {(activeFilter === 'all' || activeFilter === 'notes') && (
-           <div className="group w-full inline-flex flex-nowrap overflow-hidden [mask-image:_linear-gradient(to_right,transparent_0,_black_128px,_black_calc(100%-128px),transparent_100%)]">
-                <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee group-hover:[animation-play-state:paused]">
-                    {allNotes.map((note) => (
-                        <li key={`${note.id}-1`}>
-                            {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
-                        </li>
-                    ))}
-                </ul>
-                 <ul className="flex items-center justify-center md:justify-start [&_li]:mx-4 [&_img]:max-w-none animate-marquee group-hover:[animation-play-state:paused]" aria-hidden="true">
-                    {allNotes.map((note) => (
-                        <li key={`${note.id}-2`}>
-                            {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
-                        </li>
-                    ))}
-                </ul>
-            </div>
+           <Carousel
+              opts={{ align: 'start', loop: true }}
+              plugins={[autoplayPlugin.current]}
+              className="w-full"
+            >
+              <CarouselContent>
+                {allNotes.map((note) => (
+                  <CarouselItem key={note.id} className="basis-[90%] md:basis-1/2">
+                    {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
+                  </CarouselItem>
+                ))}
+              </CarouselContent>
+            </Carousel>
         )}
       </section>
       
