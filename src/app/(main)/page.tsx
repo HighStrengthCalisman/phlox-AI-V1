@@ -91,7 +91,7 @@ export default function HomePage() {
       onClick={() => action(filter)}
       variant="outline"
       className={cn(
-        "rounded-lg text-sm h-9 transition-all duration-300 px-3 border",
+        "rounded-lg text-sm h-8 transition-all duration-300 px-3 border",
         active
           ? "pill-gradient text-black font-semibold border-transparent"
           : "bg-transparent text-white border-accent font-semibold"

@@ -72,27 +72,26 @@ export default function VibecodingPage() {
           <Button 
             variant="outline"
             onClick={() => setActiveFilter('all')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <LayoutGrid className="mr-2 h-4 w-4" />
             All
           </Button>
           <Button 
             variant="outline"
             onClick={() => setActiveFilter('core')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <BookOpen className="mr-2 h-4 w-4" />
             Core Concepts
           </Button>
           <Button
             variant="outline"
             onClick={() => setActiveFilter('software')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeFilter === 'software' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'software' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <Laptop className="mr-2 h-4 w-4" />
             Software
           </Button>
         </div>
         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-          {note && <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />}
           {note && (
              <div onClick={() => handleNoteClick(note.id)}>
               <WhyEverybodyIsTalkingAboutVibecoding note={note} />
@@ -109,21 +108,21 @@ export default function VibecodingPage() {
           <Button
             variant="outline"
             onClick={() => setActiveAdvancedFilter('trending')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'trending' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'trending' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <Heart className="mr-2 h-4 w-4" />
             Most trending
           </Button>
           <Button
             variant="outline"
             onClick={() => setActiveAdvancedFilter('following')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'following' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'following' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <User className="mr-2 h-4 w-4" />
             Following
           </Button>
           <Button
             variant="outline"
             onClick={() => setActiveAdvancedFilter('order')}
-            className={cn("h-9 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'order' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'order' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <ListOrdered className="mr-2 h-4 w-4" />
             Order
           </Button>
