@@ -1,3 +1,4 @@
+
 import type {Config} from 'tailwindcss';
 
 export default {
@@ -13,7 +14,7 @@ export default {
     extend: {
       fontFamily: {
         body: ['Inter', 'sans-serif'],
-        headline: ['"Kaisei Tokumin"', 'serif'],
+        headline: ['"Abhaya Libre"', 'serif'],
         wordmark: ['Lobster', 'sans-serif'],
         code: ['monospace'],
       },

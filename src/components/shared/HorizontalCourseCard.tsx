@@ -1,21 +1,24 @@
+
 'use client';
 import Image from 'next/image';
 import { Card, CardContent } from '@/components/ui/card';
 import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
-import type { Course } from '@/lib/types';
+import type { Course, Note } from '@/lib/types';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { ArrowRight, Heart } from 'lucide-react';
 import { useState } from 'react';
 import { cn } from '@/lib/utils';
 
 interface HorizontalCourseCardProps {
-  course: Course;
+  course: Course | Note;
 }
 
 export function HorizontalCourseCard({ course }: HorizontalCourseCardProps) {
+  // Type guard to check if it's a course or a note
+  const isCourse = 'skill' in course;
   // @ts-ignore
-  const image = placeholderImages.courses[course.id];
+  const image = isCourse ? placeholderImages.courses[course.id] : placeholderImages.notes[course.id];
   const [isLiked, setIsLiked] = useState(false);
 
   return (
@@ -23,12 +26,12 @@ export function HorizontalCourseCard({ course }: HorizontalCourseCardProps) {
       <Card className="bg-black !border-none !shadow-none rounded-3xl">
         <div className="relative">
           <Image
-            src={image.url}
+            src={image?.url || "https://picsum.photos/seed/placeholder/600/400"}
             alt={course.title}
             width={300}
             height={170}
             className="aspect-video w-full object-cover transition-transform duration-300 group-hover:scale-105 rounded-t-3xl"
-            data-ai-hint={image.hint}
+            data-ai-hint={image?.hint || "abstract"}
           />
           <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/40 to-transparent rounded-t-3xl" />
            {course.badge && <Badge variant="secondary" className="absolute top-3 left-3 bg-accent/20 text-accent border-accent/30 text-xs">{course.badge}</Badge>}
@@ -51,7 +54,7 @@ export function HorizontalCourseCard({ course }: HorizontalCourseCardProps) {
                   <Heart className="h-5 w-5" />
               </Button>
               <Button className="w-full rounded-lg bg-primary hover:bg-primary/90 text-primary-foreground text-base font-semibold">
-                  Explore
+                  {isCourse ? 'Explore' : 'Read'}
                   <ArrowRight className="ml-2 h-5 w-5" />
               </Button>
           </div>
