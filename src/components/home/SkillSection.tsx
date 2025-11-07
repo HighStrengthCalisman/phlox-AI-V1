@@ -73,7 +73,6 @@ export function SkillSection() {
                   items={section.items}
                   itemType={section.type as any}
                   selectedSkills={selectedSkills}
-                  autoplayDirection={index % 2 === 0 ? 'forward' : 'backward'}
                 />
               ))}
             </div>
