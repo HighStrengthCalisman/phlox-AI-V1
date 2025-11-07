@@ -107,23 +107,23 @@ export const tournaments: Tournament[] = [
 ];
 
 export const courses: Course[] = [
-    { id: 'course-01', title: 'Intro to Neural Networks', skill: 'Machine Learning', type: 'horizontal', badge: 'Beginner' },
-    { id: 'course-02', title: 'Python for Data Science', skill: 'Data Science', type: 'horizontal', badge: 'Essentials' },
-    { id: 'course-03', title: 'Understanding Transformers', skill: 'Natural Language Processing', type: 'horizontal' },
-    { id: 'course-04', title: 'Computer Vision Fundamentals', skill: 'Computer Vision', type: 'horizontal', badge: 'Popular' },
-    { id: 'course-05', title: 'Q-Learning Explained', skill: 'Reinforcement Learning', type: 'horizontal' },
-    { id: 'course-06', title: 'GANs for Image Generation', skill: 'Generative AI', type: 'horizontal' },
-    { id: 'course-07', title: 'Advanced NLP with SpaCy', skill: 'Natural Language Processing', type: 'horizontal' },
-    { id: 'course-08', title: 'Object Detection with YOLO', skill: 'Computer Vision', type: 'horizontal' },
-    { id: 'course-09', title: 'Deep Reinforcement Learning', skill: 'Reinforcement Learning', type: 'horizontal' },
-    { id: 'course-10', title: 'Fine-tuning LLMs', skill: 'Generative AI', type: 'horizontal' },
+    { id: 'course-01', title: 'Intro to Neural Networks', skill: 'Machine Learning', type: 'horizontal', badge: 'Beginner', category: 'basics' },
+    { id: 'course-02', title: 'Python for Data Science', skill: 'Data Science', type: 'horizontal', badge: 'Essentials', category: 'basics' },
+    { id: 'course-03', title: 'Understanding Transformers', skill: 'Natural Language Processing', type: 'horizontal', category: 'demanded' },
+    { id: 'course-04', title: 'Computer Vision Fundamentals', skill: 'Computer Vision', type: 'horizontal', badge: 'Popular', category: 'demanded' },
+    { id: 'course-05', title: 'Q-Learning Explained', skill: 'Reinforcement Learning', type: 'horizontal', category: 'projects' },
+    { id: 'course-06', title: 'GANs for Image Generation', skill: 'Generative AI', type: 'horizontal', category: 'projects' },
+    { id: 'course-07', title: 'Advanced NLP with SpaCy', skill: 'Natural Language Processing', type: 'horizontal', category: 'next' },
+    { id: 'course-08', title: 'Object Detection with YOLO', skill: 'Computer Vision', type: 'horizontal', category: 'next' },
+    { id: 'course-09', title: 'Deep Reinforcement Learning', skill: 'Reinforcement Learning', type: 'horizontal', category: 'career' },
+    { id: 'course-10', title: 'Fine-tuning LLMs', skill: 'Generative AI', type: 'horizontal', category: 'career' },
 
-    { id: 'course-11', title: 'TensorFlow', skill: 'Machine Learning', type: 'circle' },
-    { id: 'course-12', title: 'PyTorch', skill: 'Machine Learning', type: 'circle' },
-    { id: 'course-13', title: 'Scikit-learn', skill: 'Data Science', type: 'circle' },
-    { id: 'course-14', title: 'Hugging Face', skill: 'Natural Language Processing', type: 'circle' },
-    { id: 'course-15', title: 'OpenCV', skill: 'Computer Vision', type: 'circle' },
-    { id: 'course-16', title: 'Pandas', skill: 'Data Science', type: 'circle' },
+    { id: 'course-11', title: 'TensorFlow', skill: 'Machine Learning', type: 'circle', category: 'tools' },
+    { id: 'course-12', title: 'PyTorch', skill: 'Machine Learning', type: 'circle', category: 'tools' },
+    { id: 'course-13', title: 'Scikit-learn', skill: 'Data Science', type: 'circle', category: 'tools' },
+    { id: 'course-14', title: 'Hugging Face', skill: 'Natural Language Processing', type: 'circle', category: 'tools' },
+    { id: 'course-15', title: 'OpenCV', skill: 'Computer Vision', type: 'circle', category: 'tools' },
+    { id: 'course-16', title: 'Pandas', skill: 'Data Science', type: 'circle', category: 'tools' },
 ];
 
 export const notes: Note[] = [
@@ -132,7 +132,8 @@ export const notes: Note[] = [
     title: 'The Unreasonable Effectiveness of Recurrent Neural Networks',
     tags: ['NLP', 'Deep Learning', 'Architecture'],
     price: 15,
-    content: 'The world of sequential data is vast and complex, and RNNs provide a powerful tool to navigate it. This note explores the fundamental architecture of RNNs, their applications in natural language processing, and the challenges they face, such as vanishing gradients. We will delve into variants like LSTMs and GRUs that were developed to overcome these limitations, providing a comprehensive overview for both beginners and practitioners.'
+    content: 'The world of sequential data is vast and complex, and RNNs provide a powerful tool to navigate it. This note explores the fundamental architecture of RNNs, their applications in natural language processing, and the challenges they face, such as vanishing gradients. We will delve into variants like LSTMs and GRUs that were developed to overcome these limitations, providing a comprehensive overview for both beginners and practitioners.',
+    category: 'community'
   },
   {
     id: 'note-vibecoding',
@@ -140,20 +141,23 @@ export const notes: Note[] = [
     tags: ['Immersive', 'Creative', 'Code'],
     price: 0,
     content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
-    badge: 'Featured'
+    badge: 'Featured',
+    category: 'basics'
   },
   {
     id: 'note-quickstart-1',
     title: 'The Art of the Prompt',
     tags: ['Prompt Engineering', 'GenAI', 'Beginner'],
     price: 0,
-    content: 'Learn how to craft effective prompts to get the most out of large language models. This note covers the basics of prompt engineering, including techniques like zero-shot, few-shot, and chain-of-thought prompting.'
+    content: 'Learn how to craft effective prompts to get the most out of large language models. This note covers the basics of prompt engineering, including techniques like zero-shot, few-shot, and chain-of-thought prompting.',
+    category: 'pro-tips'
   },
   {
     id: 'note-quickstart-2',
     title: 'Getting Started with Generative AI',
     tags: ['GenAI', 'Introduction', 'Images'],
     price: 0,
-    content: 'A beginner-friendly introduction to the world of generative AI. This note explores what generative AI is, how it works, and how you can start creating your own images, text, and more.'
+    content: 'A beginner-friendly introduction to the world of generative AI. This note explores what generative AI is, how it works, and how you can start creating your own images, text, and more.',
+    category: 'basics'
   }
 ];

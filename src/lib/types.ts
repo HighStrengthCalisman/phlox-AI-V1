@@ -43,6 +43,7 @@ export type Course = {
   skill: string;
   type: 'horizontal' | 'circle';
   badge?: string;
+  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next';
 };
 
 export type Note = {
@@ -52,6 +53,7 @@ export type Note = {
   price: number;
   content: string;
   badge?: string;
+  category?: 'basics' | 'pro-tips' | 'community';
 };
 
 export const ALL_SKILLS = [

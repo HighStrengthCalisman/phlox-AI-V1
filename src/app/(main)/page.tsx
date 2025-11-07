@@ -11,7 +11,7 @@ import {
   CarouselItem,
 } from '@/components/ui/carousel';
 import { CircleCourseCard } from '@/components/shared/CircleCourseCard';
-import { courses, notes, skills } from '@/lib/data';
+import { courses, notes } from '@/lib/data';
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -26,12 +26,10 @@ import { motion } from 'framer-motion';
 import { GradientSearchIcon } from '@/components/shared/GradientSearchIcon';
 import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 import { NoteCarouselCard } from '@/components/notes/NoteCarouselCard';
-import { SkillSelector } from '@/components/home/SkillSelector';
-import { PersonalizedJourney } from '@/components/home/PersonalizedJourney';
-import { updateUserSkills } from '@/lib/firestore';
 import { cn } from '@/lib/utils';
 import React from 'react';
 import Autoplay from 'embla-carousel-autoplay';
+import { SkillSection } from '@/components/home/SkillSection';
 
 type FilterType = 'all' | 'notes' | 'courses';
 type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
@@ -40,35 +38,18 @@ type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
 export default function HomePage() {
   const { user, userProfile, loading } = useAuth();
   const router = useRouter();
-  const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeSoftwareFilter, setActiveSoftwareFilter] = useState<SoftwareFilterType>('all');
-  const [journeyStarted, setJourneyStarted] = useState(false);
 
   const autoplayPlugin = useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
-
-  useEffect(() => {
-    if (userProfile?.selectedSkills && userProfile.selectedSkills.length > 0) {
-      setSelectedSkills(userProfile.selectedSkills);
-      setJourneyStarted(true);
-    }
-  }, [userProfile?.selectedSkills]);
 
   const handleLogout = async () => {
     await signOut(auth);
     router.push('/login');
   };
   
-  const handleSkillsSelected = async (skills: string[]) => {
-    if (user) {
-      await updateUserSkills(user.uid, skills);
-    }
-    setSelectedSkills(skills);
-    setJourneyStarted(true);
-  };
-
   const getInitials = (name: string | null | undefined) => {
     if (!name) return 'AI';
     const names = name.split(' ');
@@ -212,27 +193,7 @@ export default function HomePage() {
         </Carousel>
       </section>
       
-      <section className="space-y-6">
-        <div className="space-y-2">
-          <h2 className="text-2xl font-headline icon-gradient">Your personalized journey</h2>
-          {!journeyStarted && (
-            <p className="text-muted-foreground">
-              choose any 3 skills at a time that you want to learn
-            </p>
-          )}
-        </div>
-        
-        {journeyStarted ? (
-          <div className="pt-6">
-            <PersonalizedJourney selectedSkills={selectedSkills} />
-          </div>
-        ) : (
-          <SkillSelector 
-            initialSkills={selectedSkills} 
-            onSkillsSelected={handleSkillsSelected} 
-          />
-        )}
-      </section>
+      <SkillSection />
 
     </div>
   );
