@@ -43,14 +43,16 @@ export default function HomePage() {
   const [selectedSkills, setSelectedSkills] = useState<string[]>([]);
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeSoftwareFilter, setActiveSoftwareFilter] = useState<SoftwareFilterType>('all');
+  const [journeyStarted, setJourneyStarted] = useState(false);
 
   const autoplayPlugin = useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
 
   useEffect(() => {
-    if (userProfile?.selectedSkills) {
+    if (userProfile?.selectedSkills && userProfile.selectedSkills.length > 0) {
       setSelectedSkills(userProfile.selectedSkills);
+      setJourneyStarted(true);
     }
   }, [userProfile?.selectedSkills]);
 
@@ -64,6 +66,7 @@ export default function HomePage() {
       await updateUserSkills(user.uid, skills);
     }
     setSelectedSkills(skills);
+    setJourneyStarted(true);
   };
 
   const getInitials = (name: string | null | undefined) => {
@@ -173,9 +176,11 @@ export default function HomePage() {
               className="w-full"
             >
               <CarouselContent>
-                {allNotes.map((note) => (
-                  <CarouselItem key={note.id} className="basis-[90%] md:basis-1/2 lg:basis-1/3">
-                    {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
+                {allNotes.map((note, index) => (
+                  <CarouselItem key={note.id + index} className="basis-[90%] md:basis-1/2 lg:basis-1/3">
+                    <div className="p-1">
+                      {note.id === 'note-vibecoding' ? <WhyEverybodyIsTalkingAboutVibecoding note={note} /> : <NoteCarouselCard note={note} />}
+                    </div>
                   </CarouselItem>
                 ))}
               </CarouselContent>
@@ -210,18 +215,22 @@ export default function HomePage() {
       <section className="space-y-6">
         <div className="space-y-2">
           <h2 className="text-2xl font-headline icon-gradient">Your personalized journey</h2>
-          <p className="text-muted-foreground">
-            choose any 3 skills at a time that you want to learn
-          </p>
+          {!journeyStarted && (
+            <p className="text-muted-foreground">
+              choose any 3 skills at a time that you want to learn
+            </p>
+          )}
         </div>
-        <SkillSelector 
-          initialSkills={selectedSkills} 
-          onSkillsSelected={handleSkillsSelected} 
-        />
-        {selectedSkills.length > 0 && (
+        
+        {journeyStarted ? (
           <div className="pt-6">
             <PersonalizedJourney selectedSkills={selectedSkills} />
           </div>
+        ) : (
+          <SkillSelector 
+            initialSkills={selectedSkills} 
+            onSkillsSelected={handleSkillsSelected} 
+          />
         )}
       </section>
 
