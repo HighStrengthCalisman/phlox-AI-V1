@@ -7,9 +7,11 @@ import placeholderImages from '@/lib/placeholder-images.json';
 import { ContentLocker } from '@/components/shared/ContentLocker';
 import { Badge } from '@/components/ui/badge';
 import { VibecodingExperience } from '@/components/notes/VibecodingExperience';
+import React from 'react';
 
 export default function NotePage({ params }: { params: { noteId: string } }) {
-  const note = notes.find(n => n.id === params.noteId);
+  const resolvedParams = React.use(Promise.resolve(params));
+  const note = notes.find(n => n.id === resolvedParams.noteId);
 
   if (!note || note.id === 'note-vibecoding') {
     notFound();
