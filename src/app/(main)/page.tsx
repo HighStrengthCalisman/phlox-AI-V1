@@ -45,6 +45,10 @@ export default function HomePage() {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
+  
+  const softwareAutoplayPlugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true, direction: 'backward' })
+  );
 
   const handleLogout = async () => {
     await signOut(auth);
@@ -184,7 +188,11 @@ export default function HomePage() {
                 <PillButton filter="CV" label="CV" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'CV'} icon={LayoutGrid} />
             </div>
         </div>
-        <Carousel opts={{ align: 'start' }} className="w-full">
+        <Carousel 
+            opts={{ align: 'start', loop: true }} 
+            plugins={[softwareAutoplayPlugin.current]}
+            className="w-full"
+        >
           <CarouselContent>
             {softwareCourses.map((course) => (
               <CarouselItem key={course.id} className="basis-1/3 sm:basis-1/4 md:basis-1/5 lg:basis-1/6">
@@ -202,3 +210,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
