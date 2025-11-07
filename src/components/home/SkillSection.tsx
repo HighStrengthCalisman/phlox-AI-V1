@@ -66,13 +66,14 @@ export function SkillSection() {
               onEdit={handleEditSkills}
             />
             <div className="space-y-10">
-              {journeySections.map(section => (
+              {journeySections.map((section, index) => (
                 <ContentCarousel
                   key={section.title}
                   title={section.title}
                   items={section.items}
                   itemType={section.type as any}
                   selectedSkills={selectedSkills}
+                  autoplayDirection={index % 2 === 0 ? 'forward' : 'backward'}
                 />
               ))}
             </div>

@@ -28,6 +28,7 @@ interface ContentCarouselProps {
   items: ContentItem[];
   itemType: ItemType;
   selectedSkills: string[];
+  autoplayDirection?: 'forward' | 'backward';
 }
 
 export function ContentCarousel({
@@ -35,12 +36,18 @@ export function ContentCarousel({
   items,
   itemType,
   selectedSkills,
+  autoplayDirection = 'forward',
 }: ContentCarouselProps) {
   const { user, userProfile } = useAuth();
   const { toast } = useToast();
 
   const autoplayPlugin = useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
+    Autoplay({
+      delay: 2000,
+      stopOnInteraction: true,
+      stopOnMouseEnter: true,
+      direction: autoplayDirection,
+    })
   );
 
   const filteredItems = useMemo(() => {
@@ -168,5 +175,3 @@ export function ContentCarousel({
     </section>
   );
 }
-
-    
