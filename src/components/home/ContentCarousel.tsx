@@ -41,25 +41,32 @@ export function ContentCarousel({
   const filteredItems = useMemo(() => {
     if (selectedSkills.length === 0) return items;
     
-    return items.filter(item => {
-      if ('skill' in item) {
+    // In a real app, you'd have better filtering logic based on categories/tags
+    // For this mock, we filter notes by tags and other content types by skill property
+    const skillBasedItems = items.filter(item => {
+      if ('skill' in item && typeof item.skill === 'string') {
         return selectedSkills.includes(item.skill);
       }
-      if ('tags' in item) {
-        // For notes, check if any tag matches a selected skill
-        return item.tags.some(tag => selectedSkills.some(skill => tag.toLowerCase().includes(skill.toLowerCase())));
+      if ('tags' in item && Array.isArray(item.tags)) {
+        return item.tags.some(tag => selectedSkills.includes(tag));
       }
-      // For templates, we'll use a mock filtering logic for now
-      if (itemType === 'template') {
-          const skillIndex = item.id.charCodeAt(item.id.length - 1) % selectedSkills.length;
-          const skillName = selectedSkills[skillIndex];
-          // This is a mock association
-          return item.name.toLowerCase().includes(skillName.split(' ')[0].toLowerCase());
-      }
-
       return false;
     });
-  }, [items, selectedSkills, itemType]);
+
+    // If a specific category of notes is requested, filter by that
+    const category = title.replace(/\s/g, '-').toLowerCase();
+    if(itemType === 'note') {
+        const categoryNotes = items.filter(item => 'category' in item && item.category === title.toLowerCase().replace(/ /g, '-').replace('&','and'));
+        if (categoryNotes.length > 0) return categoryNotes;
+    }
+    
+    // Fallback to skill-based filtering if no category match
+    if (skillBasedItems.length > 0) return skillBasedItems;
+
+    // As a last resort, return a slice of the original items to ensure content is always shown
+    return items.slice(0, 5);
+
+  }, [items, selectedSkills, itemType, title]);
 
   const handlePurchase = async (templateId: string, price: number) => {
     if (!user) return;
@@ -129,7 +136,7 @@ export function ContentCarousel({
   if (filteredItems.length === 0) {
     return (
         <section>
-            <h2 className="text-4xl font-headline icon-gradient mb-4 font-medium">{title}</h2>
+            <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">{title}</h2>
             <div className="flex items-center justify-center h-40 rounded-lg bg-secondary/50">
                 <p className="text-muted-foreground">No items match your selected skills in this category.</p>
             </div>
@@ -139,7 +146,7 @@ export function ContentCarousel({
 
   return (
     <section>
-      <h2 className="text-4xl font-headline icon-gradient mb-4 font-medium">{title}</h2>
+      <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">{title}</h2>
       <Carousel opts={{ align: 'start' }} className="w-full">
         <CarouselContent className="-ml-4">
           {filteredItems.map(item => (
