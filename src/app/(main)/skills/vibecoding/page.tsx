@@ -15,6 +15,12 @@ import {
   LayoutGrid,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
+import { useState } from 'react';
+import { cn } from '@/lib/utils';
+
+type FilterType = 'all' | 'core' | 'software';
+type AdvancedFilterType = 'trending' | 'following' | 'order';
+
 
 export default function VibecodingPage() {
   const router = useRouter();
@@ -27,6 +33,9 @@ export default function VibecodingPage() {
     price: 30,
     content: 'Explore advanced techniques for fine-tuning Large Language Models.'
   };
+
+  const [activeFilter, setActiveFilter] = useState<FilterType>('all');
+  const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
 
 
   const handleNoteClick = (noteId: string) => {
@@ -57,17 +66,26 @@ export default function VibecodingPage() {
       </div>
 
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline text-white/90">Introduction</h2>
+        <h2 className="text-3xl font-headline icon-gradient font-medium">Introduction</h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button variant="outline" className="pill-gradient text-black font-semibold border-transparent h-10 rounded-full flex-shrink-0">
+          <Button 
+            variant="outline"
+            onClick={() => setActiveFilter('all')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <LayoutGrid className="mr-2 h-4 w-4" />
             All
           </Button>
-          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
+          <Button 
+            variant="outline"
+            onClick={() => setActiveFilter('core')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <BookOpen className="mr-2 h-4 w-4" />
             Core Concepts
           </Button>
-          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
+          <Button
+            variant="outline"
+            onClick={() => setActiveFilter('software')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'software' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <Laptop className="mr-2 h-4 w-4" />
             Software
           </Button>
@@ -78,19 +96,28 @@ export default function VibecodingPage() {
       </section>
 
       <section className="space-y-6">
-        <h2 className="text-2xl font-headline text-white/90">
+        <h2 className="text-3xl font-headline icon-gradient font-medium">
           Advanced Techniques
         </h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('trending')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'trending' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <Heart className="mr-2 h-4 w-4" />
             Most trending
           </Button>
-          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('following')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'following' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <User className="mr-2 h-4 w-4" />
             Following
           </Button>
-          <Button variant="outline" className="bg-transparent text-white border border-primary/50 h-10 rounded-full flex-shrink-0">
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('order')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'order' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <ListOrdered className="mr-2 h-4 w-4" />
             Order
           </Button>
