@@ -1,19 +1,23 @@
+
 'use client';
 
 import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
 import type { User } from 'firebase/auth';
 import type { UserProfile } from './types';
+import { addCredits } from './firestore'; // Ensure this is a mock or handled appropriately
 
 interface AuthContextType {
   user: User | null;
   userProfile: UserProfile | null;
   loading: boolean;
+  addCredits: (amount: number) => void;
 }
 
 const AuthContext = createContext<AuthContextType>({
   user: null,
   userProfile: null,
   loading: true,
+  addCredits: () => {},
 });
 
 const mockUser = {
@@ -39,8 +43,14 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
   const [userProfile, setUserProfile] = useState<UserProfile | null>(mockUserProfile);
   const [loading, setLoading] = useState(false);
 
+  const handleAddCredits = (amount: number) => {
+    if(userProfile) {
+        setUserProfile(prev => prev ? ({ ...prev, credits: prev.credits + amount }) : null);
+    }
+  }
+
   return (
-    <AuthContext.Provider value={{ user, userProfile, loading }}>
+    <AuthContext.Provider value={{ user, userProfile, loading, addCredits: handleAddCredits }}>
       {children}
     </AuthContext.Provider>
   );

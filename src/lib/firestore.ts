@@ -1,3 +1,4 @@
+
 import { doc, getDoc, setDoc, updateDoc, arrayUnion, increment } from 'firebase/firestore';
 import { db } from './firebase';
 import type { User } from 'firebase/auth';
@@ -55,6 +56,22 @@ export async function spendCredits(uid: string, amount: number): Promise<{ succe
 
   return { success: true, message: 'Purchase successful.' };
 }
+
+export async function addCredits(uid: string, amount: number): Promise<{ success: boolean; message: string }> {
+  const userRef = doc(db, 'credits', uid);
+  const userSnap = await getDoc(userRef);
+
+  if (!userSnap.exists()) {
+    return { success: false, message: 'User not found.' };
+  }
+
+  await updateDoc(userRef, {
+    credits: increment(amount),
+  });
+
+  return { success: true, message: 'Credits added successfully.' };
+}
+
 
 export async function addPurchasedItem(uid: string, itemId: string, itemType: 'note' | 'template' | 'course'): Promise<void> {
   const userRef = doc(db, 'credits', uid);

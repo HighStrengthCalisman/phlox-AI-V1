@@ -1,3 +1,4 @@
+
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
@@ -90,6 +91,14 @@
 
   .background-gradient {
     @apply bg-gradient-to-b from-white to-primary;
+  }
+
+  .background-gradient-vertical-inverse {
+    @apply bg-gradient-to-b from-primary to-white;
+  }
+  
+  .bg-credits-dialog-gradient {
+      background-image: radial-gradient(circle at top, hsl(var(--primary)) 0%, hsl(var(--background)) 70%);
   }
 
   .search-gradient {

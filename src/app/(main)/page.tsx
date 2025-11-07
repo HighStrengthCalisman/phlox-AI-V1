@@ -30,6 +30,7 @@ import { cn } from '@/lib/utils';
 import React from 'react';
 import Autoplay from 'embla-carousel-autoplay';
 import { SkillSection } from '@/components/home/SkillSection';
+import { CreditsButton } from '@/components/home/CreditsButton';
 
 type FilterType = 'all' | 'notes' | 'courses';
 type SoftwareFilterType = 'all' | 'ML' | 'Data' | 'NLP' | 'CV';
@@ -106,28 +107,31 @@ export default function HomePage() {
                 <h1 className="text-4xl tracking-tighter font-headline icon-gradient whitespace-nowrap font-bold">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
                 <p className="text-sm text-foreground mt-1">Ready to start your journey?</p>
             </div>
-            {user && userProfile && (
-                <DropdownMenu>
-                    <DropdownMenuTrigger asChild>
-                        <Button variant="ghost" className="relative h-10 w-10 rounded-full">
-                            <Avatar className="h-10 w-10">
-                                <AvatarImage src={user.photoURL ?? undefined} alt={userProfile.displayName ?? 'User'} />
-                                <AvatarFallback>{getInitials(userProfile.displayName)}</AvatarFallback>
-                            </Avatar>
-                        </Button>
-                    </DropdownMenuTrigger>
-                    <DropdownMenuContent className="w-56" align="end" forceMount>
-                        <DropdownMenuItem onClick={() => router.push('/profile')}>
-                            <UserIcon className="mr-2 h-4 w-4" />
-                            <span>View Profile</span>
-                        </DropdownMenuItem>
-                        <DropdownMenuItem onClick={handleLogout}>
-                            <LogOut className="mr-2 h-4 w-4" />
-                            <span>Sign Out</span>
-                        </DropdownMenuItem>
-                    </DropdownMenuContent>
-                </DropdownMenu>
-            )}
+            <div className="flex items-center gap-4">
+              <CreditsButton />
+              {user && userProfile && (
+                  <DropdownMenu>
+                      <DropdownMenuTrigger asChild>
+                          <Button variant="ghost" className="relative h-10 w-10 rounded-full">
+                              <Avatar className="h-10 w-10">
+                                  <AvatarImage src={user.photoURL ?? undefined} alt={userProfile.displayName ?? 'User'} />
+                                  <AvatarFallback>{getInitials(userProfile.displayName)}</AvatarFallback>
+                              </Avatar>
+                          </Button>
+                      </DropdownMenuTrigger>
+                      <DropdownMenuContent className="w-56" align="end" forceMount>
+                          <DropdownMenuItem onClick={() => router.push('/profile')}>
+                              <UserIcon className="mr-2 h-4 w-4" />
+                              <span>View Profile</span>
+                          </DropdownMenuItem>
+                          <DropdownMenuItem onClick={handleLogout}>
+                              <LogOut className="mr-2 h-4 w-4" />
+                              <span>Sign Out</span>
+                          </DropdownMenuItem>
+                      </DropdownMenuContent>
+                  </DropdownMenu>
+              )}
+            </div>
         </div>
         <motion.div className="relative pt-4">
           <Button
@@ -143,7 +147,7 @@ export default function HomePage() {
 
       <section className="space-y-4">
         <div className='space-y-4'>
-            <h2 className="text-4xl font-headline icon-gradient font-medium">Quick start with basics</h2>
+            <h2 className="text-3xl font-headline icon-gradient font-medium">Quick start with basics</h2>
             <div className="flex gap-2 flex-wrap">
                 <PillButton filter="all" label="All" action={setActiveFilter} active={activeFilter === 'all'} icon={LayoutGrid} />
                 <PillButton filter="notes" label="Notes" action={setActiveFilter} active={activeFilter === 'notes'} icon={FileText} />
@@ -198,5 +202,3 @@ export default function HomePage() {
     </div>
   );
 }
-
-    
