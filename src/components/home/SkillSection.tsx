@@ -36,16 +36,16 @@ export function SkillSection() {
   };
 
   const journeySections = [
-    { title: 'Start With Basics', items: notes.filter(n => n.category === 'basics'), type: 'note' },
-    { title: 'Most Demanded Right Now', items: notes.filter(n => n.category === 'demanded'), type: 'note' },
-    { title: 'Best Softwares & Tools', items: notes.filter(n => n.category === 'tools'), type: 'note' },
-    { title: 'Mini Projects / Challenges', items: notes.filter(n => n.category === 'projects'), type: 'note' },
-    { title: 'Tournaments / Competitions', items: tournaments, type: 'tournament' },
-    { title: 'Pro Tips & Shortcuts', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
-    { title: 'Community Picks', items: notes.filter(n => n.category === 'community'), type: 'note' },
-    { title: 'Quick Templates', items: templates, type: 'template' },
-    { title: 'Career Pathways', items: notes.filter(n => n.category === 'career'), type: 'note' },
-    { title: 'Next Level Unlocks', items: notes.filter(n => n.category === 'next'), type: 'note' },
+    { title: 'Start With Basics', items: notes, type: 'note' },
+    { title: 'Most Demanded Right Now', items: notes, type: 'note' },
+    { title: 'Best Softwares & Tools', items: notes, type: 'note' },
+    { title: 'Mini Projects / Challenges', items: notes, type: 'note' },
+    { title: 'Tournaments / Competitions', items: notes, type: 'note' },
+    { title: 'Pro Tips & Shortcuts', items: notes, type: 'note' },
+    { title: 'Community Picks', items: notes, type: 'note' },
+    { title: 'Quick Templates', items: notes, type: 'note' },
+    { title: 'Career Pathways', items: notes, type: 'note' },
+    { title: 'Next Level Unlocks', items: notes, type: 'note' },
   ];
 
   return (
@@ -87,7 +87,7 @@ export function SkillSection() {
             className="space-y-6"
           >
             <div className="space-y-2">
-                <h2 className="text-2xl font-headline icon-gradient">Your personalized journey</h2>
+                <h2 className="text-3xl font-headline icon-gradient">Your personalized journey</h2>
                 <p className="text-muted-foreground">
                 choose any 3 skills at a time that you want to learn
                 </p>
@@ -102,3 +102,5 @@ export function SkillSection() {
     </section>
   );
 }
+
+    

@@ -1,3 +1,4 @@
+
 // src/components/home/ContentCarousel.tsx
 'use client';
 
@@ -128,7 +129,7 @@ export function ContentCarousel({
   if (filteredItems.length === 0) {
     return (
         <section>
-            <h2 className="text-2xl font-headline icon-gradient mb-4">{title}</h2>
+            <h2 className="text-3xl font-headline icon-gradient mb-4">{title}</h2>
             <div className="flex items-center justify-center h-40 rounded-lg bg-secondary/50">
                 <p className="text-muted-foreground">No items match your selected skills in this category.</p>
             </div>
@@ -138,7 +139,7 @@ export function ContentCarousel({
 
   return (
     <section>
-      <h2 className="text-2xl font-headline icon-gradient mb-4">{title}</h2>
+      <h2 className="text-3xl font-headline icon-gradient mb-4">{title}</h2>
       <Carousel opts={{ align: 'start' }} className="w-full">
         <CarouselContent className="-ml-4">
           {filteredItems.map(item => (
@@ -151,3 +152,5 @@ export function ContentCarousel({
     </section>
   );
 }
+
+    

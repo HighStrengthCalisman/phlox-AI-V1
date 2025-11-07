@@ -103,7 +103,7 @@ export default function HomePage() {
       <div className="space-y-4 pt-8">
         <div className="flex justify-between items-start">
             <div>
-                <h1 className="text-3xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+                <h1 className="text-4xl font-bold tracking-tighter font-headline icon-gradient whitespace-nowrap">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
                 <p className="text-sm text-foreground mt-1">Ready to start your journey?</p>
             </div>
             {user && userProfile && (
@@ -143,7 +143,7 @@ export default function HomePage() {
 
       <section className="space-y-4">
         <div className='space-y-4'>
-            <h2 className="text-3xl font-headline icon-gradient">Quick start with basics</h2>
+            <h2 className="text-4xl font-headline icon-gradient">Quick start with basics</h2>
             <div className="flex gap-2 flex-wrap">
                 <PillButton filter="all" label="All" action={setActiveFilter} active={activeFilter === 'all'} icon={LayoutGrid} />
                 <PillButton filter="notes" label="Notes" action={setActiveFilter} active={activeFilter === 'notes'} icon={FileText} />
@@ -171,7 +171,7 @@ export default function HomePage() {
       
       <section className="space-y-6">
         <div className='space-y-4'>
-            <h2 className="text-2xl font-headline icon-gradient">A.I software to learn in 2025</h2>
+            <h2 className="text-3xl font-headline icon-gradient">A.I software to learn in 2025</h2>
             <div className="flex gap-2 flex-wrap">
                 <PillButton filter="all" label="All" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'all'} icon={LayoutGrid} />
                 <PillButton filter="ML" label="ML" action={setActiveSoftwareFilter} active={activeSoftwareFilter === 'ML'} icon={LayoutGrid} />
@@ -198,3 +198,5 @@ export default function HomePage() {
     </div>
   );
 }
+
+    
