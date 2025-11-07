@@ -17,7 +17,7 @@ export function CreditsButton() {
   return (
     <Dialog>
       <DialogTrigger asChild>
-        <Button className="h-9 rounded-full px-3 text-sm font-bold text-black background-gradient-vertical-inverse">
+        <Button className="h-9 rounded-full px-3 text-sm font-bold text-black background-gradient">
           <div className="flex h-6 w-6 items-center justify-center rounded-full bg-black">
             <Zap className="h-4 w-4 text-primary" />
           </div>

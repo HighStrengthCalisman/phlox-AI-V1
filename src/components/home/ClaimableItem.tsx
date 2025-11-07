@@ -39,7 +39,7 @@ export function ClaimableItem({
         <span className="font-bold text-primary">+{amount}</span>
         <Button
           size="sm"
-          className="h-8 rounded-md px-4 font-bold text-black background-gradient-vertical-inverse"
+          className="h-8 rounded-md px-4 font-bold text-black background-gradient"
           onClick={handleClaim}
           disabled={isClaimed}
         >
