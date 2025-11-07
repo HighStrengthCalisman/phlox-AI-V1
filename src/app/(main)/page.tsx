@@ -103,11 +103,11 @@ export default function HomePage() {
       
       <div className="space-y-4 pt-8">
         <div className="flex justify-between items-start">
-            <div>
-                <h1 className="text-4xl tracking-tighter font-headline icon-gradient whitespace-nowrap font-bold">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
+            <div className="flex-1 min-w-0">
+                <h1 className="text-4xl tracking-tighter font-headline icon-gradient whitespace-nowrap font-bold truncate">Welcome, {userProfile?.displayName || 'Aifluencer'}!</h1>
                 <p className="text-sm text-foreground mt-1">Ready to start your journey?</p>
             </div>
-            <div className="flex items-center gap-4">
+            <div className="flex items-center gap-2 flex-shrink-0 ml-4">
               <CreditsButton />
               {user && userProfile && (
                   <DropdownMenu>
