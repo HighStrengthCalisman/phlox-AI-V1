@@ -1,3 +1,4 @@
+
 // src/components/home/SkillSection.tsx
 'use client';
 
@@ -36,15 +37,15 @@ export function SkillSection() {
 
   const journeySections = [
     { title: 'Start With Basics', items: notes.filter(n => n.category === 'basics'), type: 'note' },
-    { title: 'Most Demanded Right Now', items: notes.filter(n => n.category === 'community'), type: 'note' },
-    { title: 'Best Softwares & Tools', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
-    { title: 'Mini Projects / Challenges', items: notes.filter(n => n.category === 'basics'), type: 'note' },
+    { title: 'Most Demanded Right Now', items: notes.filter(n => n.category === 'demanded'), type: 'note' },
+    { title: 'Best Softwares & Tools', items: notes.filter(n => n.category === 'tools'), type: 'note' },
+    { title: 'Mini Projects / Challenges', items: notes.filter(n => n.category === 'projects'), type: 'note' },
     { title: 'Tournaments / Competitions', items: tournaments, type: 'tournament' },
     { title: 'Pro Tips & Shortcuts', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
     { title: 'Community Picks', items: notes.filter(n => n.category === 'community'), type: 'note' },
     { title: 'Quick Templates', items: templates, type: 'template' },
-    { title: 'Career Pathways', items: notes.filter(n => n.category === 'basics'), type: 'note' },
-    { title: 'Next Level Unlocks', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
+    { title: 'Career Pathways', items: notes.filter(n => n.category === 'career'), type: 'note' },
+    { title: 'Next Level Unlocks', items: notes.filter(n => n.category === 'next'), type: 'note' },
   ];
 
   return (

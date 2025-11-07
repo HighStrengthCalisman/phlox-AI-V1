@@ -147,7 +147,7 @@ export const notes: Note[] = [
   {
     id: 'note-quickstart-1',
     title: 'The Art of the Prompt',
-    tags: ['Prompt Engineering', 'GenAI', 'Beginner'],
+    tags: ['Prompt Engineering', 'Generative AI', 'Beginner'],
     price: 0,
     content: 'Learn how to craft effective prompts to get the most out of large language models. This note covers the basics of prompt engineering, including techniques like zero-shot, few-shot, and chain-of-thought prompting.',
     category: 'pro-tips'
@@ -155,9 +155,105 @@ export const notes: Note[] = [
   {
     id: 'note-quickstart-2',
     title: 'Getting Started with Generative AI',
-    tags: ['GenAI', 'Introduction', 'Images'],
+    tags: ['Generative AI', 'Introduction', 'Images'],
     price: 0,
     content: 'A beginner-friendly introduction to the world of generative AI. This note explores what generative AI is, how it works, and how you can start creating your own images, text, and more.',
     category: 'basics'
+  },
+  {
+    id: 'note-ml-basics-1',
+    title: 'Your First Machine Learning Model',
+    tags: ['Machine Learning', 'Beginner', 'Scikit-learn'],
+    price: 0,
+    content: 'A hands-on guide to building your first machine learning model using Python and Scikit-learn. Learn about training, testing, and evaluating your model.',
+    category: 'basics'
+  },
+  {
+    id: 'note-ds-basics-1',
+    title: 'Data Cleaning with Pandas',
+    tags: ['Data Science', 'Pandas', 'Data Preprocessing'],
+    price: 0,
+    content: 'Learn the essential techniques for cleaning and preparing data for analysis using the Pandas library. Handle missing values, duplicates, and more.',
+    category: 'basics'
+  },
+  {
+    id: 'note-demanded-1',
+    title: 'Building with the Gemini API',
+    tags: ['Generative AI', 'API', 'Gemini'],
+    price: 10,
+    content: 'Explore the power of Google\'s Gemini API. This note walks you through setting up your environment and making your first API calls for text generation.',
+    category: 'demanded'
+  },
+  {
+    id: 'note-demanded-2',
+    title: 'Fine-Tuning a BERT Model',
+    tags: ['Machine Learning', 'NLP', 'Fine-tuning'],
+    price: 15,
+    content: 'Take your NLP skills to the next level by fine-tuning a pre-trained BERT model for a custom text classification task. A step-by-step tutorial.',
+    category: 'demanded'
+  },
+  {
+    id: 'note-tools-1',
+    title: 'Intro to TensorFlow',
+    tags: ['Machine Learning', 'TensorFlow', 'Deep Learning'],
+    price: 5,
+    content: 'A quick-start guide to TensorFlow, the popular open-source library for machine learning. Learn about tensors, variables, and building simple models.',
+    category: 'tools'
+  },
+  {
+    id: 'note-tools-2',
+    title: 'Visualizing Data with Matplotlib',
+    tags: ['Data Science', 'Matplotlib', 'Data Visualization'],
+    price: 5,
+    content: 'Learn how to create a wide range of static, animated, and interactive visualizations in Python with the Matplotlib library.',
+    category: 'tools'
+  },
+  {
+    id: 'note-projects-1',
+    title: 'Challenge: Titanic Survival Prediction',
+    tags: ['Machine Learning', 'Data Science', 'Classification'],
+    price: 0,
+    content: 'A classic Kaggle competition. This note provides a starter notebook and challenges you to build a model that predicts passenger survival on the Titanic.',
+    category: 'projects'
+  },
+  {
+    id: 'note-projects-2',
+    title: 'Challenge: Generate a Story',
+    tags: ['Generative AI', 'NLP', 'Creative AI'],
+    price: 0,
+    content: 'Use a pre-trained language model to generate a short story based on a starting prompt. This challenge focuses on creativity and prompt engineering.',
+    category: 'projects'
+  },
+  {
+    id: 'note-pro-tips-1',
+    title: 'Understanding Learning Rates',
+    tags: ['Machine Learning', 'Deep Learning', 'Optimization'],
+    price: 5,
+    content: 'A deep dive into one of the most important hyperparameters in model training. Learn how to choose and schedule learning rates for better performance.',
+    category: 'pro-tips'
+  },
+  {
+    id: 'note-community-1',
+    title: 'The Rise of Vector Databases',
+    tags: ['Data Science', 'Generative AI', 'Databases'],
+    price: 10,
+    content: 'A community-written article on why vector databases are becoming essential for building modern AI applications, especially for retrieval-augmented generation (RAG).',
+    category: 'community'
+  },
+  {
+    id: 'note-career-1',
+    title: 'Building a Data Science Portfolio',
+    tags: ['Data Science', 'Career', 'Projects'],
+    price: 5,
+    content: 'Learn how to showcase your data science skills effectively. This note covers what to include in your portfolio and how to present your projects.',
+    category: 'career'
+  },
+  {
+    id: 'note-next-1',
+    title: 'Introduction to MLOps',
+    tags: ['Machine Learning', 'MLOps', 'Deployment'],
+    price: 15,
+    content: 'Go beyond model training. This note introduces the key concepts of Machine Learning Operations (MLOps) to help you version, deploy, and monitor models in production.',
+    category: 'next'
   }
 ];

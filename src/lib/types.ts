@@ -53,7 +53,7 @@ export type Note = {
   price: number;
   content: string;
   badge?: string;
-  category?: 'basics' | 'pro-tips' | 'community';
+  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next';
 };
 
 export const ALL_SKILLS = [

@@ -151,6 +151,54 @@
     "note-quickstart-2": {
       "url": "https://picsum.photos/seed/504/600/400",
       "hint": "abstract waves"
+    },
+    "note-ml-basics-1": {
+      "url": "https://picsum.photos/seed/505/600/400",
+      "hint": "robot circuits"
+    },
+    "note-ds-basics-1": {
+      "url": "https://picsum.photos/seed/506/600/400",
+      "hint": "data spreadsheet"
+    },
+    "note-demanded-1": {
+      "url": "https://picsum.photos/seed/507/600/400",
+      "hint": "glowing code"
+    },
+    "note-demanded-2": {
+      "url": "https://picsum.photos/seed/508/600/400",
+      "hint": "text data"
+    },
+    "note-tools-1": {
+      "url": "https://picsum.photos/seed/509/600/400",
+      "hint": "flowchart diagram"
+    },
+    "note-tools-2": {
+      "url": "https://picsum.photos/seed/510/600/400",
+      "hint": "bar chart"
+    },
+    "note-projects-1": {
+      "url": "https://picsum.photos/seed/511/600/400",
+      "hint": "vintage ship"
+    },
+    "note-projects-2": {
+      "url": "https://picsum.photos/seed/512/600/400",
+      "hint": "storybook illustration"
+    },
+    "note-pro-tips-1": {
+      "url": "https://picsum.photos/seed/513/600/400",
+      "hint": "graph line"
+    },
+    "note-community-1": {
+      "url": "https://picsum.photos/seed/514/600/400",
+      "hint": "network nodes"
+    },
+    "note-career-1": {
+      "url": "https://picsum.photos/seed/515/600/400",
+      "hint": "career path"
+    },
+    "note-next-1": {
+      "url": "https://picsum.photos/seed/516/600/400",
+      "hint": "cloud servers"
     }
   }
 }
