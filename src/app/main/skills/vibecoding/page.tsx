@@ -58,7 +58,7 @@ export default function VibecodingPage() {
           className="object-cover"
           data-ai-hint={heroImage.hint}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black to-black/60" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
           <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             Vibecoding
@@ -132,5 +132,3 @@ export default function VibecodingPage() {
 }
 
     
-
-
