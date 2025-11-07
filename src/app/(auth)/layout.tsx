@@ -19,11 +19,7 @@ export default function AuthLayout({
   }, [user, loading, router]);
 
   if (loading || user) {
-    return (
-      <div className="flex h-screen w-full items-center justify-center bg-transparent">
-        <div className="h-16 w-16 animate-spin rounded-full border-4 border-primary border-t-transparent" />
-      </div>
-    );
+    return null;
   }
 
   return (

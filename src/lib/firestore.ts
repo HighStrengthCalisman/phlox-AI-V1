@@ -6,6 +6,13 @@ import type { UserProfile } from './types';
 
 export async function createUserProfile(user: User): Promise<UserProfile> {
   const userRef = doc(db, 'credits', user.uid);
+  const userSnap = await getDoc(userRef);
+
+  if (userSnap.exists()) {
+    // User profile already exists, return it
+    return userSnap.data() as UserProfile;
+  }
+
   const userProfile: UserProfile = {
     uid: user.uid,
     email: user.email,

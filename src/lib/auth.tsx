@@ -2,9 +2,11 @@
 'use client';
 
 import React, { createContext, useContext, useEffect, useState, ReactNode } from 'react';
-import type { User } from 'firebase/auth';
+import { onAuthStateChanged, type User } from 'firebase/auth';
+import { auth } from './firebase';
+import { getUserProfile, createUserProfile } from './firestore';
 import type { UserProfile } from './types';
-import { addCredits } from './firestore'; // Ensure this is a mock or handled appropriately
+import { useRouter, usePathname } from 'next/navigation';
 
 interface AuthContextType {
   user: User | null;
@@ -20,28 +22,44 @@ const AuthContext = createContext<AuthContextType>({
   addCredits: () => {},
 });
 
-const mockUser = {
-  uid: 'mock-user-id',
-  email: 'test@example.com',
-  displayName: 'Aifluencer',
-  photoURL: null,
-} as User;
-
-const mockUserProfile = {
-    uid: 'mock-user-id',
-    email: 'test@example.com',
-    displayName: 'Aifluencer',
-    credits: 100,
-    purchasedNotes: [],
-    purchasedTemplates: [],
-    purchasedCourses: [],
-    selectedSkills: ['Machine Learning', 'Data Science', 'Generative AI'],
-};
-
 export const AuthProvider = ({ children }: { children: ReactNode }) => {
-  const [user, setUser] = useState<User | null>(mockUser);
-  const [userProfile, setUserProfile] = useState<UserProfile | null>(mockUserProfile);
-  const [loading, setLoading] = useState(false);
+  const [user, setUser] = useState<User | null>(null);
+  const [userProfile, setUserProfile] = useState<UserProfile | null>(null);
+  const [loading, setLoading] = useState(true);
+  const router = useRouter();
+  const pathname = usePathname();
+
+  useEffect(() => {
+    const unsubscribe = onAuthStateChanged(auth, async (user) => {
+      setLoading(true);
+      if (user) {
+        setUser(user);
+        let profile = await getUserProfile(user.uid);
+        if (!profile) {
+          // If the user exists in auth but not in firestore, create their profile.
+          // This can happen with social sign-ins for the first time.
+          profile = await createUserProfile(user);
+        }
+        setUserProfile(profile);
+
+        // Redirect from auth pages if logged in
+        if (pathname.startsWith('/login') || pathname.startsWith('/signup')) {
+            router.replace('/');
+        }
+      } else {
+        setUser(null);
+        setUserProfile(null);
+        // Redirect to login if not on a public page and not logged in
+        if (!pathname.startsWith('/login') && !pathname.startsWith('/signup')) {
+            // allow access to public pages if not logged in
+        }
+      }
+      setLoading(false);
+    });
+
+    return () => unsubscribe();
+  }, [router, pathname]);
+
 
   const handleAddCredits = (amount: number) => {
     if(userProfile) {
@@ -49,32 +67,22 @@ export const AuthProvider = ({ children }: { children: ReactNode }) => {
     }
   }
 
+  const value = {
+    user,
+    userProfile,
+    loading,
+    addCredits: handleAddCredits,
+  };
+
   return (
-    <AuthContext.Provider value={{ user, userProfile, loading, addCredits: handleAddCredits }}>
-      {children}
+    <AuthContext.Provider value={value}>
+      {loading ? (
+          <div className="flex h-screen w-full items-center justify-center bg-transparent">
+            <div className="h-16 w-16 animate-spin rounded-full border-4 border-primary border-t-transparent" />
+          </div>
+      ) : children }
     </AuthContext.Provider>
   );
 };
 
 export const useAuth = () => useContext(AuthContext);
-
-export const ProtectedRoute = ({ children }: { children: ReactNode }) => {
-    const { user, loading } = useAuth();
-    const router = React.useContext(require('next/navigation').Router);
-
-    useEffect(() => {
-        if (!loading && !user) {
-            router.push('/login');
-        }
-    }, [user, loading, router]);
-
-    if (loading || !user) {
-        return (
-            <div className="flex h-screen w-full items-center justify-center bg-background">
-                <div className="h-12 w-12 animate-spin rounded-full border-4 border-primary border-t-transparent"></div>
-            </div>
-        );
-    }
-
-    return <>{children}</>;
-};
