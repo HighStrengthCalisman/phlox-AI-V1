@@ -7,7 +7,7 @@ import { updateUserSkills } from '@/lib/firestore';
 import { SkillSelector } from '@/components/home/SkillSelector';
 import { SkillSectionHeader } from './SkillSectionHeader';
 import { ContentCarousel } from './ContentCarousel';
-import { courses, notes, templates, tournaments } from '@/lib/data';
+import { notes, templates, tournaments } from '@/lib/data';
 import { AnimatePresence, motion } from 'framer-motion';
 
 export function SkillSection() {
@@ -35,16 +35,16 @@ export function SkillSection() {
   };
 
   const journeySections = [
-    { title: 'Start With Basics', items: [...courses.filter(c => c.category === 'basics'), ...notes.filter(n => n.category === 'basics')], type: 'mixed' },
-    { title: 'Most Demanded Right Now', items: courses.filter(c => c.category === 'demanded'), type: 'course' },
-    { title: 'Best Softwares & Tools', items: courses.filter(c => c.category === 'tools'), type: 'circle-course' },
-    { title: 'Mini Projects / Challenges', items: courses.filter(c => c.category === 'projects'), type: 'course' },
+    { title: 'Start With Basics', items: notes.filter(n => n.category === 'basics'), type: 'note' },
+    { title: 'Most Demanded Right Now', items: notes.filter(n => n.category === 'community'), type: 'note' },
+    { title: 'Best Softwares & Tools', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
+    { title: 'Mini Projects / Challenges', items: notes.filter(n => n.category === 'basics'), type: 'note' },
     { title: 'Tournaments / Competitions', items: tournaments, type: 'tournament' },
     { title: 'Pro Tips & Shortcuts', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
     { title: 'Community Picks', items: notes.filter(n => n.category === 'community'), type: 'note' },
     { title: 'Quick Templates', items: templates, type: 'template' },
-    { title: 'Career Pathways', items: courses.filter(c => c.category === 'career'), type: 'course' },
-    { title: 'Next Level Unlocks', items: courses.filter(c => c.category === 'next'), type: 'course' },
+    { title: 'Career Pathways', items: notes.filter(n => n.category === 'basics'), type: 'note' },
+    { title: 'Next Level Unlocks', items: notes.filter(n => n.category === 'pro-tips'), type: 'note' },
   ];
 
   return (
