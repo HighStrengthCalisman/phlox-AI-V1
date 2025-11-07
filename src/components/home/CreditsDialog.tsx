@@ -7,6 +7,7 @@ import { ClaimableItem } from './ClaimableItem';
 import { useState } from 'react';
 import { addCredits } from '@/lib/firestore';
 import { useToast } from '@/hooks/use-toast';
+import { DialogHeader, DialogTitle } from '../ui/dialog';
 
 export function CreditsDialog() {
   const { user, userProfile, addCredits: addCreditsToContext } = useAuth();
@@ -39,6 +40,9 @@ export function CreditsDialog() {
 
   return (
     <div className="rounded-lg bg-credits-dialog-gradient p-6 text-white shadow-[0_0_15px_rgba(131,97,255,0.5)]">
+      <DialogHeader>
+        <DialogTitle className="sr-only">Credits Menu</DialogTitle>
+      </DialogHeader>
       <div className="flex flex-col items-center text-center">
         <div className="flex h-20 w-20 items-center justify-center rounded-full bg-white/10">
           <Zap className="h-10 w-10 text-white" />
