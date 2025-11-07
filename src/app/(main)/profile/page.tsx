@@ -46,7 +46,7 @@ export default function ProfilePage() {
         {/* Left Column: Account Details */}
         <div className="lg:col-span-1">
           <div className="rounded-2xl p-px" style={{ background: 'linear-gradient(to bottom, #8361FF, #3706EB)'}}>
-            <Card className="!border-none bg-black">
+            <Card className="!border-none bg-black rounded-2xl">
               <CardHeader className="flex flex-col items-center text-center">
                 <Avatar className="h-24 w-24 mb-4">
                   <AvatarImage src={user?.photoURL ?? undefined} alt={userProfile?.displayName ?? 'User'} />
@@ -76,7 +76,7 @@ export default function ProfilePage() {
         {/* Right Column: Update Profile */}
         <div className="lg:col-span-2">
            <div className="rounded-2xl p-px h-full" style={{ background: 'linear-gradient(to bottom, #8361FF, #3706EB)'}}>
-              <Card className="!border-none bg-black h-full">
+              <Card className="!border-none bg-black h-full rounded-2xl">
                 <CardHeader>
                   <CardTitle className="text-2xl">Update Profile</CardTitle>
                 </CardHeader>
