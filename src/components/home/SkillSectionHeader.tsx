@@ -34,7 +34,7 @@ export function SkillSectionHeader({
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-3xl font-bold font-headline icon-gradient">Skill Section</h2>
+        <h2 className="text-3xl font-headline icon-gradient">Skill Section</h2>
         <p className="text-muted-foreground">
           Modules, tools, and challenges curated for you
         </p>
