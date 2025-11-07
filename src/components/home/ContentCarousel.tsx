@@ -2,12 +2,13 @@
 // src/components/home/ContentCarousel.tsx
 'use client';
 
-import { useMemo } from 'react';
+import { useMemo, useRef } from 'react';
 import {
   Carousel,
   CarouselContent,
   CarouselItem,
 } from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
 import { HorizontalCourseCard } from '../shared/HorizontalCourseCard';
 import { NoteCarouselCard } from '../notes/NoteCarouselCard';
 import { TemplateCard } from '../templates/TemplateCard';
@@ -37,6 +38,10 @@ export function ContentCarousel({
 }: ContentCarouselProps) {
   const { user, userProfile } = useAuth();
   const { toast } = useToast();
+
+  const autoplayPlugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
 
   const filteredItems = useMemo(() => {
     if (selectedSkills.length === 0) return items;
@@ -147,7 +152,11 @@ export function ContentCarousel({
   return (
     <section>
       <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">{title}</h2>
-      <Carousel opts={{ align: 'start' }} className="w-full">
+      <Carousel
+        opts={{ align: 'start', loop: true }}
+        plugins={[autoplayPlugin.current]}
+        className="w-full"
+      >
         <CarouselContent className="-ml-4">
           {filteredItems.map(item => (
             <CarouselItem key={item.id} className={`pl-4 ${basisClasses[itemType === 'mixed' ? 'mixed' : itemType]}`}>
