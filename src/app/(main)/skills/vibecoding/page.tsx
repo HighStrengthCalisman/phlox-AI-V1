@@ -57,7 +57,7 @@ export default function VibecodingPage() {
           className="object-cover"
           data-ai-hint={heroImage.hint}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-black via-black to-transparent" />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black to-black/60" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
           <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
             Vibecoding
@@ -66,7 +66,7 @@ export default function VibecodingPage() {
       </div>
 
       <section className="space-y-6">
-        <h2 className="text-3xl font-headline icon-gradient font-medium">Introduction</h2>
+        <h2 className="text-4xl font-headline icon-gradient font-medium">Introduction</h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
           <Button 
             variant="outline"
@@ -96,7 +96,7 @@ export default function VibecodingPage() {
       </section>
 
       <section className="space-y-6">
-        <h2 className="text-3xl font-headline icon-gradient font-medium">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
           Advanced Techniques
         </h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
