@@ -1,3 +1,4 @@
+
 'use client';
 
 import { useState } from 'react';
@@ -5,9 +6,13 @@ import { ThreeScene } from '@/components/notes/ThreeScene';
 import { Button } from '@/components/ui/button';
 import { VibecodingExperience } from '@/components/notes/VibecodingExperience';
 import { motion, AnimatePresence } from 'framer-motion';
+import { notes } from '@/lib/data';
 
 export default function VibecodingNotePage() {
   const [experienceStarted, setExperienceStarted] = useState(false);
+  const note = notes.find(n => n.id === 'note-vibecoding');
+
+  const title = note ? note.title : 'What is Vibecoding?';
 
   return (
     <div className="h-full w-full">
@@ -24,7 +29,7 @@ export default function VibecodingNotePage() {
             </div>
             <div className="relative text-center p-4 space-y-6 bg-background/50 backdrop-blur-sm rounded-xl">
               <h1 className="text-5xl md:text-7xl font-extrabold font-headline text-white" style={{ textShadow: '0 0 20px hsl(var(--primary))' }}>
-                What is Vibecoding?
+                {title}
               </h1>
               <p className="max-w-2xl text-lg text-muted-foreground">
                 An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.
