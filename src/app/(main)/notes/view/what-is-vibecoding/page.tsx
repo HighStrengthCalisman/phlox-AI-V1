@@ -10,6 +10,7 @@ import { notes as allNotes } from '@/lib/data';
 
 export default function VibeCoding3D() {
   const mountRef = useRef<HTMLDivElement>(null);
+  const router = useRouter();
   const [loaded, setLoaded] = useState(false);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [showNotes, setShowNotes] = useState(false);
@@ -20,7 +21,7 @@ export default function VibeCoding3D() {
   const sceneElementsRef = useRef<any>({});
   
   const note = allNotes.find(n => n.id === 'note-vibecoding');
-  const pageTitle = note ? note.title : "What is Vibecoding?";
+  const pageTitle = note ? note.title : "Why Everyone is Talking About Vibecoding";
 
 
   useEffect(() => {
@@ -1271,3 +1272,4 @@ function VibecodingNotes() {
     
 
     
+
