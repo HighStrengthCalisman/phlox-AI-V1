@@ -590,8 +590,15 @@ export default function VibeCoding3D() {
             ${isTransitioning ? 'opacity-0 scale-110 blur-sm' : 'opacity-100 scale-100'}
           `}>
             <div className="max-w-4xl mx-auto text-center">
+              <button
+                onClick={() => router.back()}
+                className="absolute left-4 top-4 text-white p-2 rounded-full hover:bg-white/10 transition-colors pointer-events-auto"
+              >
+                <ArrowLeft className="w-6 h-6" />
+                <span className="sr-only">Back</span>
+              </button>
               <h1 
-                className="text-7xl font-lobster mb-4 pb-2"
+                className="text-7xl font-wordmark mb-4 pb-2"
                 style={{
                   background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)',
                   WebkitBackgroundClip: 'text',
