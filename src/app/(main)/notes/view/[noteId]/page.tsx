@@ -11,6 +11,11 @@ import React from 'react';
 
 export default function NotePage({ params }: { params: { noteId: string } }) {
   const resolvedParams = React.use(Promise.resolve(params));
+  
+  if (resolvedParams.noteId === 'what-is-vibecoding') {
+    notFound();
+  }
+
   const note = notes.find(n => n.id === resolvedParams.noteId);
 
   if (!note || note.id === 'note-vibecoding') {
