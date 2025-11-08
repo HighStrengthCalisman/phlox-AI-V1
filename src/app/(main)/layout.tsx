@@ -8,6 +8,8 @@ import { AppBottomNav } from '@/components/layout/AppBottomNav';
 export default function MainLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
 
+  const isVibecodingPage = pathname === '/notes/view/what-is-vibecoding';
+
   const title = useMemo(() => {
     if (pathname === '/') return 'Home';
     if (pathname.startsWith('/explore')) return 'Explore';
@@ -43,7 +45,7 @@ export default function MainLayout({ children }: { children: React.ReactNode }) 
               </motion.div>
             </AnimatePresence>
         </main>
-        <AppBottomNav />
+        {!isVibecodingPage && <AppBottomNav />}
       </div>
   );
 }
