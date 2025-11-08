@@ -409,7 +409,7 @@ export default function VibeCoding3D() {
       }
       renderer.dispose();
     };
-  }, []);
+  }, [router]);
 
   const handleStartTransition = () => {
     if (isTransitioning || !transitionOrbRef.current || !cameraRef.current) return;
@@ -599,7 +599,7 @@ export default function VibeCoding3D() {
                 <span className="sr-only">Back</span>
               </button>
               <h1 
-                className="text-7xl font-wordmark mb-4 pb-2"
+                className="text-5xl md:text-7xl font-wordmark mb-2"
                 style={{
                   background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)',
                   WebkitBackgroundClip: 'text',
@@ -608,7 +608,12 @@ export default function VibeCoding3D() {
               >
                 {pageTitle}
               </h1>
-              <p className="text-purple-300 font-bold font-body">Introduction to AI-Powered Development</p>
+              <p 
+                className="text-lg text-purple-300 font-bold font-body"
+                style={{ textShadow: '0 2px 10px rgba(0,0,0,0.5)'}}
+              >
+                Introduction to AI-Powered Development
+              </p>
             </div>
           </div>
           
@@ -1272,4 +1277,5 @@ function VibecodingNotes() {
     
 
     
+
 
