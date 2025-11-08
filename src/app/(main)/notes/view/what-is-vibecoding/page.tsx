@@ -1,8 +1,12 @@
 
+
 'use client';
 
 import React, { useRef, useEffect, useState } from 'react';
 import * as THREE from 'three';
+import { useRouter } from 'next/navigation';
+import { ArrowLeft } from 'lucide-react';
+import { notes as allNotes } from '@/lib/data';
 
 export default function VibeCoding3D() {
   const mountRef = useRef<HTMLDivElement>(null);
@@ -14,6 +18,9 @@ export default function VibeCoding3D() {
   const cameraRef = useRef<THREE.PerspectiveCamera | null>(null);
   const transitionOrbRef = useRef<THREE.Mesh | null>(null);
   const sceneElementsRef = useRef<any>({});
+  
+  const note = allNotes.find(n => n.id === 'note-vibecoding');
+  const pageTitle = note ? note.title : "What is Vibecoding?";
 
 
   useEffect(() => {
@@ -591,7 +598,7 @@ export default function VibeCoding3D() {
                   WebkitTextFillColor: 'transparent',
                 }}
               >
-                What is Vibecoding?
+                {pageTitle}
               </h1>
               <p className="text-purple-300 font-bold font-body">Introduction to AI-Powered Development</p>
             </div>
@@ -858,6 +865,7 @@ function ThreeDBackground() {
 function VibecodingNotes() {
   const [currentPage, setCurrentPage] = useState(0);
   const [completedPages, setCompletedPages] = useState(new Set());
+  const router = useRouter();
 
   const notes = [
     {
@@ -1055,11 +1063,20 @@ function VibecodingNotes() {
 
       {/* Header */}
       <div className="relative z-10 pt-8 pb-6 px-6">
-        <div className="max-w-4xl mx-auto">
-          <h1 className="text-4xl md:text-5xl font-bold text-white mb-2 text-center">
-            Vibe<span className="text-purple-500">coding</span>
-          </h1>
-          <p className="text-purple-300 text-center text-sm">Introduction to AI-Powered Development</p>
+        <div className="max-w-4xl mx-auto relative">
+          <button
+            onClick={() => router.back()}
+            className="absolute left-0 top-1/2 -translate-y-1/2 text-white p-2 rounded-full hover:bg-white/10 transition-colors"
+          >
+            <ArrowLeft className="w-6 h-6" />
+            <span className="sr-only">Back</span>
+          </button>
+          <div className="text-center">
+            <h1 className="text-4xl md:text-5xl font-bold text-white mb-2">
+              Vibe<span className="text-purple-500">coding</span>
+            </h1>
+            <p className="text-purple-300 text-sm">Introduction to AI-Powered Development</p>
+          </div>
         </div>
       </div>
 
