@@ -19,8 +19,12 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
   const [isLiked, setIsLiked] = useState(false);
 
   const handleNoteClick = () => {
+    if (note.id === 'note-quickstart-1') {
+      router.push('/notes/view/art-of-the-prompt');
+      return;
+    }
     if (note.id.startsWith('note-quickstart')) {
-      // For now, don't navigate anywhere for quickstart notes
+      // For now, don't navigate anywhere for other quickstart notes
       return;
     }
     if (note.id === 'note-vibecoding') {
@@ -73,5 +77,3 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
     </div>
   );
 }
-
-    
