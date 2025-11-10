@@ -11,11 +11,13 @@ import { VibecodingExperience } from '@/components/notes/VibecodingExperience';
 import React from 'react';
 
 export default function NotePage({ params }: { params: { noteId: string } }) {
-  if (params.noteId === 'what-is-vibecoding') {
+  const resolvedParams = React.use(params);
+
+  if (resolvedParams.noteId === 'what-is-vibecoding') {
     notFound();
   }
 
-  const note = notes.find(n => n.id === params.noteId);
+  const note = notes.find(n => n.id === resolvedParams.noteId);
 
   if (!note || note.id === 'note-vibecoding') {
     notFound();

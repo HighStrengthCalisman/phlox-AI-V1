@@ -9,7 +9,8 @@ import React from 'react';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
-  const skill = skills.find(s => s.id === params.skillId);
+  const resolvedParams = React.use(params);
+  const skill = skills.find(s => s.id === resolvedParams.skillId);
 
   if (!skill) {
     notFound();
