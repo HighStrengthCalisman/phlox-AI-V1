@@ -3,50 +3,26 @@
 
 import Image from 'next/image';
 import placeholderImages from '@/lib/placeholder-images.json';
-import { NoteCard } from '@/components/notes/NoteCard';
-import { Button } from '@/components/ui/button';
 import { notes } from '@/lib/data';
-import {
-  Heart,
-  User,
-  ListOrdered,
-  BookOpen,
-  Laptop,
-  LayoutGrid,
-} from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { useState } from 'react';
-import { cn } from '@/lib/utils';
-import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
-
-type FilterType = 'all' | 'core' | 'software';
-type AdvancedFilterType = 'trending' | 'following' | 'order';
-
+import { ContentCarousel } from '@/components/home/ContentCarousel';
 
 export default function VibecodingPage() {
   const router = useRouter();
   const heroImage = placeholderImages.skills.vibecoding;
-  const note = notes.find(n => n.id === 'note-vibecoding');
-  const fineTuningNote = {
-    id: 'note-llm',
-    title: 'Fine-tuning LLMs',
-    tags: ['LLM', 'Fine-tuning', 'Advanced'],
-    price: 30,
-    content: 'Explore advanced techniques for fine-tuning Large Language Models.'
-  };
 
-  const [activeFilter, setActiveFilter] = useState<FilterType>('all');
-  const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
-
-
-  const handleNoteClick = (noteId: string) => {
-    if (noteId === 'note-vibecoding') {
-      router.push(`/notes/view/what-is-vibecoding`);
-    } else {
-      router.push(`/notes/view/${noteId}`);
-    }
-  };
-
+  const sections = [
+    { title: 'Introduction', category: 'basics' },
+    { title: 'Advanced Techniques', category: 'demanded' },
+    { title: 'Tools & Platforms', category: 'tools' },
+    { title: 'Project-Based Learning', category: 'projects' },
+    { title: 'Community Creations', category: 'community' },
+    { title: 'Career Paths', category: 'career' },
+  ];
+  
+  const getNotesForCategory = (category: string) => {
+    return notes.filter(note => note.category === category);
+  }
 
   return (
     <div className="space-y-12">
@@ -66,71 +42,22 @@ export default function VibecodingPage() {
         </div>
       </div>
 
-      <section className="space-y-6">
-        <h2 className="text-4xl font-headline icon-gradient font-medium">Introduction</h2>
-        <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button 
-            variant="outline"
-            onClick={() => setActiveFilter('all')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <LayoutGrid className="mr-2 h-4 w-4" />
-            All
-          </Button>
-          <Button 
-            variant="outline"
-            onClick={() => setActiveFilter('core')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <BookOpen className="mr-2 h-4 w-4" />
-            Core Concepts
-          </Button>
-          <Button
-            variant="outline"
-            onClick={() => setActiveFilter('software')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeFilter === 'software' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <Laptop className="mr-2 h-4 w-4" />
-            Software
-          </Button>
-        </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-          {note && (
-             <div onClick={() => handleNoteClick(note.id)}>
-              <WhyEverybodyIsTalkingAboutVibecoding note={note} />
-            </div>
-          )}
-        </div>
-      </section>
+      <div className="space-y-10">
+        {sections.map(section => {
+            const sectionNotes = getNotesForCategory(section.category);
+            if (sectionNotes.length === 0) return null;
+            return (
+              <ContentCarousel
+                key={section.title}
+                title={section.title}
+                items={sectionNotes}
+                itemType="note"
+                selectedSkills={[]} // No skill filtering on this page
+              />
+            )
+        })}
+      </div>
 
-      <section className="space-y-6">
-        <h2 className="text-4xl font-headline icon-gradient font-medium">
-          Advanced Techniques
-        </h2>
-        <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button
-            variant="outline"
-            onClick={() => setActiveAdvancedFilter('trending')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'trending' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <Heart className="mr-2 h-4 w-4" />
-            Most trending
-          </Button>
-          <Button
-            variant="outline"
-            onClick={() => setActiveAdvancedFilter('following')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'following' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <User className="mr-2 h-4 w-4" />
-            Following
-          </Button>
-          <Button
-            variant="outline"
-            onClick={() => setActiveAdvancedFilter('order')}
-            className={cn("h-8 rounded-lg flex-shrink-0 px-3", activeAdvancedFilter === 'order' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-            <ListOrdered className="mr-2 h-4 w-4" />
-            Order
-          </Button>
-        </div>
-         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-           <NoteCard note={fineTuningNote} onClick={() => {}} />
-        </div>
-      </section>
     </div>
   );
 }
