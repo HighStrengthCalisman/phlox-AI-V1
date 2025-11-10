@@ -9,8 +9,7 @@ import React from 'react';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
-  const resolvedParams = React.use(Promise.resolve(params));
-  const skill = skills.find(s => s.id === resolvedParams.skillId);
+  const skill = skills.find(s => s.id === params.skillId);
 
   if (!skill) {
     notFound();
@@ -90,4 +89,3 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     </div>
   );
 }
-

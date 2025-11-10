@@ -1,3 +1,4 @@
+
 'use client';
 
 import { notFound } from 'next/navigation';
@@ -9,7 +10,6 @@ import { Badge } from '@/components/ui/badge';
 import React from 'react';
 
 export default function NotePage() {
-  React.use(Promise.resolve());
   const note = notes.find(n => n.id === 'note-01');
 
   if (!note) {
