@@ -31,11 +31,11 @@ export default function VibeCoding3D() {
     const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: false });
 
     const scene = new THREE.Scene();
-    const camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+    const camera = new THREE.PerspectiveCamera(75, currentMount.clientWidth / currentMount.clientHeight, 0.1, 1000);
     cameraRef.current = camera; // Store camera in ref
 
     
-    renderer.setSize(window.innerWidth, window.innerHeight);
+    renderer.setSize(currentMount.clientWidth, currentMount.clientHeight);
     renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
     renderer.setClearColor(0x0a0a14, 1);
     currentMount.appendChild(renderer.domElement);
@@ -394,10 +394,10 @@ export default function VibeCoding3D() {
 
     // Resize handler
     const handleResize = () => {
-      if (!cameraRef.current) return;
-      cameraRef.current.aspect = window.innerWidth / window.innerHeight;
+      if (!cameraRef.current || !currentMount) return;
+      cameraRef.current.aspect = currentMount.clientWidth / currentMount.clientHeight;
       cameraRef.current.updateProjectionMatrix();
-      renderer.setSize(window.innerWidth, window.innerHeight);
+      renderer.setSize(currentMount.clientWidth, currentMount.clientHeight);
     };
     window.addEventListener('resize', handleResize);
 
@@ -1277,5 +1277,6 @@ function VibecodingNotes() {
     
 
     
+
 
 
