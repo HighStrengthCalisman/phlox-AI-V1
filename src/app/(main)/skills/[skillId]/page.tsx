@@ -50,7 +50,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
 
   return (
     <div className="space-y-12">
-      <div className="relative h-64 md:h-80 w-full overflow-hidden rounded-xl">
+      <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
         <Image
           src={heroImage.url}
           alt={skill.name}
@@ -58,10 +58,11 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
           className="object-cover"
           data-ai-hint={heroImage.hint}
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent" />
-        <div className="absolute bottom-6 left-6">
-          <h1 className="text-4xl font-bold md:text-5xl font-headline text-white">{skill.name}</h1>
-          <p className="mt-2 max-w-lg text-muted-foreground">{skill.description}</p>
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+            {skill.name}
+          </h1>
         </div>
       </div>
 
@@ -80,13 +81,6 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
             )
         })}
       </div>
-
-      {notes.filter(n => n.tags.includes(skill.name)).length === 0 && (
-         <div className="text-center py-16">
-          <h3 className="text-xl font-semibold">Coming Soon!</h3>
-          <p className="text-muted-foreground mt-2">Content for {skill.name} is being developed. Check back later!</p>
-        </div>
-      )}
     </div>
   );
 }
