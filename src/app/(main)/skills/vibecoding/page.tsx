@@ -37,6 +37,18 @@ export default function VibecodingPage() {
   const advancedAutoplayPlugin = useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
+  const toolsAutoplayPlugin = useRef(
+    Autoplay({ delay: 2200, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
+  const projectsAutoplayPlugin = useRef(
+    Autoplay({ delay: 2400, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
+  const communityAutoplayPlugin = useRef(
+    Autoplay({ delay: 2600, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
+  const careerAutoplayPlugin = useRef(
+    Autoplay({ delay: 2800, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
 
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
@@ -55,6 +67,12 @@ export default function VibecodingPage() {
     }
     return note.category === activeFilter;
   });
+
+  const advancedNotes = notes.filter(n => n.category === 'demanded');
+  const toolsNotes = notes.filter(n => n.category === 'tools');
+  const projectNotes = notes.filter(n => n.category === 'projects');
+  const communityNotes = notes.filter(n => n.category === 'community');
+  const careerNotes = notes.filter(n => n.category === 'career');
 
   const fineTuningNote = {
     id: 'note-llm',
@@ -162,15 +180,91 @@ export default function VibecodingPage() {
           className="w-full"
         >
           <CarouselContent className="-ml-4">
-            <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
-              <NoteCard note={fineTuningNote} onClick={() => {}} />
-            </CarouselItem>
-             <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
-              <NoteCard note={notes.find(n => n.id === 'note-demanded-2')!} onClick={() => {}} />
-            </CarouselItem>
-             <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
-              <NoteCard note={notes.find(n => n.id === 'note-next-1')!} onClick={() => {}} />
-            </CarouselItem>
+            {[...advancedNotes, fineTuningNote].map((note, index) => (
+               <CarouselItem key={note.id + index} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
+      </section>
+
+      {/* Tools & Platforms Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
+          Tools & Platforms
+        </h2>
+        <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[toolsAutoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            {toolsNotes.map((note) => (
+              <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
+      </section>
+
+      {/* Project-Based Learning Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
+          Project-Based Learning
+        </h2>
+        <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[projectsAutoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            {projectNotes.map((note) => (
+              <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
+      </section>
+
+      {/* Community Creations Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
+          Community Creations
+        </h2>
+        <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[communityAutoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            {communityNotes.map((note) => (
+              <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
+      </section>
+
+      {/* Career Paths Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
+          Career Paths
+        </h2>
+        <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[careerAutoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            {careerNotes.map((note) => (
+              <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+              </CarouselItem>
+            ))}
           </CarouselContent>
         </Carousel>
       </section>
