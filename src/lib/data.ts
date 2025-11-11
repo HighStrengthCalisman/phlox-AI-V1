@@ -137,15 +137,6 @@ export const notes: Note[] = [
     category: 'community'
   },
   {
-    id: 'note-vibecoding',
-    title: 'Why Everyone is Talking About Vibecoding',
-    tags: ['Immersive', 'Creative', 'Code'],
-    price: 0,
-    content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
-    badge: 'Featured',
-    category: 'core'
-  },
-  {
     id: 'note-quickstart-1',
     title: 'The Art of the Prompt',
     tags: ['Prompt Engineering', 'Generative AI', 'Beginner'],
@@ -265,6 +256,15 @@ export const notes: Note[] = [
     tags: ['Vibecoding', 'Core'],
     price: 0,
     content: 'Discover the fundamental principles of Vibecoding and how it revolutionizes app development.',
+    category: 'core'
+  },
+  {
+    id: 'note-vibecoding',
+    title: 'Why Everyone is Talking About Vibecoding',
+    tags: ['Immersive', 'Creative', 'Code'],
+    price: 0,
+    content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
+    badge: 'Featured',
     category: 'core'
   },
   {
