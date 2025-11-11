@@ -2,26 +2,144 @@
 
 'use client';
 
-import { HeroSection } from '@/components/skills/vibecoding/HeroSection';
-import { IntroductionSection } from '@/components/skills/vibecoding/IntroductionSection';
-import { AdvancedTechniquesSection } from '@/components/skills/vibecoding/AdvancedTechniquesSection';
-import { ToolsAndPlatformsSection } from '@/components/skills/vibecoding/ToolsAndPlatformsSection';
-import { ProjectBasedLearningSection } from '@/components/skills/vibecoding/ProjectBasedLearningSection';
-import { CommunityCreationsSection } from '@/components/skills/vibecoding/CommunityCreationsSection';
-import { CareerPathsSection } from '@/components/skills/vibecoding/CareerPathsSection';
+import Image from 'next/image';
+import placeholderImages from '@/lib/placeholder-images.json';
+import { NoteCard } from '@/components/notes/NoteCard';
+import { Button } from '@/components/ui/button';
+import { notes } from '@/lib/data';
+import {
+  Heart,
+  User,
+  ListOrdered,
+  BookOpen,
+  Laptop,
+  LayoutGrid,
+} from 'lucide-react';
+import { useRouter } from 'next/navigation';
+import { useState } from 'react';
+import { cn } from '@/lib/utils';
+
+type FilterType = 'all' | 'core' | 'software';
+type AdvancedFilterType = 'trending' | 'following' | 'order';
 
 
 export default function VibecodingPage() {
-  
+  const router = useRouter();
+  const heroImage = placeholderImages.skills.vibecoding;
+
+  const [activeFilter, setActiveFilter] = useState<FilterType>('all');
+  const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
+
+  const handleNoteClick = (noteId: string) => {
+    if (noteId === 'note-vibecoding') {
+      router.push(`/notes/view/what-is-vibecoding`);
+    } else {
+      router.push(`/notes/view/${noteId}`);
+    }
+  };
+
+  const introductionNotes = notes.filter(note => {
+    if (activeFilter === 'all') {
+        return note.category === 'core' || note.category === 'software';
+    }
+    return note.category === activeFilter;
+  });
+
+  const fineTuningNote = {
+    id: 'note-llm',
+    title: 'Fine-tuning LLMs',
+    tags: ['LLM', 'Fine-tuning', 'Advanced'],
+    price: 30,
+    content: 'Explore advanced techniques for fine-tuning Large Language Models.'
+  };
+
+
   return (
     <div className="space-y-12">
-      <HeroSection />
-      <IntroductionSection />
-      <AdvancedTechniquesSection />
-      <ToolsAndPlatformsSection />
-      <ProjectBasedLearningSection />
-      <CommunityCreationsSection />
-      <CareerPathsSection />
+      {/* Hero Section */}
+      <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
+        <Image
+          src={heroImage.url}
+          alt="Vibecoding"
+          fill
+          className="object-cover"
+          data-ai-hint={heroImage.hint}
+        />
+        <div className="absolute inset-0 bg-gradient-to-t from-black via-black to-black/60" />
+        <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+            Vibecoding
+          </h1>
+        </div>
+      </div>
+
+      {/* Introduction Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">Introduction</h2>
+        <div className="flex gap-2 overflow-x-auto pb-2">
+          <Button 
+            variant="outline"
+            onClick={() => setActiveFilter('all')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <LayoutGrid className="mr-2 h-4 w-4" />
+            All
+          </Button>
+          <Button 
+            variant="outline"
+            onClick={() => setActiveFilter('core')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <BookOpen className="mr-2 h-4 w-4" />
+            Core Concepts
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() => setActiveFilter('software')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'software' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <Laptop className="mr-2 h-4 w-4" />
+            Software
+          </Button>
+        </div>
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+          {introductionNotes.map(note => (
+            <NoteCard key={note.id} note={note} onClick={() => handleNoteClick(note.id)} />
+          ))}
+        </div>
+      </section>
+
+      {/* Advanced Techniques Section */}
+      <section className="space-y-6">
+        <h2 className="text-4xl font-headline icon-gradient font-medium">
+          Advanced Techniques
+        </h2>
+        <div className="flex gap-2 overflow-x-auto pb-2">
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('trending')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'trending' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <Heart className="mr-2 h-4 w-4" />
+            Most trending
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('following')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'following' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <User className="mr-2 h-4 w-4" />
+            Following
+          </Button>
+          <Button
+            variant="outline"
+            onClick={() => setActiveAdvancedFilter('order')}
+            className={cn("h-10 rounded-full flex-shrink-0", activeAdvancedFilter === 'order' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+            <ListOrdered className="mr-2 h-4 w-4" />
+            Order
+          </Button>
+        </div>
+         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
+           <NoteCard note={fineTuningNote} onClick={() => {}} />
+        </div>
+      </section>
     </div>
   );
 }
+
+    

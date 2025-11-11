@@ -127,7 +127,6 @@ export const courses: Course[] = [
 ];
 
 export const notes: Note[] = [
-  // Existing notes
   {
     id: 'note-01',
     title: 'The Unreasonable Effectiveness of Recurrent Neural Networks',
@@ -143,30 +142,6 @@ export const notes: Note[] = [
     price: 0,
     content: 'Learn how to craft effective prompts to get the most out of large language models. This note covers the basics of prompt engineering, including techniques like zero-shot, few-shot, and chain-of-thought prompting.',
     category: 'pro-tips'
-  },
-  {
-    id: 'note-quickstart-2',
-    title: 'Getting Started with Generative AI',
-    tags: ['Generative AI', 'Introduction', 'Images'],
-    price: 0,
-    content: 'A beginner-friendly introduction to the world of generative AI. This note explores what generative AI is, how it works, and how you can start creating your own images, text, and more.',
-    category: 'basics'
-  },
-  {
-    id: 'note-ml-basics-1',
-    title: 'Your First Machine Learning Model',
-    tags: ['Machine Learning', 'Beginner', 'Scikit-learn'],
-    price: 0,
-    content: 'A hands-on guide to building your first machine learning model using Python and Scikit-learn. Learn about training, testing, and evaluating your model.',
-    category: 'basics'
-  },
-  {
-    id: 'note-ds-basics-1',
-    title: 'Data Cleaning with Pandas',
-    tags: ['Data Science', 'Pandas', 'Data Preprocessing'],
-    price: 0,
-    content: 'Learn the essential techniques for cleaning and preparing data for analysis using the Pandas library. Handle missing values, duplicates, and more.',
-    category: 'basics'
   },
   {
     id: 'note-demanded-1',
@@ -248,8 +223,6 @@ export const notes: Note[] = [
     content: 'Go beyond model training. This note introduces the key concepts of Machine Learning Operations (MLOps) to help you version, deploy, and monitor models in production.',
     category: 'next'
   },
-
-  // New Core Concepts Notes
   {
     id: 'note-core-1',
     title: 'What is Vibecoding?',
@@ -331,8 +304,6 @@ export const notes: Note[] = [
     content: 'A glimpse into the future of application development and the role AI will play.',
     category: 'core'
   },
-
-  // New Software Notes
   {
     id: 'note-software-1',
     title: 'Introduction to Lovable',

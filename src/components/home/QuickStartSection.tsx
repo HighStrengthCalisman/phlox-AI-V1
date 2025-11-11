@@ -23,8 +23,9 @@ export function QuickStartSection() {
   );
 
   const vibecodingNote = notes.find(n => n.id === 'note-vibecoding');
-  const otherNotes = notes.filter(n => n.id.startsWith('note-quickstart'));
-  const allNotes = vibecodingNote ? [vibecodingNote, ...otherNotes] : otherNotes;
+  const quickStartNotes = notes.filter(n => n.category === 'basics' || n.category === 'pro-tips');
+  
+  const allNotes = vibecodingNote ? [vibecodingNote, ...quickStartNotes] : quickStartNotes;
 
   return (
     <section className="space-y-4">

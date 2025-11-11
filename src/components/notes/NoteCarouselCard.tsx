@@ -23,12 +23,11 @@ export function NoteCarouselCard({ note }: NoteCarouselCardProps) {
       router.push('/notes/view/art-of-the-prompt');
       return;
     }
-    if (note.id === 'note-ml-basics-1') { // This is "Getting Started with Generative AI" from data.ts
+    // This is "Getting Started with Generative AI" which is now note-core-1 from data.ts
+    // or your first machine learning model, which is also a core concept now.
+    // The page name is hardcoded.
+    if (note.id === 'note-core-1' || note.id === 'note-ml-basics-1') { 
       router.push('/notes/view/note-01');
-      return;
-    }
-    if (note.id.startsWith('note-quickstart')) {
-      // For now, don't navigate anywhere for other quickstart notes
       return;
     }
     if (note.id === 'note-vibecoding') {
