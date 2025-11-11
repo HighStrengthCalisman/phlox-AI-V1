@@ -34,6 +34,9 @@ export default function VibecodingPage() {
   const autoplayPlugin = useRef(
     Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
   );
+  const advancedAutoplayPlugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
 
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
@@ -153,9 +156,23 @@ export default function VibecodingPage() {
             Order
           </Button>
         </div>
-         <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-           <NoteCard note={fineTuningNote} onClick={() => {}} />
-        </div>
+         <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[advancedAutoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+              <NoteCard note={fineTuningNote} onClick={() => {}} />
+            </CarouselItem>
+             <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+              <NoteCard note={notes.find(n => n.id === 'note-demanded-2')!} onClick={() => {}} />
+            </CarouselItem>
+             <CarouselItem className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+              <NoteCard note={notes.find(n => n.id === 'note-next-1')!} onClick={() => {}} />
+            </CarouselItem>
+          </CarouselContent>
+        </Carousel>
       </section>
     </div>
   );
