@@ -1,5 +1,4 @@
 
-
 'use client';
 
 import Image from 'next/image';
@@ -16,16 +15,25 @@ import {
   LayoutGrid,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { useState } from 'react';
+import { useState, useRef } from 'react';
 import { cn } from '@/lib/utils';
+import {
+  Carousel,
+  CarouselContent,
+  CarouselItem,
+} from '@/components/ui/carousel';
+import Autoplay from 'embla-carousel-autoplay';
+import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
 
 type FilterType = 'all' | 'core' | 'software';
 type AdvancedFilterType = 'trending' | 'following' | 'order';
 
-
 export default function VibecodingPage() {
   const router = useRouter();
   const heroImage = placeholderImages.skills.vibecoding;
+  const autoplayPlugin = useRef(
+    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
+  );
 
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
@@ -40,7 +48,7 @@ export default function VibecodingPage() {
 
   const introductionNotes = notes.filter(note => {
     if (activeFilter === 'all') {
-        return note.category === 'core' || note.category === 'software';
+      return note.category === 'core' || note.category === 'software';
     }
     return note.category === activeFilter;
   });
@@ -50,9 +58,8 @@ export default function VibecodingPage() {
     title: 'Fine-tuning LLMs',
     tags: ['LLM', 'Fine-tuning', 'Advanced'],
     price: 30,
-    content: 'Explore advanced techniques for fine-tuning Large Language Models.'
+    content: 'Explore advanced techniques for fine-tuning Large Language Models.',
   };
-
 
   return (
     <div className="space-y-12">
@@ -77,14 +84,14 @@ export default function VibecodingPage() {
       <section className="space-y-6">
         <h2 className="text-4xl font-headline icon-gradient font-medium">Introduction</h2>
         <div className="flex gap-2 overflow-x-auto pb-2">
-          <Button 
+          <Button
             variant="outline"
             onClick={() => setActiveFilter('all')}
             className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
             <LayoutGrid className="mr-2 h-4 w-4" />
             All
           </Button>
-          <Button 
+          <Button
             variant="outline"
             onClick={() => setActiveFilter('core')}
             className={cn("h-10 rounded-full flex-shrink-0", activeFilter === 'core' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
@@ -99,11 +106,23 @@ export default function VibecodingPage() {
             Software
           </Button>
         </div>
-        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-          {introductionNotes.map(note => (
-            <NoteCard key={note.id} note={note} onClick={() => handleNoteClick(note.id)} />
-          ))}
-        </div>
+        <Carousel
+          opts={{ align: 'start', loop: true }}
+          plugins={[autoplayPlugin.current]}
+          className="w-full"
+        >
+          <CarouselContent className="-ml-4">
+            {introductionNotes.map(note => (
+              <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
+                {note.id === 'note-vibecoding' ? (
+                  <WhyEverybodyIsTalkingAboutVibecoding note={note} />
+                ) : (
+                  <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
+                )}
+              </CarouselItem>
+            ))}
+          </CarouselContent>
+        </Carousel>
       </section>
 
       {/* Advanced Techniques Section */}
@@ -141,5 +160,3 @@ export default function VibecodingPage() {
     </div>
   );
 }
-
-    
