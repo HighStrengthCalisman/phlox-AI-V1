@@ -15,8 +15,6 @@ export function VibecodingIntroduction() {
   const router = useRouter();
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
 
-  const note = notes.find(n => n.id === 'note-vibecoding');
-
   const handleNoteClick = (noteId: string) => {
     if (noteId === 'note-vibecoding') {
       router.push(`/notes/view/what-is-vibecoding`);
@@ -24,6 +22,13 @@ export function VibecodingIntroduction() {
       router.push(`/notes/view/${noteId}`);
     }
   };
+
+  const filteredNotes = notes.filter(note => {
+    if (activeFilter === 'all') {
+      return note.category === 'core' || note.category === 'software';
+    }
+    return note.category === activeFilter;
+  });
 
   return (
     <section className="space-y-6">
@@ -52,7 +57,9 @@ export function VibecodingIntroduction() {
         </Button>
       </div>
       <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-4">
-        {note && <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />}
+        {filteredNotes.map(note => (
+            <NoteCard key={note.id} note={note} onClick={() => handleNoteClick(note.id)} />
+        ))}
       </div>
     </section>
   );

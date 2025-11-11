@@ -199,6 +199,74 @@
     "note-next-1": {
       "url": "https://picsum.photos/seed/516/600/400",
       "hint": "cloud servers"
+    },
+    "note-core-1": {
+      "url": "https://picsum.photos/seed/601/600/400",
+      "hint": "abstract concept"
+    },
+    "note-core-2": {
+      "url": "https://picsum.photos/seed/602/600/400",
+      "hint": "code evolution"
+    },
+    "note-core-3": {
+      "url": "https://picsum.photos/seed/603/600/400",
+      "hint": "workflow diagram"
+    },
+    "note-core-4": {
+      "url": "https://picsum.photos/seed/604/600/400",
+      "hint": "tool comparison"
+    },
+    "note-core-5": {
+      "url": "https://picsum.photos/seed/605/600/400",
+      "hint": "quick start"
+    },
+    "note-core-6": {
+      "url": "https://picsum.photos/seed/606/600/400",
+      "hint": "warning sign"
+    },
+    "note-core-7": {
+      "url": "https://picsum.photos/seed/607/600/400",
+      "hint": "learning path"
+    },
+    "note-core-8": {
+      "url": "https://picsum.photos/seed/608/600/400",
+      "hint": "decision tree"
+    },
+    "note-core-9": {
+      "url": "https://picsum.photos/seed/609/600/400",
+      "hint": "future technology"
+    },
+    "note-software-1": {
+      "url": "https://picsum.photos/seed/701/600/400",
+      "hint": "software logo"
+    },
+    "note-software-2": {
+      "url": "https://picsum.photos/seed/702/600/400",
+      "hint": "software logo"
+    },
+    "note-software-3": {
+      "url": "https://picsum.photos/seed/703/600/400",
+      "hint": "software logo"
+    },
+    "note-software-4": {
+      "url": "https://picsum.photos/seed/704/600/400",
+      "hint": "software logo"
+    },
+    "note-software-5": {
+      "url": "https://picsum.photos/seed/705/600/400",
+      "hint": "software logo"
+    },
+    "note-software-6": {
+      "url": "https://picsum.photos/seed/706/600/400",
+      "hint": "software logo"
+    },
+    "note-software-7": {
+      "url": "https://picsum.photos/seed/707/600/400",
+      "hint": "software logo"
+    },
+    "note-software-8": {
+      "url": "https://picsum.photos/seed/708/600/400",
+      "hint": "software logo"
     }
   }
 }

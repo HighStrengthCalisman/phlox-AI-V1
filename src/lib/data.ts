@@ -127,6 +127,7 @@ export const courses: Course[] = [
 ];
 
 export const notes: Note[] = [
+  // Existing notes
   {
     id: 'note-01',
     title: 'The Unreasonable Effectiveness of Recurrent Neural Networks',
@@ -142,7 +143,7 @@ export const notes: Note[] = [
     price: 0,
     content: 'An immersive learning experience designed to fuse code with creativity. Get ready to explore AI concepts in a whole new dimension.',
     badge: 'Featured',
-    category: 'basics'
+    category: 'core'
   },
   {
     id: 'note-quickstart-1',
@@ -255,5 +256,145 @@ export const notes: Note[] = [
     price: 15,
     content: 'Go beyond model training. This note introduces the key concepts of Machine Learning Operations (MLOps) to help you version, deploy, and monitor models in production.',
     category: 'next'
+  },
+
+  // New Core Concepts Notes
+  {
+    id: 'note-core-1',
+    title: 'What is Vibecoding?',
+    tags: ['Vibecoding', 'Core'],
+    price: 0,
+    content: 'Discover the fundamental principles of Vibecoding and how it revolutionizes app development.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-2',
+    title: 'How AI Changed the Way We Code',
+    tags: ['AI', 'Coding', 'Core'],
+    price: 0,
+    content: 'Explore the impact of AI on modern software development practices.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-3',
+    title: 'The Vibecoding Workflow: Idea → App',
+    tags: ['Vibecoding', 'Workflow', 'Core'],
+    price: 0,
+    content: 'Learn the step-by-step process of turning an idea into a functional application using Vibecoding.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-4',
+    title: 'Vibecoding Tools Ranked: Easiest to Hardest',
+    tags: ['Vibecoding', 'Tools', 'Core'],
+    price: 0,
+    content: 'A comprehensive ranking of Vibecoding tools to help you choose the right one for your project.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-5',
+    title: 'First App You Can Build in 10 Minutes',
+    tags: ['Vibecoding', 'Beginner', 'Core'],
+    price: 0,
+    content: 'A quick and easy tutorial to build your very first application using Vibecoding.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-6',
+    title: 'Limitations You Should Know Before Starting',
+    tags: ['Vibecoding', 'Limitations', 'Core'],
+    price: 0,
+    content: 'Understand the current limitations of Vibecoding to set realistic expectations for your projects.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-7',
+    title: 'Beginner Mistakes to Avoid in Vibecoding',
+    tags: ['Vibecoding', 'Beginner', 'Core'],
+    price: 0,
+    content: 'Learn from common mistakes to accelerate your learning curve in Vibecoding.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-8',
+    title: 'When to Use Vibecoding vs Traditional Coding',
+    tags: ['Vibecoding', 'Comparison', 'Core'],
+    price: 0,
+    content: 'An insightful comparison to help you decide when to use Vibecoding and when to stick with traditional coding.',
+    category: 'core'
+  },
+  {
+    id: 'note-core-9',
+    title: 'The Future of App Building with AI',
+    tags: ['AI', 'Future', 'Core'],
+    price: 0,
+    content: 'A glimpse into the future of application development and the role AI will play.',
+    category: 'core'
+  },
+
+  // New Software Notes
+  {
+    id: 'note-software-1',
+    title: 'Introduction to Lovable',
+    tags: ['Software', 'Lovable'],
+    price: 0,
+    content: 'A beginner\'s guide to Lovable, a powerful tool for AI-driven development.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-2',
+    title: 'Introduction to Bolt',
+    tags: ['Software', 'Bolt'],
+    price: 0,
+    content: 'Learn the basics of Bolt and how it can streamline your development workflow.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-3',
+    title: 'Introduction to Replit',
+    tags: ['Software', 'Replit'],
+    price: 0,
+    content: 'Discover the power of Replit for collaborative, in-browser coding and AI development.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-4',
+    title: 'Introduction to Firebase Studio',
+    tags: ['Software', 'Firebase'],
+    price: 0,
+    content: 'Get started with Firebase Studio for building and managing your AI-powered applications.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-5',
+    title: 'Introduction to V0',
+    tags: ['Software', 'V0'],
+    price: 0,
+    content: 'An introduction to V0 and its capabilities for generating UI components with AI.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-6',
+    title: 'Introduction to Windsurf',
+    tags: ['Software', 'Windsurf'],
+    price: 0,
+    content: 'Learn how to use Windsurf to accelerate your AI project development.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-7',
+    title: 'Introduction to Cursor',
+    tags: ['Software', 'Cursor'],
+    price: 0,
+    content: 'Explore Cursor, the AI-first code editor, and its powerful features.',
+    category: 'software'
+  },
+  {
+    id: 'note-software-8',
+    title: 'Introduction to Claude Code',
+    tags: ['Software', 'Claude'],
+    price: 0,
+    content: 'Get acquainted with Claude Code and how it can assist you in writing better code faster.',
+    category: 'software'
   }
 ];
