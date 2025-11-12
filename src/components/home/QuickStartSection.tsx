@@ -37,12 +37,18 @@ export function QuickStartSection() {
       router.push('/notes/view/note-01');
       return;
     }
+    if (noteId === 'note-software-1') {
+        router.push('/notes/view/note-software-1');
+        return;
+    }
     if (noteId === 'note-vibecoding') {
       router.push(`/notes/view/what-is-vibecoding`);
     } else {
       router.push(`/notes/view/${noteId}`);
     }
   };
+  
+  const introductionNote = notes.find(n => n.id === 'note-software-1');
 
   return (
     <section className="space-y-4">
@@ -61,6 +67,13 @@ export function QuickStartSection() {
           className="w-full"
         >
           <CarouselContent>
+             {introductionNote && (
+                <CarouselItem className="basis-[90%] md:basis-1/2 lg:basis-1/3">
+                    <div className="p-1">
+                        <LovableStyleCard title={introductionNote.title} onClick={() => handleNoteClick(introductionNote.id)} />
+                    </div>
+                </CarouselItem>
+             )}
             {allNotes.map((note, index) => (
               <CarouselItem key={note.id + index} className="basis-[90%] md:basis-1/2 lg:basis-1/3">
                 <div className="p-1">
