@@ -16,7 +16,7 @@ import {
   LayoutGrid,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { useState, useRef, useEffect } from 'react';
+import { useState, useRef } from 'react';
 import { cn } from '@/lib/utils';
 import {
   Carousel,
@@ -32,44 +32,13 @@ type AdvancedFilterType = 'trending' | 'following' | 'order';
 export default function VibecodingPage() {
   const router = useRouter();
   const heroImage = placeholderImages.skills.vibecoding;
-
-  const useAutoplay = (delay: number) => {
-    const plugin = useRef(
-      Autoplay({
-        delay,
-        stopOnInteraction: true,
-        stopOnMouseEnter: true,
-      })
-    );
-
-    useEffect(() => {
-      const timer = setTimeout(() => {
-        if (plugin.current && !plugin.current.isPlaying()) {
-          plugin.current.play();
-        }
-      }, 5000); // Resume after 5 seconds of inactivity
-
-      const handleInteraction = () => {
-        clearTimeout(timer);
-      };
-
-      // This is a conceptual representation. The actual embla-carousel API
-      // would need to be tapped into more deeply to get this perfectly.
-      // For now, we ensure it restarts on mouse enter which is a common pattern.
-      // A more robust solution might require a custom wrapper around the carousel.
-      
-      return () => clearTimeout(timer);
-    }, [plugin]);
-
-    return plugin;
-  };
   
-  const autoplayPlugin = useAutoplay(2000);
-  const advancedAutoplayPlugin = useAutoplay(2000);
-  const toolsAutoplayPlugin = useAutoplay(2200);
-  const projectsAutoplayPlugin = useAutoplay(2400);
-  const communityAutoplayPlugin = useAutoplay(2600);
-  const careerAutoplayPlugin = useAutoplay(2800);
+  const autoplayPlugin = useRef(Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true }));
+  const advancedAutoplayPlugin = useRef(Autoplay({ delay: 2200, stopOnInteraction: true, stopOnMouseEnter: true }));
+  const toolsAutoplayPlugin = useRef(Autoplay({ delay: 2400, stopOnInteraction: true, stopOnMouseEnter: true }));
+  const projectsAutoplayPlugin = useRef(Autoplay({ delay: 2600, stopOnInteraction: true, stopOnMouseEnter: true }));
+  const communityAutoplayPlugin = useRef(Autoplay({ delay: 2800, stopOnInteraction: true, stopOnMouseEnter: true }));
+  const careerAutoplayPlugin = useRef(Autoplay({ delay: 3000, stopOnInteraction: true, stopOnMouseEnter: true }));
 
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
