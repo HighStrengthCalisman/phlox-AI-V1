@@ -81,10 +81,10 @@ export function IntroductionToLovableCard() {
         {/* Heart shape absolutely positioned */}
         <div className="absolute top-1/2 right-0 -translate-y-1/2 h-full w-1/2 flex items-center justify-center">
             <svg
-              className="absolute w-[140%] max-w-md transform rotate-8"
+              className="absolute w-[120%] max-w-sm transform rotate-12"
               style={{
-                filter: 'drop-shadow(0 0 80px rgba(255, 107, 0, 0.4))',
-                right: '-20%',
+                filter: 'drop-shadow(0 0 60px rgba(255, 107, 0, 0.3))',
+                right: '-25%',
               }}
               viewBox="0 0 24 24"
               xmlns="http://www.w3.org/2000/svg"
