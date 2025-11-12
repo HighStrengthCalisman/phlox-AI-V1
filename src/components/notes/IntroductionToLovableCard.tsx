@@ -6,6 +6,7 @@ export function IntroductionToLovableCard() {
   const router = useRouter();
 
   const handleClick = () => {
+    // In a real app, this would likely be a dynamic ID
     router.push('/notes/view/note-software-1');
   };
 
