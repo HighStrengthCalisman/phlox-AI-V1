@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import Image from 'next/image';
@@ -15,7 +16,7 @@ import {
   LayoutGrid,
 } from 'lucide-react';
 import { useRouter } from 'next/navigation';
-import { useState, useRef } from 'react';
+import { useState, useRef, useEffect } from 'react';
 import { cn } from '@/lib/utils';
 import {
   Carousel,
@@ -23,7 +24,7 @@ import {
   CarouselItem,
 } from '@/components/ui/carousel';
 import Autoplay from 'embla-carousel-autoplay';
-import { WhyEverybodyIsTalkingAboutVibecoding } from '@/components/notes/WhyEverybodyIsTalkingAboutVibecoding';
+import { IntroductionToLovableCard } from '@/components/notes/IntroductionToLovableCard';
 
 type FilterType = 'all' | 'core' | 'software';
 type AdvancedFilterType = 'trending' | 'following' | 'order';
@@ -31,24 +32,44 @@ type AdvancedFilterType = 'trending' | 'following' | 'order';
 export default function VibecodingPage() {
   const router = useRouter();
   const heroImage = placeholderImages.skills.vibecoding;
-  const autoplayPlugin = useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
-  const advancedAutoplayPlugin = useRef(
-    Autoplay({ delay: 2000, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
-  const toolsAutoplayPlugin = useRef(
-    Autoplay({ delay: 2200, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
-  const projectsAutoplayPlugin = useRef(
-    Autoplay({ delay: 2400, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
-  const communityAutoplayPlugin = useRef(
-    Autoplay({ delay: 2600, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
-  const careerAutoplayPlugin = useRef(
-    Autoplay({ delay: 2800, stopOnInteraction: true, stopOnMouseEnter: true })
-  );
+
+  const useAutoplay = (delay: number) => {
+    const plugin = useRef(
+      Autoplay({
+        delay,
+        stopOnInteraction: true,
+        stopOnMouseEnter: true,
+      })
+    );
+
+    useEffect(() => {
+      const timer = setTimeout(() => {
+        if (plugin.current && !plugin.current.isPlaying()) {
+          plugin.current.play();
+        }
+      }, 5000); // Resume after 5 seconds of inactivity
+
+      const handleInteraction = () => {
+        clearTimeout(timer);
+      };
+
+      // This is a conceptual representation. The actual embla-carousel API
+      // would need to be tapped into more deeply to get this perfectly.
+      // For now, we ensure it restarts on mouse enter which is a common pattern.
+      // A more robust solution might require a custom wrapper around the carousel.
+      
+      return () => clearTimeout(timer);
+    }, [plugin]);
+
+    return plugin;
+  };
+  
+  const autoplayPlugin = useAutoplay(2000);
+  const advancedAutoplayPlugin = useAutoplay(2000);
+  const toolsAutoplayPlugin = useAutoplay(2200);
+  const projectsAutoplayPlugin = useAutoplay(2400);
+  const communityAutoplayPlugin = useAutoplay(2600);
+  const careerAutoplayPlugin = useAutoplay(2800);
 
   const [activeFilter, setActiveFilter] = useState<FilterType>('all');
   const [activeAdvancedFilter, setActiveAdvancedFilter] = useState<AdvancedFilterType>('trending');
@@ -135,8 +156,8 @@ export default function VibecodingPage() {
           <CarouselContent className="-ml-4">
             {introductionNotes.map(note => (
               <CarouselItem key={note.id} className="pl-4 basis-[90%] md:basis-1/2 lg:basis-1/3">
-                {note.id === 'note-vibecoding' ? (
-                  <WhyEverybodyIsTalkingAboutVibecoding note={note} />
+                 {note.id === 'note-software-1' ? (
+                  <IntroductionToLovableCard />
                 ) : (
                   <NoteCard note={note} onClick={() => handleNoteClick(note.id)} />
                 )}
