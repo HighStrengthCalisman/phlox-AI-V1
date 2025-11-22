@@ -147,6 +147,16 @@ export default function UiUxPage() {
         .uiux-page .shadow-pink-500\\/20 {
            box-shadow: 0 10px 15px -3px rgba(236, 72, 153, 0.2), 0 4px 6px -2px rgba(236, 72, 153, 0.1);
         }
+        .uiux-page .border-accent {
+            border-color: #ec4899;
+        }
+        .uiux-page .bg-primary {
+            background-color: #ec4899;
+        }
+        .uiux-page .bg-gradient-to-b {
+            --tw-gradient-from: rgba(236, 72, 153, 0.5);
+            --tw-gradient-to: rgba(244, 63, 94, 0.5);
+        }
       `}</style>
 
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
