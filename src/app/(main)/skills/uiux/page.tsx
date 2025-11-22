@@ -4,7 +4,9 @@
 import Image from 'next/image';
 import placeholderImages from '@/lib/placeholder-images.json';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
-import { notes } from '@/lib/data';
+import { courses, notes } from '@/lib/data';
+import { CircleCardCarousel } from '@/components/shared/CircleCardCarousel';
+import type { Course } from '@/lib/types';
 
 export default function UiUxPage() {
   const heroImage = placeholderImages.skills.uiux;
@@ -12,7 +14,6 @@ export default function UiUxPage() {
   const sections = [
     { title: 'Beginner Tutorials', category: 'beginner-tutorials' },
     { title: 'Mini Projects', category: 'mini-projects' },
-    { title: 'Tools Needed', category: 'tools-needed' },
     { title: 'Case Studies', category: 'case-studies' },
     { title: 'Community Creations', category: 'community-creations' },
     { title: 'Skill Challenges', category: 'skill-challenges' },
@@ -22,6 +23,8 @@ export default function UiUxPage() {
   const getNotesForCategory = (category: string) => {
     return notes.filter(note => note.category === category);
   };
+  
+  const toolsCourses = courses.filter(course => course.category === 'tools-needed') as Course[];
 
   return (
     <div className="space-y-12">
@@ -55,6 +58,7 @@ export default function UiUxPage() {
             />
           );
         })}
+        <CircleCardCarousel title="Tools Needed" courses={toolsCourses} />
       </div>
     </div>
   );
