@@ -10,7 +10,8 @@ import type { Course, Note } from '@/lib/types';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu, BrainCircuit, Users, BarChart3, TrendingUp, FlaskConical, Lightbulb, Zap, Clock, Scissors, SearchCheck, Puzzle, Trophy } from 'lucide-react';
+import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu, BrainCircuit, Users, BarChart3, TrendingUp, FlaskConical, Lightbulb, Zap, Clock, Scissors, SearchCheck, Puzzle, Trophy, ArrowLeft } from 'lucide-react';
+import { useRouter } from 'next/navigation';
 
 type BeginnerFilter = 'all' | 'foundation' | 'ux' | 'ui';
 type MiniProjectFilter = 'all' | 'beginner' | 'intermediate' | 'advanced';
@@ -104,6 +105,7 @@ const trendsSubCategories: { [key: string]: string[] } = {
 
 
 export default function UiUxPage() {
+  const router = useRouter();
   const heroImage = placeholderImages.skills.uiux;
   const [activeBeginnerFilter, setActiveBeginnerFilter] = useState<BeginnerFilter>('all');
   const [activeMiniProjectFilter, setActiveMiniProjectFilter] = useState<MiniProjectFilter>('all');
@@ -118,7 +120,7 @@ export default function UiUxPage() {
     if (filter === 'all') {
       return allNotes;
     }
-    const titles = subCategories[filter as keyof typeof subCategories];
+    const titles = subCategories[filter as keyof typeof subCategories] || [];
     return allNotes.filter(note => titles.includes(note.title));
   }
   
@@ -133,6 +135,14 @@ export default function UiUxPage() {
 
   return (
     <div className="uiux-page space-y-12">
+      <svg width="0" height="0" className="absolute">
+        <defs>
+          <linearGradient id="uiux-arrow-gradient" x1="0%" y1="0%" x2="0%" y2="100%">
+            <stop offset="0%" style={{ stopColor: 'white' }} />
+            <stop offset="100%" style={{ stopColor: '#ec4899' }} />
+          </linearGradient>
+        </defs>
+      </svg>
       <style jsx global>{`
         .uiux-page .uiux-icon-gradient {
           background-image: linear-gradient(to bottom, #FFFFFF 45%, #ec4899 100%);
@@ -147,19 +157,40 @@ export default function UiUxPage() {
         .uiux-page .shadow-pink-500\\/20 {
            box-shadow: 0 10px 15px -3px rgba(236, 72, 153, 0.2), 0 4px 6px -2px rgba(236, 72, 153, 0.1);
         }
-        .uiux-page .border-accent {
+        .uiux-page .border-accent, .uiux-page .rounded-full.border-accent {
             border-color: #ec4899;
         }
-        .uiux-page .bg-primary {
+        .uiux-page .bg-primary, .uiux-page .bg-gradient-to-r.from-purple-600.to-purple-500 {
             background-color: #ec4899;
         }
-        .uiux-page .bg-gradient-to-b {
-            --tw-gradient-from: rgba(236, 72, 153, 0.5);
-            --tw-gradient-to: rgba(244, 63, 94, 0.5);
+        .uiux-page .from-purple-600 {
+           --tw-gradient-from: #ec4899;
+           --tw-gradient-to: rgb(236 72 153 / 0);
+        }
+         .uiux-page .to-purple-500 {
+           --tw-gradient-to: #ec4899;
+        }
+        .uiux-page .shadow-purple-500\\/30 {
+            --tw-shadow-color: rgb(236 72 153 / 0.3);
+        }
+        .uiux-page .bg-gradient-to-b.from-\\[rgba\\(131\\,97\\,255\\,0\\.5\\)\\] {
+            --tw-gradient-from: rgb(236 72 153 / 0.5);
+        }
+        .uiux-page .to-\\[rgba\\(55\\,6\\,235\\,0\\.5\\)\\] {
+            --tw-gradient-to: rgb(236 72 153 / 0.5);
+        }
+        .uiux-page .shadow-\\[0_0_15px_rgba\\(131\\,97\\,255\\,0\\.5\\)\\] {
+           --tw-shadow: 0 0 15px rgb(236 72 153 / 0.5);
+           --tw-shadow-colored: 0 0 15px var(--tw-shadow-color);
+           box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
         }
       `}</style>
 
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
+        <Button variant="ghost" size="icon" className="absolute top-6 left-4 z-10" onClick={() => router.back()}>
+          <ArrowLeft style={{ stroke: 'url(#uiux-arrow-gradient)' }} strokeWidth="2" className="w-6 h-6" />
+          <span className="sr-only">Back</span>
+        </Button>
         <Image
           src={heroImage.url}
           alt="UI/UX Design with AI"
