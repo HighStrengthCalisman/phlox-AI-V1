@@ -1,3 +1,4 @@
+
 'use client';
 import Image from 'next/image';
 import type { Course } from '@/lib/types';
@@ -18,12 +19,12 @@ export function CircleCourseCard({ course }: CircleCourseCardProps) {
         <Card className="rounded-full !border-none !shadow-none bg-card">
           <CardContent className="p-1">
             <Image
-              src={image.url}
+              src={image?.url || "https://picsum.photos/seed/placeholder/200/200"}
               alt={course.title}
               width={100}
               height={100}
               className="rounded-full object-cover aspect-square transition-transform duration-300 group-hover:scale-105"
-              data-ai-hint={image.hint}
+              data-ai-hint={image?.hint || "abstract tech"}
             />
           </CardContent>
         </Card>
