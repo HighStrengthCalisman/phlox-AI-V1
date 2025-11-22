@@ -110,6 +110,10 @@
       "url": "https://picsum.photos/seed/400/800/600",
       "hint": "pine needles"
     },
+    "uiux": {
+      "url": "https://picsum.photos/seed/407/800/600",
+      "hint": "user interface"
+    },
     "ml": {
       "url": "https://picsum.photos/seed/401/800/600",
       "hint": "machine learning"
@@ -255,6 +259,434 @@
     "note-software-8": {
       "url": "https://picsum.photos/seed/708/600/400",
       "hint": "software logo"
+    },
+    "uiux-beginner-1": {
+      "url": "https://picsum.photos/seed/801/600/400",
+      "hint": "user interface"
+    },
+    "uiux-beginner-2": {
+      "url": "https://picsum.photos/seed/802/600/400",
+      "hint": "brain psychology"
+    },
+    "uiux-beginner-3": {
+      "url": "https://picsum.photos/seed/803/600/400",
+      "hint": "design thinking"
+    },
+    "uiux-beginner-4": {
+      "url": "https://picsum.photos/seed/804/600/400",
+      "hint": "question mark"
+    },
+    "uiux-beginner-5": {
+      "url": "https://picsum.photos/seed/805/600/400",
+      "hint": "user journey"
+    },
+    "uiux-beginner-6": {
+      "url": "https://picsum.photos/seed/806/600/400",
+      "hint": "sitemap flowchart"
+    },
+    "uiux-beginner-7": {
+      "url": "https://picsum.photos/seed/807/600/400",
+      "hint": "website wireframe"
+    },
+    "uiux-beginner-8": {
+      "url": "https://picsum.photos/seed/808/600/400",
+      "hint": "design atoms"
+    },
+    "uiux-beginner-9": {
+      "url": "https://picsum.photos/seed/809/600/400",
+      "hint": "visual layout"
+    },
+    "uiux-beginner-10": {
+      "url": "https://picsum.photos/seed/810/600/400",
+      "hint": "typography letters"
+    },
+    "uiux-beginner-11": {
+      "url": "https://picsum.photos/seed/811/600/400",
+      "hint": "color wheel"
+    },
+    "uiux-beginner-12": {
+      "url": "https://picsum.photos/seed/812/600/400",
+      "hint": "grid system"
+    },
+    "uiux-beginner-13": {
+      "url": "https://picsum.photos/seed/813/600/400",
+      "hint": "writing text"
+    },
+    "uiux-beginner-14": {
+      "url": "https://picsum.photos/seed/814/600/400",
+      "hint": "accessibility icon"
+    },
+    "uiux-beginner-15": {
+      "url": "https://picsum.photos/seed/815/600/400",
+      "hint": "magnifying glass"
+    },
+    "uiux-project-1": {
+      "url": "https://picsum.photos/seed/816/600/400",
+      "hint": "login screen"
+    },
+    "uiux-project-2": {
+      "url": "https://picsum.photos/seed/817/600/400",
+      "hint": "university campus"
+    },
+    "uiux-project-3": {
+      "url": "https://picsum.photos/seed/818/600/400",
+      "hint": "todo list"
+    },
+    "uiux-project-4": {
+      "url": "https://picsum.photos/seed/819/600/400",
+      "hint": "weather forecast"
+    },
+    "uiux-project-5": {
+      "url": "https://picsum.photos/seed/820/600/400",
+      "hint": "food delivery"
+    },
+    "uiux-project-6": {
+      "url": "https://picsum.photos/seed/821/600/400",
+      "hint": "online shopping"
+    },
+    "uiux-project-7": {
+      "url": "https://picsum.photos/seed/822/600/400",
+      "hint": "digital wallet"
+    },
+    "uiux-project-8": {
+      "url": "https://picsum.photos/seed/823/600/400",
+      "hint": "music player"
+    },
+    "uiux-project-9": {
+      "url": "https://picsum.photos/seed/824/600/400",
+      "hint": "finance chart"
+    },
+    "uiux-project-10": {
+      "url": "https://picsum.photos/seed/825/600/400",
+      "hint": "restaurant menu"
+    },
+    "uiux-project-11": {
+      "url": "https://picsum.photos/seed/826/600/400",
+      "hint": "travel booking"
+    },
+    "uiux-project-12": {
+      "url": "https://picsum.photos/seed/827/600/400",
+      "hint": "credit card"
+    },
+    "uiux-project-13": {
+      "url": "https://picsum.photos/seed/828/600/400",
+      "hint": "mobile onboarding"
+    },
+    "uiux-project-14": {
+      "url": "https://picsum.photos/seed/829/600/400",
+      "hint": "chat bubbles"
+    },
+    "uiux-project-15": {
+      "url": "https://picsum.photos/seed/830/600/400",
+      "hint": "browser window"
+    },
+    "uiux-tool-1": {
+      "url": "https://picsum.photos/seed/831/600/400",
+      "hint": "figma logo"
+    },
+    "uiux-tool-2": {
+      "url": "https://picsum.photos/seed/832/600/400",
+      "hint": "adobe logo"
+    },
+    "uiux-tool-3": {
+      "url": "https://picsum.photos/seed/833/600/400",
+      "hint": "sketch logo"
+    },
+    "uiux-tool-4": {
+      "url": "https://picsum.photos/seed/834/600/400",
+      "hint": "whiteboard collaboration"
+    },
+    "uiux-tool-5": {
+      "url": "https://picsum.photos/seed/835/600/400",
+      "hint": "mind map"
+    },
+    "uiux-tool-6": {
+      "url": "https://picsum.photos/seed/836/600/400",
+      "hint": "wireframe sketch"
+    },
+    "uiux-tool-7": {
+      "url": "https://picsum.photos/seed/837/600/400",
+      "hint": "design portfolio"
+    },
+    "uiux-tool-8": {
+      "url": "https://picsum.photos/seed/838/600/400",
+      "hint": "creative portfolio"
+    },
+    "uiux-tool-9": {
+      "url": "https://picsum.photos/seed/839/600/400",
+      "hint": "mobile app"
+    },
+    "uiux-tool-10": {
+      "url": "https://picsum.photos/seed/840/600/400",
+      "hint": "design assets"
+    },
+    "uiux-tool-11": {
+      "url": "https://picsum.photos/seed/841/600/400",
+      "hint": "website awards"
+    },
+    "uiux-tool-12": {
+      "url": "https://picsum.photos/seed/842/600/400",
+      "hint": "design prompt"
+    },
+    "uiux-tool-13": {
+      "url": "https://picsum.photos/seed/843/600/400",
+      "hint": "user testing"
+    },
+    "uiux-tool-14": {
+      "url": "https://picsum.photos/seed/844/600/400",
+      "hint": "user feedback"
+    },
+    "uiux-tool-15": {
+      "url": "https://picsum.photos/seed/845/600/400",
+      "hint": "workshop tools"
+    },
+    "uiux-tool-16": {
+      "url": "https://picsum.photos/seed/846/600/400",
+      "hint": "A B"
+    },
+    "uiux-tool-17": {
+      "url": "https://picsum.photos/seed/847/600/400",
+      "hint": "heatmap analysis"
+    },
+    "uiux-tool-18": {
+      "url": "https://picsum.photos/seed/848/600/400",
+      "hint": "AI chatbot"
+    },
+    "uiux-tool-19": {
+      "url": "https://picsum.photos/seed/849/600/400",
+      "hint": "AI generated"
+    },
+    "uiux-tool-20": {
+      "url": "https://picsum.photos/seed/850/600/400",
+      "hint": "AI art"
+    },
+    "uiux-study-1": {
+      "url": "https://picsum.photos/seed/851/600/400",
+      "hint": "budgeting app"
+    },
+    "uiux-study-2": {
+      "url": "https://picsum.photos/seed/852/600/400",
+      "hint": "food delivery"
+    },
+    "uiux-study-3": {
+      "url": "https://picsum.photos/seed/853/600/400",
+      "hint": "online checkout"
+    },
+    "uiux-study-4": {
+      "url": "https://picsum.photos/seed/854/600/400",
+      "hint": "mobile banking"
+    },
+    "uiux-study-5": {
+      "url": "https://picsum.photos/seed/855/600/400",
+      "hint": "habit tracker"
+    },
+    "uiux-study-6": {
+      "url": "https://picsum.photos/seed/856/600/400",
+      "hint": "fitness dashboard"
+    },
+    "uiux-study-7": {
+      "url": "https://picsum.photos/seed/857/600/400",
+      "hint": "travel booking"
+    },
+    "uiux-study-8": {
+      "url": "https://picsum.photos/seed/858/600/400",
+      "hint": "tv streaming"
+    },
+    "uiux-study-9": {
+      "url": "https://picsum.photos/seed/859/600/400",
+      "hint": "social media"
+    },
+    "uiux-study-10": {
+      "url": "https://picsum.photos/seed/860/600/400",
+      "hint": "accessibility icon"
+    },
+    "uiux-study-11": {
+      "url": "https://picsum.photos/seed/861/600/400",
+      "hint": "dark mode"
+    },
+    "uiux-study-12": {
+      "url": "https://picsum.photos/seed/862/600/400",
+      "hint": "prototype design"
+    },
+    "uiux-study-13": {
+      "url": "https://picsum.photos/seed/863/600/400",
+      "hint": "social reels"
+    },
+    "uiux-study-14": {
+      "url": "https://picsum.photos/seed/864/600/400",
+      "hint": "product filter"
+    },
+    "uiux-study-15": {
+      "url": "https://picsum.photos/seed/865/600/400",
+      "hint": "user onboarding"
+    },
+    "uiux-community-1": {
+      "url": "https://picsum.photos/seed/866/600/400",
+      "hint": "design challenge"
+    },
+    "uiux-community-2": {
+      "url": "https://picsum.photos/seed/867/600/400",
+      "hint": "app review"
+    },
+    "uiux-community-3": {
+      "url": "https://picsum.photos/seed/868/600/400",
+      "hint": "component library"
+    },
+    "uiux-community-4": {
+      "url": "https://picsum.photos/seed/869/600/400",
+      "hint": "icon set"
+    },
+    "uiux-community-5": {
+      "url": "https://picsum.photos/seed/870/600/400",
+      "hint": "animation design"
+    },
+    "uiux-community-6": {
+      "url": "https://picsum.photos/seed/871/600/400",
+      "hint": "design feedback"
+    },
+    "uiux-community-7": {
+      "url": "https://picsum.photos/seed/872/600/400",
+      "hint": "team collaboration"
+    },
+    "uiux-community-8": {
+      "url": "https://picsum.photos/seed/873/600/400",
+      "hint": "portfolio review"
+    },
+    "uiux-community-9": {
+      "url": "https://picsum.photos/seed/874/600/400",
+      "hint": "dark interface"
+    },
+    "uiux-community-10": {
+      "url": "https://picsum.photos/seed/875/600/400",
+      "hint": "design constraints"
+    },
+    "uiux-community-11": {
+      "url": "https://picsum.photos/seed/876/600/400",
+      "hint": "user interface"
+    },
+    "uiux-community-12": {
+      "url": "https://picsum.photos/seed/877/600/400",
+      "hint": "award trophy"
+    },
+    "uiux-challenge-1": {
+      "url": "https://picsum.photos/seed/878/600/400",
+      "hint": "design challenge"
+    },
+    "uiux-challenge-2": {
+      "url": "https://picsum.photos/seed/879/600/400",
+      "hint": "wireframe sketch"
+    },
+    "uiux-challenge-3": {
+      "url": "https://picsum.photos/seed/880/600/400",
+      "hint": "color palette"
+    },
+    "uiux-challenge-4": {
+      "url": "https://picsum.photos/seed/881/600/400",
+      "hint": "accessibility icon"
+    },
+    "uiux-challenge-5": {
+      "url": "https://picsum.photos/seed/882/600/400",
+      "hint": "emoticons only"
+    },
+    "uiux-challenge-6": {
+      "url": "https://picsum.photos/seed/883/600/400",
+      "hint": "design sprint"
+    },
+    "uiux-challenge-7": {
+      "url": "https://picsum.photos/seed/884/600/400",
+      "hint": "animation design"
+    },
+    "uiux-challenge-8": {
+      "url": "https://picsum.photos/seed/885/600/400",
+      "hint": "clean layout"
+    },
+    "uiux-challenge-9": {
+      "url": "https://picsum.photos/seed/886/600/400",
+      "hint": "mobile apps"
+    },
+    "uiux-challenge-10": {
+      "url": "https://picsum.photos/seed/887/600/400",
+      "hint": "landing page"
+    },
+    "uiux-challenge-11": {
+      "url": "https://picsum.photos/seed/888/600/400",
+      "hint": "story viewer"
+    },
+    "uiux-challenge-12": {
+      "url": "https://picsum.photos/seed/889/600/400",
+      "hint": "website redesign"
+    },
+    "uiux-challenge-13": {
+      "url": "https://picsum.photos/seed/890/600/400",
+      "hint": "design system"
+    },
+    "uiux-challenge-14": {
+      "url": "https://picsum.photos/seed/891/600/400",
+      "hint": "case study"
+    },
+    "uiux-challenge-15": {
+      "url": "https://picsum.photos/seed/892/600/400",
+      "hint": "compliance audit"
+    },
+    "uiux-trend-1": {
+      "url": "https://picsum.photos/seed/893/600/400",
+      "hint": "minimalist design"
+    },
+    "uiux-trend-2": {
+      "url": "https://picsum.photos/seed/894/600/400",
+      "hint": "brutalist architecture"
+    },
+    "uiux-trend-3": {
+      "url": "https://picsum.photos/seed/895/600/400",
+      "hint": "glass effect"
+    },
+    "uiux-trend-4": {
+      "url": "https://picsum.photos/seed/896/600/400",
+      "hint": "3d shapes"
+    },
+    "uiux-trend-5": {
+      "url": "https://picsum.photos/seed/897/600/400",
+      "hint": "dynamic colors"
+    },
+    "uiux-trend-6": {
+      "url": "https://picsum.photos/seed/898/600/400",
+      "hint": "motion graphics"
+    },
+    "uiux-trend-7": {
+      "url": "https://picsum.photos/seed/899/600/400",
+      "hint": "AI workflow"
+    },
+    "uiux-trend-8": {
+      "url": "https://picsum.photos/seed/900/600/400",
+      "hint": "personalized experience"
+    },
+    "uiux-trend-9": {
+      "url": "https://picsum.photos/seed/901/600/400",
+      "hint": "accessibility first"
+    },
+    "uiux-trend-10": {
+      "url": "https://picsum.photos/seed/902/600/400",
+      "hint": "gesture control"
+    },
+    "uiux-trend-11": {
+      "url": "https://picsum.photos/seed/903/600/400",
+      "hint": "voice control"
+    },
+    "uiux-trend-12": {
+      "url": "https://picsum.photos/seed/904/600/400",
+      "hint": "3d interface"
+    },
+    "uiux-trend-13": {
+      "url": "https://picsum.photos/seed/905/600/400",
+      "hint": "chat interface"
+    },
+    "uiux-trend-14": {
+      "url": "https://picsum.photos/seed/906/600/400",
+      "hint": "design tokens"
+    },
+    "uiux-trend-15": {
+      "url": "https://picsum.photos/seed/907/600/400",
+      "hint": "real-time collaboration"
     }
   }
 }
