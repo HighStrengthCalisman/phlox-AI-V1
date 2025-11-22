@@ -10,11 +10,15 @@ import type { Course, Note } from '@/lib/types';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu } from 'lucide-react';
+import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu, BrainCircuit, Users, BarChart3, TrendingUp, FlaskConical, Lightbulb, Zap, Clock, Scissors, SearchCheck, Puzzle } from 'lucide-react';
 
 type BeginnerFilter = 'all' | 'foundation' | 'ux' | 'ui';
 type MiniProjectFilter = 'all' | 'beginner' | 'intermediate' | 'advanced';
 type ToolsFilter = 'all' | 'design' | 'research' | 'testing' | 'ai';
+type CaseStudyFilter = 'all' | 'product' | 'feature' | 'process';
+type CommunityFilter = 'all' | 'challenges' | 'collaboration' | 'creative' | 'analytical';
+type SkillChallengeFilter = 'all' | 'time' | 'creative' | 'analytical' | 'component';
+type TrendsFilter = 'all' | 'visual' | 'system' | 'interaction' | 'tech';
 
 const beginnerTutorialsSubCategories: { [key: string]: string[] } = {
   foundation: [
@@ -65,34 +69,37 @@ const miniProjectsSubCategories: { [key: string]: string[] } = {
 };
 
 const toolsSubCategories: { [key: string]: string[] } = {
-  design: [
-    'Figma',
-    'Adobe XD',
-    'Sketch',
-    'FigJam',
-    'Whimsical',
-    'Balsamiq (wireframing)',
-  ],
-  research: [
-    'Dribbble',
-    'Behance',
-    'Mobbin',
-    'Uplabs',
-    'Awwwards',
-    'Sharpen.design (UX prompts)',
-  ],
-  testing: [
-    'Maze',
-    'Useberry',
-    'Optimal Workshop',
-    'AB testing platforms',
-    'Hotjar (heatmaps)',
-  ],
-  ai: [
-    'ChatGPT for UX writing',
-    'Galileo AI for UI mocks',
-    'Midjourney for visual direction',
-  ],
+  design: [ 'Figma', 'Adobe XD', 'Sketch', 'FigJam', 'Whimsical', 'Balsamiq (wireframing)' ],
+  research: [ 'Dribbble', 'Behance', 'Mobbin', 'Uplabs', 'Awwwards', 'Sharpen.design (UX prompts)' ],
+  testing: [ 'Maze', 'Useberry', 'Optimal Workshop', 'AB testing platforms', 'Hotjar (heatmaps)' ],
+  ai: [ 'ChatGPT for UX writing', 'Galileo AI for UI mocks', 'Midjourney for visual direction' ]
+};
+
+const caseStudiesSubCategories: { [key: string]: string[] } = {
+  product: [ 'Budgeting App Redesign', 'Mobile Banking App Redesign', 'Habit Tracking App', 'Travel Booking Friction Analysis', 'OTT App Navigation' ],
+  feature: [ 'Food Delivery UX Flow Study', 'E-Commerce Checkout Improvement', 'Social Media “New Feature UX”', 'Instagram Reels Page', 'Amazon Product Filters', 'Reducing Drop-Off in Onboarding' ],
+  process: [ 'Accessibility-Focused Case Study', 'Dark vs Light Mode Usability', 'High-Fidelity Prototype Walkthrough' ]
+};
+
+const communitySubCategories: { [key: string]: string[] } = {
+  challenges: [ 'Weekly UI replica challenge', 'Monthly collab mini-project', 'Community-voted best design of the month', 'Dark mode contest', 'Redesign challenge with constraints' ],
+  collaboration: [ 'Task: redesign each other\'s UI', '“Fix this UI” community submissions', 'Public portfolio review' ],
+  creative: [ 'Icon creation challenge', 'Micro-interaction creation', 'Figma community component library' ],
+  analytical: [ 'UX teardown of trending apps' ]
+};
+
+const skillChallengeSubCategories: { [key: string]: string[] } = {
+  time: [ '7-day UI challenge', '30-minute low-fidelity wireframe challenge', 'Make a landing page hero section in 20 min', 'Make a UX case study in 2 hours' ],
+  creative: [ 'Redesign an app using only 2 colours', 'No-text UI challenge (icons only)', 'Redesign Instagram story viewer', 'Redesign a cringe-looking website' ],
+  analytical: [ 'UX observation of 5 apps', 'WCAG compliance audit challenge', 'Accessibility conversion challenge' ],
+  component: [ '1-component-per-day design sprint', 'Build a micro-interaction with a tool', 'Create a minimal design system', 'Rearrange bad layout into a clean one' ]
+};
+
+const trendsSubCategories: { [key: string]: string[] } = {
+  visual: [ 'Minimalism', 'Brutalism UI', 'Glassmorphism', 'Neumorphism 2.0', '3D UI and futuristic UIs' ],
+  system: [ 'Dynamic colour systems (Material 3)', 'Design tokens in design systems', 'Real-time collaborative prototyping' ],
+  interaction: [ 'Motion UI & micro-interactions', 'Gesture-based navigation', 'Voice UI & multimodal UX', 'Chat-based interfaces' ],
+  tech: [ 'AI-assisted design workflows', 'Personalised UX based on behaviour', 'Accessibility-first design' ]
 };
 
 
@@ -101,38 +108,19 @@ export default function UiUxPage() {
   const [activeBeginnerFilter, setActiveBeginnerFilter] = useState<BeginnerFilter>('all');
   const [activeMiniProjectFilter, setActiveMiniProjectFilter] = useState<MiniProjectFilter>('all');
   const [activeToolsFilter, setActiveToolsFilter] = useState<ToolsFilter>('all');
+  const [activeCaseStudyFilter, setActiveCaseStudyFilter] = useState<CaseStudyFilter>('all');
+  const [activeCommunityFilter, setActiveCommunityFilter] = useState<CommunityFilter>('all');
+  const [activeSkillChallengeFilter, setActiveSkillChallengeFilter] = useState<SkillChallengeFilter>('all');
+  const [activeTrendsFilter, setActiveTrendsFilter] = useState<TrendsFilter>('all');
 
-
-  const sections = [
-    { title: 'Case Studies', category: 'case-studies' },
-    { title: 'Community Creations', category: 'community-creations' },
-    { title: 'Skill Challenges', category: 'skill-challenges' },
-    { title: 'Trends & Updates', category: 'trends-updates' },
-  ];
-
-  const getNotesForCategory = (category: string) => {
-    return notes.filter(note => note.category === category);
-  };
-  
-  const getFilteredBeginnerNotes = () => {
-    const allBeginnerNotes = getNotesForCategory('beginner-tutorials');
-    if (activeBeginnerFilter === 'all') {
-      return allBeginnerNotes;
+  const getNotesForCategory = (category: string, filter: string, subCategories: { [key:string]: string[] } ) => {
+    const allNotes = notes.filter(note => note.category === category);
+    if (filter === 'all') {
+      return allNotes;
     }
-    const filterKey = activeBeginnerFilter as Exclude<BeginnerFilter, 'all'>;
-    const titles = beginnerTutorialsSubCategories[filterKey];
-    return allBeginnerNotes.filter(note => titles.includes(note.title));
+    const titles = subCategories[filter as keyof typeof subCategories];
+    return allNotes.filter(note => titles.includes(note.title));
   }
-
-  const getFilteredMiniProjectNotes = () => {
-    const allMiniProjectNotes = getNotesForCategory('mini-projects');
-    if (activeMiniProjectFilter === 'all') {
-      return allMiniProjectNotes;
-    }
-    const filterKey = activeMiniProjectFilter as Exclude<MiniProjectFilter, 'all'>;
-    const titles = miniProjectsSubCategories[filterKey];
-    return allMiniProjectNotes.filter(note => titles.includes(note.title));
-  };
   
   const getFilteredToolsCourses = () => {
     const allToolsCourses = courses.filter(course => course.category === 'tools-needed');
@@ -183,7 +171,7 @@ export default function UiUxPage() {
                 variant="outline"
                 onClick={() => setActiveBeginnerFilter('ux')}
                 className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'ux' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
-                <LayoutGrid className="mr-2 h-4 w-4" />
+                <BrainCircuit className="mr-2 h-4 w-4" />
                 UX Fundamentals
               </Button>
               <Button
@@ -197,7 +185,7 @@ export default function UiUxPage() {
             <ContentCarousel
               key="beginner-tutorials-carousel"
               title=""
-              items={getFilteredBeginnerNotes()}
+              items={getNotesForCategory('beginner-tutorials', activeBeginnerFilter, beginnerTutorialsSubCategories)}
               itemType="note"
               selectedSkills={['UI/UX']}
             />
@@ -238,7 +226,7 @@ export default function UiUxPage() {
           <ContentCarousel
             key="mini-projects-carousel"
             title=""
-            items={getFilteredMiniProjectNotes()}
+            items={getNotesForCategory('mini-projects', activeMiniProjectFilter, miniProjectsSubCategories)}
             itemType="note"
             selectedSkills={['UI/UX']}
           />
@@ -286,20 +274,194 @@ export default function UiUxPage() {
           <CircleCardCarousel title="" courses={getFilteredToolsCourses()} />
         </section>
 
-        {sections.map(section => {
-          const sectionNotes = getNotesForCategory(section.category);
-          if (sectionNotes.length === 0) return null;
-          return (
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Case Studies</h2>
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCaseStudyFilter('all')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <LayoutGrid className="mr-2 h-4 w-4" />
+                    All
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCaseStudyFilter('product')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'product' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Rocket className="mr-2 h-4 w-4" />
+                    Product Redesigns
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCaseStudyFilter('feature')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'feature' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <BarChart3 className="mr-2 h-4 w-4" />
+                    Feature Improvements
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCaseStudyFilter('process')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'process' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <BrainCircuit className="mr-2 h-4 w-4" />
+                    Process & Usability
+                </Button>
+            </div>
             <ContentCarousel
-              key={section.title}
-              title={section.title}
-              items={sectionNotes}
+              key="case-studies-carousel"
+              title=""
+              items={getNotesForCategory('case-studies', activeCaseStudyFilter, caseStudiesSubCategories)}
               itemType="note"
               selectedSkills={['UI/UX']}
             />
-          );
-        })}
+        </section>
+
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Community Creations</h2>
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCommunityFilter('all')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <LayoutGrid className="mr-2 h-4 w-4" />
+                    All
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCommunityFilter('challenges')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'challenges' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Trophy className="mr-2 h-4 w-4" />
+                    Design Challenges
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCommunityFilter('collaboration')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'collaboration' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Users className="mr-2 h-4 w-4" />
+                    Collaboration
+                </Button>
+                 <Button
+                    variant="outline"
+                    onClick={() => setActiveCommunityFilter('creative')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'creative' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Lightbulb className="mr-2 h-4 w-4" />
+                    Creative Challenges
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveCommunityFilter('analytical')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'analytical' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <SearchCheck className="mr-2 h-4 w-4" />
+                    Analytical Challenges
+                </Button>
+            </div>
+            <ContentCarousel
+              key="community-creations-carousel"
+              title=""
+              items={getNotesForCategory('community-creations', activeCommunityFilter, communitySubCategories)}
+              itemType="note"
+              selectedSkills={['UI/UX']}
+            />
+        </section>
+
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Skill Challenges</h2>
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveSkillChallengeFilter('all')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <LayoutGrid className="mr-2 h-4 w-4" />
+                    All
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveSkillChallengeFilter('time')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'time' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Clock className="mr-2 h-4 w-4" />
+                    Time-Bound
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveSkillChallengeFilter('creative')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'creative' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Scissors className="mr-2 h-4 w-4" />
+                    Creative Constraints
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveSkillChallengeFilter('analytical')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'analytical' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <SearchCheck className="mr-2 h-4 w-4" />
+                    UX-Focused Analytical
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveSkillChallengeFilter('component')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'component' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Puzzle className="mr-2 h-4 w-4" />
+                    Component & Interaction
+                </Button>
+            </div>
+            <ContentCarousel
+              key="skill-challenges-carousel"
+              title=""
+              items={getNotesForCategory('skill-challenges', activeSkillChallengeFilter, skillChallengeSubCategories)}
+              itemType="note"
+              selectedSkills={['UI/UX']}
+            />
+        </section>
+
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Trends & Updates</h2>
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveTrendsFilter('all')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <LayoutGrid className="mr-2 h-4 w-4" />
+                    All
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveTrendsFilter('visual')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'visual' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Palette className="mr-2 h-4 w-4" />
+                    Visual Design
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveTrendsFilter('system')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'system' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Layers className="mr-2 h-4 w-4" />
+                    System & Framework
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveTrendsFilter('interaction')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'interaction' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Zap className="mr-2 h-4 w-4" />
+                    Interaction & Motion
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveTrendsFilter('tech')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'tech' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Cpu className="mr-2 h-4 w-4" />
+                    Technology & Behaviour
+                </Button>
+            </div>
+            <ContentCarousel
+              key="trends-updates-carousel"
+              title=""
+              items={getNotesForCategory('trends-updates', activeTrendsFilter, trendsSubCategories)}
+              itemType="note"
+              selectedSkills={['UI/UX']}
+            />
+        </section>
+
       </div>
     </div>
   );
 }
+
+    
