@@ -1,3 +1,4 @@
+
 // src/components/skills/vibecoding/ProjectBasedLearningSection.tsx
 'use client';
 

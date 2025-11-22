@@ -1,3 +1,4 @@
+
 // src/components/skills/vibecoding/HeroSection.tsx
 'use client';
 

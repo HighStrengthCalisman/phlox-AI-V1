@@ -1,3 +1,4 @@
+
 // src/components/skills/vibecoding/CareerPathsSection.tsx
 'use client';
 
