@@ -10,7 +10,7 @@ import type { Course, Note } from '@/lib/types';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu, BrainCircuit, Users, BarChart3, TrendingUp, FlaskConical, Lightbulb, Zap, Clock, Scissors, SearchCheck, Puzzle } from 'lucide-react';
+import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu, BrainCircuit, Users, BarChart3, TrendingUp, FlaskConical, Lightbulb, Zap, Clock, Scissors, SearchCheck, Puzzle, Trophy } from 'lucide-react';
 
 type BeginnerFilter = 'all' | 'foundation' | 'ux' | 'ui';
 type MiniProjectFilter = 'all' | 'beginner' | 'intermediate' | 'advanced';
@@ -463,5 +463,3 @@ export default function UiUxPage() {
     </div>
   );
 }
-
-    
