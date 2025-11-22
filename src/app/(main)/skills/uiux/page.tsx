@@ -10,9 +10,10 @@ import type { Course, Note } from '@/lib/types';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { BookOpen, LayoutGrid, Palette } from 'lucide-react';
+import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers } from 'lucide-react';
 
 type BeginnerFilter = 'all' | 'foundation' | 'ux' | 'ui';
+type MiniProjectFilter = 'all' | 'beginner' | 'intermediate' | 'advanced';
 
 const beginnerTutorialsSubCategories: { [key: string]: string[] } = {
   foundation: [
@@ -38,15 +39,38 @@ const beginnerTutorialsSubCategories: { [key: string]: string[] } = {
   ],
 };
 
+const miniProjectsSubCategories: { [key: string]: string[] } = {
+  beginner: [
+    'Daily UI redesigns (login screens, dashboards, cards)',
+    'To-do list app UI',
+    'Weather app interface',
+    'Restaurant menu mobile UI',
+    'Subscription paywall screen layout',
+  ],
+  intermediate: [
+    'Redesign your college app',
+    'Food delivery mini-app UI',
+    'Chat app redesign',
+    'Build a music app playlist screen',
+    'Personal finance tracker UI',
+    'Chrome extension UI exploration',
+  ],
+  advanced: [
+    'E-commerce product page redesign',
+    'Create a digital wallet UI',
+    'Mock travel booking app',
+    'Onboarding flow (3–5 screens)',
+  ],
+};
+
 
 export default function UiUxPage() {
   const heroImage = placeholderImages.skills.uiux;
   const [activeBeginnerFilter, setActiveBeginnerFilter] = useState<BeginnerFilter>('all');
+  const [activeMiniProjectFilter, setActiveMiniProjectFilter] = useState<MiniProjectFilter>('all');
 
 
   const sections = [
-    { title: 'Beginner Tutorials', category: 'beginner-tutorials' },
-    { title: 'Mini Projects', category: 'mini-projects' },
     { title: 'Case Studies', category: 'case-studies' },
     { title: 'Community Creations', category: 'community-creations' },
     { title: 'Skill Challenges', category: 'skill-challenges' },
@@ -62,10 +86,20 @@ export default function UiUxPage() {
     if (activeBeginnerFilter === 'all') {
       return allBeginnerNotes;
     }
-    const filterKey = activeBeginnerFilter === 'foundation' ? 'foundation' : activeBeginnerFilter === 'ux' ? 'ux' : 'ui';
+    const filterKey = activeBeginnerFilter as Exclude<BeginnerFilter, 'all'>;
     const titles = beginnerTutorialsSubCategories[filterKey];
     return allBeginnerNotes.filter(note => titles.includes(note.title));
   }
+
+  const getFilteredMiniProjectNotes = () => {
+    const allMiniProjectNotes = getNotesForCategory('mini-projects');
+    if (activeMiniProjectFilter === 'all') {
+      return allMiniProjectNotes;
+    }
+    const filterKey = activeMiniProjectFilter as Exclude<MiniProjectFilter, 'all'>;
+    const titles = miniProjectsSubCategories[filterKey];
+    return allMiniProjectNotes.filter(note => titles.includes(note.title));
+  };
 
   const toolsCourses = courses.filter(course => course.category === 'tools-needed') as Course[];
 
@@ -129,7 +163,50 @@ export default function UiUxPage() {
             />
         </section>
 
-        {sections.filter(s => s.category !== 'beginner-tutorials').map(section => {
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Mini Projects</h2>
+          <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+            <Button
+              variant="outline"
+              onClick={() => setActiveMiniProjectFilter('all')}
+              className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+              <LayoutGrid className="mr-2 h-4 w-4" />
+              All Projects
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => setActiveMiniProjectFilter('beginner')}
+              className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'beginner' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+              <Rocket className="mr-2 h-4 w-4" />
+              Beginner Mini UI Projects
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => setActiveMiniProjectFilter('intermediate')}
+              className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'intermediate' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+              <DraftingCompass className="mr-2 h-4 w-4" />
+              Intermediate App Redesigns
+            </Button>
+            <Button
+              variant="outline"
+              onClick={() => setActiveMiniProjectFilter('advanced')}
+              className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'advanced' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+              <Layers className="mr-2 h-4 w-4" />
+              Advanced Multi-Screen Projects
+            </Button>
+          </div>
+          <ContentCarousel
+            key="mini-projects-carousel"
+            title=""
+            items={getFilteredMiniProjectNotes()}
+            itemType="note"
+            selectedSkills={['UI/UX']}
+          />
+        </section>
+
+        <CircleCardCarousel title="Tools Needed" courses={toolsCourses} />
+
+        {sections.map(section => {
           const sectionNotes = getNotesForCategory(section.category);
           if (sectionNotes.length === 0) return null;
           return (
@@ -142,7 +219,6 @@ export default function UiUxPage() {
             />
           );
         })}
-        <CircleCardCarousel title="Tools Needed" courses={toolsCourses} />
       </div>
     </div>
   );
