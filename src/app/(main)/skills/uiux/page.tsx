@@ -132,7 +132,23 @@ export default function UiUxPage() {
   }
 
   return (
-    <div className="space-y-12">
+    <div className="uiux-page space-y-12">
+      <style jsx global>{`
+        .uiux-page .uiux-icon-gradient {
+          background-image: linear-gradient(to bottom, #FFFFFF 45%, #ec4899 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+          color: transparent;
+        }
+        .uiux-page .pill-gradient {
+          background-image: radial-gradient(circle, #FFFFFF 8%, #ec4899 100%);
+        }
+        .uiux-page .shadow-pink-500\\/20 {
+           box-shadow: 0 10px 15px -3px rgba(236, 72, 153, 0.2), 0 4px 6px -2px rgba(236, 72, 153, 0.1);
+        }
+      `}</style>
+
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
         <Image
           src={heroImage.url}
@@ -151,7 +167,7 @@ export default function UiUxPage() {
 
       <div className="space-y-10">
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Beginner Tutorials</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Beginner Tutorials</h2>
            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
               <Button 
                 variant="outline"
@@ -192,7 +208,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Mini Projects</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Mini Projects</h2>
           <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
             <Button
               variant="outline"
@@ -233,7 +249,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Tools Needed</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Tools Needed</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
                 <Button
                     variant="outline"
@@ -275,7 +291,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Case Studies</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Case Studies</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
                 <Button
                     variant="outline"
@@ -316,7 +332,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Community Creations</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Community Creations</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
                 <Button
                     variant="outline"
@@ -364,7 +380,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Skill Challenges</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Skill Challenges</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
                 <Button
                     variant="outline"
@@ -412,7 +428,7 @@ export default function UiUxPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Trends & Updates</h2>
+          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Trends & Updates</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
                 <Button
                     variant="outline"
