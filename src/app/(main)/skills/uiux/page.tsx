@@ -10,10 +10,11 @@ import type { Course, Note } from '@/lib/types';
 import { useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers } from 'lucide-react';
+import { BookOpen, LayoutGrid, Palette, Rocket, DraftingCompass, Layers, Search, Heart, Cpu } from 'lucide-react';
 
 type BeginnerFilter = 'all' | 'foundation' | 'ux' | 'ui';
 type MiniProjectFilter = 'all' | 'beginner' | 'intermediate' | 'advanced';
+type ToolsFilter = 'all' | 'design' | 'research' | 'testing' | 'ai';
 
 const beginnerTutorialsSubCategories: { [key: string]: string[] } = {
   foundation: [
@@ -63,11 +64,43 @@ const miniProjectsSubCategories: { [key: string]: string[] } = {
   ],
 };
 
+const toolsSubCategories: { [key: string]: string[] } = {
+  design: [
+    'Figma',
+    'Adobe XD',
+    'Sketch',
+    'FigJam',
+    'Whimsical',
+    'Balsamiq (wireframing)',
+  ],
+  research: [
+    'Dribbble',
+    'Behance',
+    'Mobbin',
+    'Uplabs',
+    'Awwwards',
+    'Sharpen.design (UX prompts)',
+  ],
+  testing: [
+    'Maze',
+    'Useberry',
+    'Optimal Workshop',
+    'AB testing platforms',
+    'Hotjar (heatmaps)',
+  ],
+  ai: [
+    'ChatGPT for UX writing',
+    'Galileo AI for UI mocks',
+    'Midjourney for visual direction',
+  ],
+};
+
 
 export default function UiUxPage() {
   const heroImage = placeholderImages.skills.uiux;
   const [activeBeginnerFilter, setActiveBeginnerFilter] = useState<BeginnerFilter>('all');
   const [activeMiniProjectFilter, setActiveMiniProjectFilter] = useState<MiniProjectFilter>('all');
+  const [activeToolsFilter, setActiveToolsFilter] = useState<ToolsFilter>('all');
 
 
   const sections = [
@@ -100,8 +133,15 @@ export default function UiUxPage() {
     const titles = miniProjectsSubCategories[filterKey];
     return allMiniProjectNotes.filter(note => titles.includes(note.title));
   };
-
-  const toolsCourses = courses.filter(course => course.category === 'tools-needed') as Course[];
+  
+  const getFilteredToolsCourses = () => {
+    const allToolsCourses = courses.filter(course => course.category === 'tools-needed');
+    if (activeToolsFilter === 'all') {
+      return allToolsCourses;
+    }
+    const filterKey = activeToolsFilter as Exclude<ToolsFilter, 'all'>;
+    return allToolsCourses.filter(course => course.toolCategory === filterKey);
+  }
 
   return (
     <div className="space-y-12">
@@ -204,7 +244,47 @@ export default function UiUxPage() {
           />
         </section>
 
-        <CircleCardCarousel title="Tools Needed" courses={toolsCourses} />
+        <section>
+          <h2 className="text-3xl font-headline icon-gradient mb-4 font-medium">Tools Needed</h2>
+            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveToolsFilter('all')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'all' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <LayoutGrid className="mr-2 h-4 w-4" />
+                    All Tools
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveToolsFilter('design')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'design' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Palette className="mr-2 h-4 w-4" />
+                    Design
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveToolsFilter('research')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'research' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Search className="mr-2 h-4 w-4" />
+                    Research
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveToolsFilter('testing')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'testing' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Heart className="mr-2 h-4 w-4" />
+                    Testing
+                </Button>
+                <Button
+                    variant="outline"
+                    onClick={() => setActiveToolsFilter('ai')}
+                    className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'ai' ? "pill-gradient text-black font-semibold border-transparent" : "bg-transparent text-white border-accent font-semibold")}>
+                    <Cpu className="mr-2 h-4 w-4" />
+                    AI Tools
+                </Button>
+            </div>
+          <CircleCardCarousel title="" courses={getFilteredToolsCourses()} />
+        </section>
 
         {sections.map(section => {
           const sectionNotes = getNotesForCategory(section.category);

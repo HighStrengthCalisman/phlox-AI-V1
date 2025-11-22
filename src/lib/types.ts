@@ -43,7 +43,8 @@ export type Course = {
   skill: string;
   type: 'horizontal' | 'circle';
   badge?: string;
-  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next';
+  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'tools-needed';
+  toolCategory?: 'design' | 'research' | 'testing' | 'ai';
 };
 
 export type Note = {
@@ -53,7 +54,7 @@ export type Note = {
   price: number;
   content: string;
   badge?: string;
-  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next';
+  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'beginner-tutorials' | 'mini-projects' | 'case-studies' | 'community-creations' | 'skill-challenges' | 'trends-updates';
 };
 
 export const ALL_SKILLS = [
@@ -76,3 +77,4 @@ export const ALL_SKILLS = [
   'AI for E-Commerce',
   'AI for Everyday Life',
 ];
+
