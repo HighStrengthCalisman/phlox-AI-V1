@@ -69,7 +69,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-          <h1 className={cn("font-wordmark", isVisualGeneration ? "text-5xl md:text-6xl" : "text-6xl md:text-7xl")} style={titleStyle}>
+          <h1 className={cn("font-wordmark", isVisualGeneration ? "text-4xl md:text-5xl" : "text-6xl md:text-7xl")} style={titleStyle}>
             {skill.name}
           </h1>
         </div>
