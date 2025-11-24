@@ -43,8 +43,8 @@ export type Course = {
   skill: string;
   type: 'horizontal' | 'circle';
   badge?: string;
-  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'tools-needed';
-  toolCategory?: 'design' | 'research' | 'testing' | 'ai';
+  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'tools-needed' | 'tools-needed-voice' | 'tools-needed-vg';
+  toolCategory?: 'design' | 'research' | 'testing' | 'ai' | 'core' | 'services' | 'essentials' | 'scaling' | 'primary-video' | 'primary-image' | 'support' | 'reference' | 'hardware';
 };
 
 export type Note = {
@@ -54,7 +54,8 @@ export type Note = {
   price: number;
   content: string;
   badge?: string;
-  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'beginner-tutorials' | 'mini-projects' | 'case-studies' | 'community-creations' | 'skill-challenges' | 'trends-updates';
+  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'beginner-tutorials' | 'mini-projects' | 'case-studies' | 'community-creations' | 'skill-challenges' | 'trends-updates' | 'beginner-tutorials-voice' | 'mini-projects-voice' | 'case-studies-voice' | 'community-creations-voice' | 'skill-challenges-voice' | 'trends-updates-voice' | 'beginner-tutorials-vg' | 'mini-projects-vg' | 'case-studies-vg' | 'community-creations-vg' | 'skill-challenges-vg' | 'trends-updates-vg';
+  subCategory?: string;
 };
 
 export const ALL_SKILLS = [

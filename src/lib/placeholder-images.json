@@ -203,6 +203,122 @@
     "voice-tool-course-25": {
       "url": "https://picsum.photos/seed/1125/200/200",
       "hint": "crm reports"
+    },
+    "vg-tool-1": {
+      "url": "https://picsum.photos/seed/1201/200/200",
+      "hint": "sora logo"
+    },
+    "vg-tool-2": {
+      "url": "https://picsum.photos/seed/1202/200/200",
+      "hint": "google logo"
+    },
+    "vg-tool-3": {
+      "url": "https://picsum.photos/seed/1203/200/200",
+      "hint": "flow diagram"
+    },
+    "vg-tool-4": {
+      "url": "https://picsum.photos/seed/1204/200/200",
+      "hint": "google cloud"
+    },
+    "vg-tool-5": {
+      "url": "https://picsum.photos/seed/1205/200/200",
+      "hint": "kling logo"
+    },
+    "vg-tool-6": {
+      "url": "https://picsum.photos/seed/1206/200/200",
+      "hint": "banana logo"
+    },
+    "vg-tool-7": {
+      "url": "https://picsum.photos/seed/1207/200/200",
+      "hint": "runway logo"
+    },
+    "vg-tool-8": {
+      "url": "https://picsum.photos/seed/1208/200/200",
+      "hint": "pika logo"
+    },
+    "vg-tool-9": {
+      "url": "https://picsum.photos/seed/1209/200/200",
+      "hint": "midjourney logo"
+    },
+    "vg-tool-10": {
+      "url": "https://picsum.photos/seed/1210/200/200",
+      "hint": "gemini logo"
+    },
+    "vg-tool-11": {
+      "url": "https://picsum.photos/seed/1211/200/200",
+      "hint": "art generator"
+    },
+    "vg-tool-12": {
+      "url": "https://picsum.photos/seed/1212/200/200",
+      "hint": "diffusion pattern"
+    },
+    "vg-tool-13": {
+      "url": "https://picsum.photos/seed/1213/200/200",
+      "hint": "image motion"
+    },
+    "vg-tool-14": {
+      "url": "https://picsum.photos/seed/1214/200/200",
+      "hint": "character engine"
+    },
+    "vg-tool-15": {
+      "url": "https://picsum.photos/seed/1215/200/200",
+      "hint": "cloud credits"
+    },
+    "vg-tool-16": {
+      "url": "https://picsum.photos/seed/1216/200/200",
+      "hint": "payment setup"
+    },
+    "vg-tool-17": {
+      "url": "https://picsum.photos/seed/1217/200/200",
+      "hint": "video editing"
+    },
+    "vg-tool-18": {
+      "url": "https://picsum.photos/seed/1218/200/200",
+      "hint": "video editor"
+    },
+    "vg-tool-19": {
+      "url": "https://picsum.photos/seed/1219/200/200",
+      "hint": "video upscale"
+    },
+    "vg-tool-20": {
+      "url": "https://picsum.photos/seed/1220/200/200",
+      "hint": "frame grab"
+    },
+    "vg-tool-21": {
+      "url": "https://picsum.photos/seed/1221/200/200",
+      "hint": "character pose"
+    },
+    "vg-tool-22": {
+      "url": "https://picsum.photos/seed/1222/200/200",
+      "hint": "background plate"
+    },
+    "vg-tool-23": {
+      "url": "https://picsum.photos/seed/1223/200/200",
+      "hint": "lighting reference"
+    },
+    "vg-tool-24": {
+      "url": "https://picsum.photos/seed/1224/200/200",
+      "hint": "concept board"
+    },
+    "vg-tool-25": {
+      "url": "https://picsum.photos/seed/1225/200/200",
+      "hint": "internet signal"
+    },
+    "vg-tool-26": {
+      "url": "https://picsum.photos/seed/1226/200/200",
+      "hint": "chrome logo"
+    },
+    "vg-tool-27": {
+      "url": "https://picsum.photos/seed/1227/200/200",
+      "hint": "no gpu"
+    },
+    "vg-tool-28": {
+      "url": "https://picsum.photos/seed/1228/200/200",
+      "hint": "video playback"
+    },
+    "vg-tool-29": {
+      "url": "https://picsum.photos/seed/1229/200/200",
+      "hint": "storage drive"
     }
   },
   "skills": {
@@ -241,6 +357,10 @@
     "voice-ai": {
       "url": "https://picsum.photos/seed/408/800/600",
       "hint": "sound wave"
+    },
+    "visual-generation": {
+      "url": "https://picsum.photos/seed/409/800/600",
+      "hint": "video generation"
     }
   },
   "notes": {
@@ -1151,6 +1271,534 @@
     "voice-trend-10": {
       "url": "https://picsum.photos/seed/1090/600/400",
       "hint": "community templates"
+    },
+    "vg-beginner-1": {
+      "url": "https://picsum.photos/seed/1301/600/400",
+      "hint": "ai video"
+    },
+    "vg-beginner-2": {
+      "url": "https://picsum.photos/seed/1302/600/400",
+      "hint": "video effects"
+    },
+    "vg-beginner-3": {
+      "url": "https://picsum.photos/seed/1303/600/400",
+      "hint": "video frames"
+    },
+    "vg-beginner-4": {
+      "url": "https://picsum.photos/seed/1304/600/400",
+      "hint": "morphing effect"
+    },
+    "vg-beginner-5": {
+      "url": "https://picsum.photos/seed/1305/600/400",
+      "hint": "ai reasoning"
+    },
+    "vg-beginner-6": {
+      "url": "https://picsum.photos/seed/1306/600/400",
+      "hint": "sora logo"
+    },
+    "vg-beginner-7": {
+      "url": "https://picsum.photos/seed/1307/600/400",
+      "hint": "veo logo"
+    },
+    "vg-beginner-8": {
+      "url": "https://picsum.photos/seed/1308/600/400",
+      "hint": "kling logo"
+    },
+    "vg-beginner-9": {
+      "url": "https://picsum.photos/seed/1309/600/400",
+      "hint": "banana logo"
+    },
+    "vg-beginner-10": {
+      "url": "https://picsum.photos/seed/1310/600/400",
+      "hint": "midjourney logo"
+    },
+    "vg-beginner-11": {
+      "url": "https://picsum.photos/seed/1311/600/400",
+      "hint": "gemini logo"
+    },
+    "vg-beginner-12": {
+      "url": "https://picsum.photos/seed/1312/600/400",
+      "hint": "flow chart"
+    },
+    "vg-beginner-13": {
+      "url": "https://picsum.photos/seed/1313/600/400",
+      "hint": "image motion"
+    },
+    "vg-beginner-14": {
+      "url": "https://picsum.photos/seed/1314/600/400",
+      "hint": "character consistency"
+    },
+    "vg-beginner-15": {
+      "url": "https://picsum.photos/seed/1315/600/400",
+      "hint": "google cloud"
+    },
+    "vg-beginner-16": {
+      "url": "https://picsum.photos/seed/1316/600/400",
+      "hint": "prompt text"
+    },
+    "vg-beginner-17": {
+      "url": "https://picsum.photos/seed/1317/600/400",
+      "hint": "prompt types"
+    },
+    "vg-beginner-18": {
+      "url": "https://picsum.photos/seed/1318/600/400",
+      "hint": "sora prompt"
+    },
+    "vg-beginner-19": {
+      "url": "https://picsum.photos/seed/1319/600/400",
+      "hint": "positional prompt"
+    },
+    "vg-beginner-20": {
+      "url": "https://picsum.photos/seed/1320/600/400",
+      "hint": "camera movement"
+    },
+    "vg-beginner-21": {
+      "url": "https://picsum.photos/seed/1321/600/400",
+      "hint": "emotion wheel"
+    },
+    "vg-beginner-22": {
+      "url": "https://picsum.photos/seed/1322/600/400",
+      "hint": "golden hour"
+    },
+    "vg-beginner-23": {
+      "url": "https://picsum.photos/seed/1323/600/400",
+      "hint": "image to"
+    },
+    "vg-beginner-24": {
+      "url": "https://picsum.photos/seed/1324/600/400",
+      "hint": "consistent character"
+    },
+    "vg-beginner-25": {
+      "url": "https://picsum.photos/seed/1325/600/400",
+      "hint": "reference image"
+    },
+    "vg-beginner-26": {
+      "url": "https://picsum.photos/seed/1326/600/400",
+      "hint": "upload error"
+    },
+    "vg-beginner-27": {
+      "url": "https://picsum.photos/seed/1327/600/400",
+      "hint": "4k resolution"
+    },
+    "vg-beginner-28": {
+      "url": "https://picsum.photos/seed/1328/600/400",
+      "hint": "video duration"
+    },
+    "vg-beginner-29": {
+      "url": "https://picsum.photos/seed/1329/600/400",
+      "hint": "aspect ratio"
+    },
+    "vg-beginner-30": {
+      "url": "https://picsum.photos/seed/1330/600/400",
+      "hint": "preview generation"
+    },
+    "vg-beginner-31": {
+      "url": "https://picsum.photos/seed/1331/600/400",
+      "hint": "credit consumption"
+    },
+    "vg-beginner-32": {
+      "url": "https://picsum.photos/seed/1332/600/400",
+      "hint": "free trial"
+    },
+    "vg-beginner-33": {
+      "url": "https://picsum.photos/seed/1333/600/400",
+      "hint": "vpn connection"
+    },
+    "vg-project-1": {
+      "url": "https://picsum.photos/seed/1334/600/400",
+      "hint": "veo video"
+    },
+    "vg-project-2": {
+      "url": "https://picsum.photos/seed/1335/600/400",
+      "hint": "asmr video"
+    },
+    "vg-project-3": {
+      "url": "https://picsum.photos/seed/1336/600/400",
+      "hint": "image motion"
+    },
+    "vg-project-4": {
+      "url": "https://picsum.photos/seed/1337/600/400",
+      "hint": "sora timeline"
+    },
+    "vg-project-5": {
+      "url": "https://picsum.photos/seed/1338/600/400",
+      "hint": "motion sequence"
+    },
+    "vg-project-6": {
+      "url": "https://picsum.photos/seed/1339/600/400",
+      "hint": "video pipeline"
+    },
+    "vg-project-7": {
+      "url": "https://picsum.photos/seed/1340/600/400",
+      "hint": "walking scene"
+    },
+    "vg-project-8": {
+      "url": "https://picsum.photos/seed/1341/600/400",
+      "hint": "drone shot"
+    },
+    "vg-project-9": {
+      "url": "https://picsum.photos/seed/1342/600/400",
+      "hint": "consistent character"
+    },
+    "vg-project-10": {
+      "url": "https://picsum.photos/seed/1343/600/400",
+      "hint": "story scenes"
+    },
+    "vg-project-11": {
+      "url": "https://picsum.photos/seed/1344/600/400",
+      "hint": "product ad"
+    },
+    "vg-project-12": {
+      "url": "https://picsum.photos/seed/1345/600/400",
+      "hint": "forest transition"
+    },
+    "vg-project-13": {
+      "url": "https://picsum.photos/seed/1346/600/400",
+      "hint": "video stitch"
+    },
+    "vg-project-14": {
+      "url": "https://picsum.photos/seed/1347/600/400",
+      "hint": "creature transformation"
+    },
+    "vg-project-15": {
+      "url": "https://picsum.photos/seed/1348/600/400",
+      "hint": "real-estate walkthrough"
+    },
+    "vg-project-16": {
+      "url": "https://picsum.photos/seed/1349/600/400",
+      "hint": "product animation"
+    },
+    "vg-project-17": {
+      "url": "https://picsum.photos/seed/1350/600/400",
+      "hint": "youtube short"
+    },
+    "vg-project-18": {
+      "url": "https://picsum.photos/seed/1351/600/400",
+      "hint": "zoom out"
+    },
+    "vg-project-19": {
+      "url": "https://picsum.photos/seed/1352/600/400",
+      "hint": "animal transformation"
+    },
+    "vg-project-20": {
+      "url": "https://picsum.photos/seed/1353/600/400",
+      "hint": "cinematic story"
+    },
+    "vg-project-21": {
+      "url": "https://picsum.photos/seed/1354/600/400",
+      "hint": "fashion ad"
+    },
+    "vg-project-22": {
+      "url": "https://picsum.photos/seed/1355/600/400",
+      "hint": "timeline commercial"
+    },
+    "vg-project-23": {
+      "url": "https://picsum.photos/seed/1356/600/400",
+      "hint": "complex transitions"
+    },
+    "vg-project-24": {
+      "url": "https://picsum.photos/seed/1357/600/400",
+      "hint": "brand ad"
+    },
+    "vg-study-1": {
+      "url": "https://picsum.photos/seed/1358/600/400",
+      "hint": "asmr video"
+    },
+    "vg-study-2": {
+      "url": "https://picsum.photos/seed/1359/600/400",
+      "hint": "hybrid animal"
+    },
+    "vg-study-3": {
+      "url": "https://picsum.photos/seed/1360/600/400",
+      "hint": "ai character"
+    },
+    "vg-study-4": {
+      "url": "https://picsum.photos/seed/1361/600/400",
+      "hint": "pov video"
+    },
+    "vg-study-5": {
+      "url": "https://picsum.photos/seed/1362/600/400",
+      "hint": "real estate"
+    },
+    "vg-study-6": {
+      "url": "https://picsum.photos/seed/1363/600/400",
+      "hint": "fashion video"
+    },
+    "vg-study-7": {
+      "url": "https://picsum.photos/seed/1364/600/400",
+      "hint": "tiktok loop"
+    },
+    "vg-study-8": {
+      "url": "https://picsum.photos/seed/1365/600/400",
+      "hint": "pre-production"
+    },
+    "vg-study-9": {
+      "url": "https://picsum.photos/seed/1366/600/400",
+      "hint": "product ad"
+    },
+    "vg-study-10": {
+      "url": "https://picsum.photos/seed/1367/600/400",
+      "hint": "real estate"
+    },
+    "vg-study-11": {
+      "url": "https://picsum.photos/seed/1368/600/400",
+      "hint": "explainer video"
+    },
+    "vg-study-12": {
+      "url": "https://picsum.photos/seed/1369/600/400",
+      "hint": "concept video"
+    },
+    "vg-study-13": {
+      "url": "https://picsum.photos/seed/1370/600/400",
+      "hint": "gaming trailer"
+    },
+    "vg-study-14": {
+      "url": "https://picsum.photos/seed/1371/600/400",
+      "hint": "ad agency"
+    },
+    "vg-study-15": {
+      "url": "https://picsum.photos/seed/1372/600/400",
+      "hint": "prompt fail"
+    },
+    "vg-study-16": {
+      "url": "https://picsum.photos/seed/1373/600/400",
+      "hint": "reveal transition"
+    },
+    "vg-study-17": {
+      "url": "https://picsum.photos/seed/1374/600/400",
+      "hint": "motion consistency"
+    },
+    "vg-study-18": {
+      "url": "https://picsum.photos/seed/1375/600/400",
+      "hint": "image fidelity"
+    },
+    "vg-study-19": {
+      "url": "https://picsum.photos/seed/1376/600/400",
+      "hint": "morphing error"
+    },
+    "vg-study-20": {
+      "url": "https://picsum.photos/seed/1377/600/400",
+      "hint": "shot coherence"
+    },
+    "vg-community-1": {
+      "url": "https://picsum.photos/seed/1378/600/400",
+      "hint": "cinematic film"
+    },
+    "vg-community-2": {
+      "url": "https://picsum.photos/seed/1379/600/400",
+      "hint": "asmr soundscape"
+    },
+    "vg-community-3": {
+      "url": "https://picsum.photos/seed/1380/600/400",
+      "hint": "forest transition"
+    },
+    "vg-community-4": {
+      "url": "https://picsum.photos/seed/1381/600/400",
+      "hint": "macro shot"
+    },
+    "vg-community-5": {
+      "url": "https://picsum.photos/seed/1382/600/400",
+      "hint": "cinematic universe"
+    },
+    "vg-community-6": {
+      "url": "https://picsum.photos/seed/1383/600/400",
+      "hint": "prompt challenge"
+    },
+    "vg-community-7": {
+      "url": "https://picsum.photos/seed/1384/600/400",
+      "hint": "recreation contest"
+    },
+    "vg-community-8": {
+      "url": "https://picsum.photos/seed/1385/600/400",
+      "hint": "reference image"
+    },
+    "vg-community-9": {
+      "url": "https://picsum.photos/seed/1386/600/400",
+      "hint": "community film"
+    },
+    "vg-community-10": {
+      "url": "https://picsum.photos/seed/1387/600/400",
+      "hint": "meme challenge"
+    },
+    "vg-community-11": {
+      "url": "https://picsum.photos/seed/1388/600/400",
+      "hint": "share prompt"
+    },
+    "vg-community-12": {
+      "url": "https://picsum.photos/seed/1389/600/400",
+      "hint": "step breakdown"
+    },
+    "vg-community-13": {
+      "url": "https://picsum.photos/seed/1390/600/400",
+      "hint": "peer review"
+    },
+    "vg-community-14": {
+      "url": "https://picsum.photos/seed/1391/600/400",
+      "hint": "template library"
+    },
+    "vg-community-15": {
+      "url": "https://picsum.photos/seed/1392/600/400",
+      "hint": "script draft"
+    },
+    "vg-community-16": {
+      "url": "https://picsum.photos/seed/1393/600/400",
+      "hint": "discord community"
+    },
+    "vg-challenge-1": {
+      "url": "https://picsum.photos/seed/1394/600/400",
+      "hint": "clean video"
+    },
+    "vg-challenge-2": {
+      "url": "https://picsum.photos/seed/1395/600/400",
+      "hint": "consistent face"
+    },
+    "vg-challenge-3": {
+      "url": "https://picsum.photos/seed/1396/600/400",
+      "hint": "macro shot"
+    },
+    "vg-challenge-4": {
+      "url": "https://picsum.photos/seed/1397/600/400",
+      "hint": "photo motion"
+    },
+    "vg-challenge-5": {
+      "url": "https://picsum.photos/seed/1398/600/400",
+      "hint": "timeline prompt"
+    },
+    "vg-challenge-6": {
+      "url": "https://picsum.photos/seed/1399/600/400",
+      "hint": "tiktok trend"
+    },
+    "vg-challenge-7": {
+      "url": "https://picsum.photos/seed/1400/600/400",
+      "hint": "scene story"
+    },
+    "vg-challenge-8": {
+      "url": "https://picsum.photos/seed/1401/600/400",
+      "hint": "sora prompt"
+    },
+    "vg-challenge-9": {
+      "url": "https://picsum.photos/seed/1402/600/400",
+      "hint": "character consistency"
+    },
+    "vg-challenge-10": {
+      "url": "https://picsum.photos/seed/1403/600/400",
+      "hint": "video stitch"
+    },
+    "vg-challenge-11": {
+      "url": "https://picsum.photos/seed/1404/600/400",
+      "hint": "loop clip"
+    },
+    "vg-challenge-12": {
+      "url": "https://picsum.photos/seed/1405/600/400",
+      "hint": "cinematic ad"
+    },
+    "vg-challenge-13": {
+      "url": "https://picsum.photos/seed/1406/600/400",
+      "hint": "short film"
+    },
+    "vg-challenge-14": {
+      "url": "https://picsum.photos/seed/1407/600/400",
+      "hint": "pov transition"
+    },
+    "vg-challenge-15": {
+      "url": "https://picsum.photos/seed/1408/600/400",
+      "hint": "creature transformation"
+    },
+    "vg-challenge-16": {
+      "url": "https://picsum.photos/seed/1409/600/400",
+      "hint": "brand commercial"
+    },
+    "vg-challenge-17": {
+      "url": "https://picsum.photos/seed/1410/600/400",
+      "hint": "cinematic intro"
+    },
+    "vg-challenge-18": {
+      "url": "https://picsum.photos/seed/1411/600/400",
+      "hint": "commercial recreate"
+    },
+    "vg-trend-1": {
+      "url": "https://picsum.photos/seed/1412/600/400",
+      "hint": "sora update"
+    },
+    "vg-trend-2": {
+      "url": "https://picsum.photos/seed/1413/600/400",
+      "hint": "veo trend"
+    },
+    "vg-trend-3": {
+      "url": "https://picsum.photos/seed/1414/600/400",
+      "hint": "kling transition"
+    },
+    "vg-trend-4": {
+      "url": "https://picsum.photos/seed/1415/600/400",
+      "hint": "nanobanana speed"
+    },
+    "vg-trend-5": {
+      "url": "https://picsum.photos/seed/1416/600/400",
+      "hint": "midjourney realism"
+    },
+    "vg-trend-6": {
+      "url": "https://picsum.photos/seed/1417/600/400",
+      "hint": "pov video"
+    },
+    "vg-trend-7": {
+      "url": "https://picsum.photos/seed/1418/600/400",
+      "hint": "face consistency"
+    },
+    "vg-trend-8": {
+      "url": "https://picsum.photos/seed/1419/600/400",
+      "hint": "asmr visual"
+    },
+    "vg-trend-9": {
+      "url": "https://picsum.photos/seed/1420/600/400",
+      "hint": "hybrid animal"
+    },
+    "vg-trend-10": {
+      "url": "https://picsum.photos/seed/1421/600/400",
+      "hint": "drone sequence"
+    },
+    "vg-trend-11": {
+      "url": "https://picsum.photos/seed/1422/600/400",
+      "hint": "talking avatar"
+    },
+    "vg-trend-12": {
+      "url": "https://picsum.photos/seed/1423/600/400",
+      "hint": "ai pre-production"
+    },
+    "vg-trend-13": {
+      "url": "https://picsum.photos/seed/1424/600/400",
+      "hint": "ai shot"
+    },
+    "vg-trend-14": {
+      "url": "https://picsum.photos/seed/1425/600/400",
+      "hint": "ai ad"
+    },
+    "vg-trend-15": {
+      "url": "https://picsum.photos/seed/1426/600/400",
+      "hint": "youtube automation"
+    },
+    "vg-trend-16": {
+      "url": "https://picsum.photos/seed/1427/600/400",
+      "hint": "ad agency"
+    },
+    "vg-trend-17": {
+      "url": "https://picsum.photos/seed/1428/600/400",
+      "hint": "real-time video"
+    },
+    "vg-trend-18": {
+      "url": "https://picsum.photos/seed/1429/600/400",
+      "hint": "character conversation"
+    },
+    "vg-trend-19": {
+      "url": "https://picsum.photos/seed/1430/600/400",
+      "hint": "lighting control"
+    },
+    "vg-trend-20": {
+      "url": "https://picsum.photos/seed/1431/600/400",
+      "hint": "3d motion"
+    },
+    "vg-trend-21": {
+      "url": "https://picsum.photos/seed/1432/600/400",
+      "hint": "ai film"
     }
   }
 }
