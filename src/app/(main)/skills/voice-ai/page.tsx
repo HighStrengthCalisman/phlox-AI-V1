@@ -198,7 +198,53 @@ export default function VoiceAiPage() {
   }
   
   return (
-    <div className="space-y-12">
+    <div className="voice-ai-page space-y-12">
+      <style jsx global>{`
+        .voice-ai-page .voice-ai-icon-gradient {
+          background-image: linear-gradient(to bottom, #FFFFFF 45%, #2dd4bf 100%);
+          -webkit-background-clip: text;
+          -webkit-text-fill-color: transparent;
+          background-clip: text;
+          color: transparent;
+        }
+        .voice-ai-page .pill-gradient {
+          background-image: radial-gradient(circle, #FFFFFF 8%, #2dd4bf 100%);
+        }
+        .voice-ai-page .shadow-cyan-500\\/20 {
+           box-shadow: 0 10px 15px -3px rgba(45, 212, 191, 0.2), 0 4px 6px -2px rgba(45, 212, 191, 0.1);
+        }
+        .voice-ai-page .border-accent {
+            border-color: #2dd4bf;
+        }
+        .voice-ai-page .rounded-full.border-accent {
+            border-color: #2dd4bf;
+        }
+        .voice-ai-page .bg-primary, .voice-ai-page .bg-gradient-to-r.from-purple-600.to-purple-500 {
+            background-color: #2dd4bf;
+        }
+        .voice-ai-page .from-purple-600 {
+           --tw-gradient-from: #2dd4bf;
+           --tw-gradient-to: rgb(45 212 191 / 0);
+        }
+         .voice-ai-page .to-purple-500 {
+           --tw-gradient-to: #2dd4bf;
+        }
+        .voice-ai-page .shadow-purple-500\\/30 {
+            --tw-shadow-color: rgb(45 212 191 / 0.3);
+        }
+        .voice-ai-page .bg-gradient-to-b.from-\\[rgba\\(131\\,97\\,255\\,0\\.5\\)\\] {
+            --tw-gradient-from: rgb(45 212 191 / 0.5);
+        }
+        .voice-ai-page .to-\\[rgba\\(55\\,6\\,235\\,0\\.5\\)\\] {
+            --tw-gradient-to: rgb(45 212 191 / 0.5);
+        }
+        .voice-ai-page .shadow-\\[0_0_15px_rgba\\(131\\,97\\,255\\,0\\.5\\)\\] {
+           --tw-shadow: 0 0 15px rgb(45 212 191 / 0.5);
+           --tw-shadow-colored: 0 0 15px var(--tw-shadow-color);
+           box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+        }
+      `}</style>
+
        <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
         <Button variant="ghost" size="icon" className="absolute top-6 left-4 z-10" onClick={() => router.back()}>
           <ArrowLeft className="w-6 h-6 text-white" />
@@ -221,13 +267,13 @@ export default function VoiceAiPage() {
 
       <div className="space-y-10">
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Beginner Tutorials</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Beginner Tutorials</h2>
            <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-              <Button onClick={() => setActiveBeginnerFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-              <Button onClick={() => setActiveBeginnerFilter('understanding')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'understanding' && "bg-primary text-primary-foreground")}> <BrainCircuit className="mr-2 h-4 w-4" /> Understanding Voice AI </Button>
-              <Button onClick={() => setActiveBeginnerFilter('platforms')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'platforms' && "bg-primary text-primary-foreground")}> <Server className="mr-2 h-4 w-4" /> Platforms & System Roles </Button>
-              <Button onClick={() => setActiveBeginnerFilter('technical')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'technical' && "bg-primary text-primary-foreground")}> <Wrench className="mr-2 h-4 w-4" /> Technical Basics </Button>
-              <Button onClick={() => setActiveBeginnerFilter('performance')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeBeginnerFilter === 'performance' && "bg-primary text-primary-foreground")}> <Shield className="mr-2 h-4 w-4" /> Performance, Cost & Safety </Button>
+              <Button onClick={() => setActiveBeginnerFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeBeginnerFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+              <Button onClick={() => setActiveBeginnerFilter('understanding')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeBeginnerFilter === 'understanding' && "pill-gradient text-black border-transparent")}> <BrainCircuit className="mr-2 h-4 w-4" /> Understanding Voice AI </Button>
+              <Button onClick={() => setActiveBeginnerFilter('platforms')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeBeginnerFilter === 'platforms' && "pill-gradient text-black border-transparent")}> <Server className="mr-2 h-4 w-4" /> Platforms & System Roles </Button>
+              <Button onClick={() => setActiveBeginnerFilter('technical')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeBeginnerFilter === 'technical' && "pill-gradient text-black border-transparent")}> <Wrench className="mr-2 h-4 w-4" /> Technical Basics </Button>
+              <Button onClick={() => setActiveBeginnerFilter('performance')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeBeginnerFilter === 'performance' && "pill-gradient text-black border-transparent")}> <Shield className="mr-2 h-4 w-4" /> Performance, Cost & Safety </Button>
             </div>
             <ContentCarousel
               key="beginner-tutorials-voice-carousel"
@@ -239,13 +285,13 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Mini Projects</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Mini Projects</h2>
           <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-              <Button onClick={() => setActiveMiniProjectFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-              <Button onClick={() => setActiveMiniProjectFilter('simple')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'simple' && "bg-primary text-primary-foreground")}> <Rocket className="mr-2 h-4 w-4" /> Simple Assistants </Button>
-              <Button onClick={() => setActiveMiniProjectFilter('outbound')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'outbound' && "bg-primary text-primary-foreground")}> <Phone className="mr-2 h-4 w-4" /> Outbound & Automations </Button>
-              <Button onClick={() => setActiveMiniProjectFilter('personalization')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'personalization' && "bg-primary text-primary-foreground")}> <User className="mr-2 h-4 w-4" /> Personalization & Language </Button>
-              <Button onClick={() => setActiveMiniProjectFilter('handoff')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeMiniProjectFilter === 'handoff' && "bg-primary text-primary-foreground")}> <UsersRound className="mr-2 h-4 w-4" /> Human Handoff & Reporting </Button>
+              <Button onClick={() => setActiveMiniProjectFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeMiniProjectFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+              <Button onClick={() => setActiveMiniProjectFilter('simple')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeMiniProjectFilter === 'simple' && "pill-gradient text-black border-transparent")}> <Rocket className="mr-2 h-4 w-4" /> Simple Assistants </Button>
+              <Button onClick={() => setActiveMiniProjectFilter('outbound')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeMiniProjectFilter === 'outbound' && "pill-gradient text-black border-transparent")}> <Phone className="mr-2 h-4 w-4" /> Outbound & Automations </Button>
+              <Button onClick={() => setActiveMiniProjectFilter('personalization')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeMiniProjectFilter === 'personalization' && "pill-gradient text-black border-transparent")}> <User className="mr-2 h-4 w-4" /> Personalization & Language </Button>
+              <Button onClick={() => setActiveMiniProjectFilter('handoff')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeMiniProjectFilter === 'handoff' && "pill-gradient text-black border-transparent")}> <UsersRound className="mr-2 h-4 w-4" /> Human Handoff & Reporting </Button>
           </div>
           <ContentCarousel
             key="mini-projects-voice-carousel"
@@ -257,13 +303,13 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Tools Needed</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Tools Needed</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-                <Button onClick={() => setActiveToolsFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-                <Button onClick={() => setActiveToolsFilter('core')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'core' && "bg-primary text-primary-foreground")}> <Server className="mr-2 h-4 w-4" /> Core Platforms </Button>
-                <Button onClick={() => setActiveToolsFilter('services')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'services' && "bg-primary text-primary-foreground")}> <Workflow className="mr-2 h-4 w-4" /> Supporting Services </Button>
-                <Button onClick={() => setActiveToolsFilter('essentials')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'essentials' && "bg-primary text-primary-foreground")}> <Wrench className="mr-2 h-4 w-4" /> Dev / No-Code Essentials </Button>
-                <Button onClick={() => setActiveToolsFilter('scaling')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'scaling' && "bg-primary text-primary-foreground")}> <TrendingUp className="mr-2 h-4 w-4" /> Optional / Analytics & Scaling </Button>
+                <Button onClick={() => setActiveToolsFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeToolsFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+                <Button onClick={() => setActiveToolsFilter('core')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeToolsFilter === 'core' && "pill-gradient text-black border-transparent")}> <Server className="mr-2 h-4 w-4" /> Core Platforms </Button>
+                <Button onClick={() => setActiveToolsFilter('services')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeToolsFilter === 'services' && "pill-gradient text-black border-transparent")}> <Workflow className="mr-2 h-4 w-4" /> Supporting Services </Button>
+                <Button onClick={() => setActiveToolsFilter('essentials')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeToolsFilter === 'essentials' && "pill-gradient text-black border-transparent")}> <Wrench className="mr-2 h-4 w-4" /> Dev / No-Code Essentials </Button>
+                <Button onClick={() => setActiveToolsFilter('scaling')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeToolsFilter === 'scaling' && "pill-gradient text-black border-transparent")}> <TrendingUp className="mr-2 h-4 w-4" /> Optional / Analytics & Scaling </Button>
             </div>
             <CircleCardCarousel
               key="tools-needed-voice-carousel"
@@ -273,13 +319,13 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Case Studies</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Case Studies</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-                <Button onClick={() => setActiveCaseStudyFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-                <Button onClick={() => setActiveCaseStudyFilter('business')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'business' && "bg-primary text-primary-foreground")}> <Briefcase className="mr-2 h-4 w-4" /> Business Use Cases </Button>
-                <Button onClick={() => setActiveCaseStudyFilter('scale')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'scale' && "bg-primary text-primary-foreground")}> <BarChart3 className="mr-2 h-4 w-4" /> High-Scale & Operations </Button>
-                <Button onClick={() => setActiveCaseStudyFilter('personalization')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'personalization' && "bg-primary text-primary-foreground")}> <User className="mr-2 h-4 w-4" /> Personalization Systems </Button>
-                <Button onClick={() => setActiveCaseStudyFilter('analytics')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCaseStudyFilter === 'analytics' && "bg-primary text-primary-foreground")}> <FolderKanban className="mr-2 h-4 w-4" /> Analytics & Multi-Agent Patterns </Button>
+                <Button onClick={() => setActiveCaseStudyFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCaseStudyFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+                <Button onClick={() => setActiveCaseStudyFilter('business')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCaseStudyFilter === 'business' && "pill-gradient text-black border-transparent")}> <Briefcase className="mr-2 h-4 w-4" /> Business Use Cases </Button>
+                <Button onClick={() => setActiveCaseStudyFilter('scale')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCaseStudyFilter === 'scale' && "pill-gradient text-black border-transparent")}> <BarChart3 className="mr-2 h-4 w-4" /> High-Scale & Operations </Button>
+                <Button onClick={() => setActiveCaseStudyFilter('personalization')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCaseStudyFilter === 'personalization' && "pill-gradient text-black border-transparent")}> <User className="mr-2 h-4 w-4" /> Personalization Systems </Button>
+                <Button onClick={() => setActiveCaseStudyFilter('analytics')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCaseStudyFilter === 'analytics' && "pill-gradient text-black border-transparent")}> <FolderKanban className="mr-2 h-4 w-4" /> Analytics & Multi-Agent Patterns </Button>
             </div>
             <ContentCarousel
               key="case-studies-voice-carousel"
@@ -291,13 +337,13 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Community Creations</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Community Creations</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-                <Button onClick={() => setActiveCommunityFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-                <Button onClick={() => setActiveCommunityFilter('campaign')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'campaign' && "bg-primary text-primary-foreground")}> <Mailbox className="mr-2 h-4 w-4" /> Campaign & Funnel Templates </Button>
-                <Button onClick={() => setActiveCommunityFilter('assistant')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'assistant' && "bg-primary text-primary-foreground")}> <BotMessageSquare className="mr-2 h-4 w-4" /> Assistant & Variable Templates </Button>
-                 <Button onClick={() => setActiveCommunityFilter('demo')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'demo' && "bg-primary text-primary-foreground")}> <FlaskConical className="mr-2 h-4 w-4" /> Fun & Demo Templates </Button>
-                <Button onClick={() => setActiveCommunityFilter('handoff')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeCommunityFilter === 'handoff' && "bg-primary text-primary-foreground")}> <Hand className="mr-2 h-4 w-4" /> Handoff & Summary Systems </Button>
+                <Button onClick={() => setActiveCommunityFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCommunityFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+                <Button onClick={() => setActiveCommunityFilter('campaign')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCommunityFilter === 'campaign' && "pill-gradient text-black border-transparent")}> <Mailbox className="mr-2 h-4 w-4" /> Campaign & Funnel Templates </Button>
+                <Button onClick={() => setActiveCommunityFilter('assistant')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCommunityFilter === 'assistant' && "pill-gradient text-black border-transparent")}> <BotMessageSquare className="mr-2 h-4 w-4" /> Assistant & Variable Templates </Button>
+                 <Button onClick={() => setActiveCommunityFilter('demo')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCommunityFilter === 'demo' && "pill-gradient text-black border-transparent")}> <FlaskConical className="mr-2 h-4 w-4" /> Fun & Demo Templates </Button>
+                <Button onClick={() => setActiveCommunityFilter('handoff')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeCommunityFilter === 'handoff' && "pill-gradient text-black border-transparent")}> <Hand className="mr-2 h-4 w-4" /> Handoff & Summary Systems </Button>
             </div>
             <ContentCarousel
               key="community-creations-voice-carousel"
@@ -309,12 +355,12 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Skill Challenges</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Skill Challenges</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-                <Button onClick={() => setActiveSkillChallengeFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-                <Button onClick={() => setActiveSkillChallengeFilter('beginner')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'beginner' && "bg-primary text-primary-foreground")}> <Rocket className="mr-2 h-4 w-4" /> Beginner </Button>
-                <Button onClick={() => setActiveSkillChallengeFilter('intermediate')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'intermediate' && "bg-primary text-primary-foreground")}> <DraftingCompass className="mr-2 h-4 w-4" /> Intermediate </Button>
-                <Button onClick={() => setActiveSkillChallengeFilter('advanced')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeSkillChallengeFilter === 'advanced' && "bg-primary text-primary-foreground")}> <Trophy className="mr-2 h-4 w-4" /> Advanced </Button>
+                <Button onClick={() => setActiveSkillChallengeFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeSkillChallengeFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+                <Button onClick={() => setActiveSkillChallengeFilter('beginner')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeSkillChallengeFilter === 'beginner' && "pill-gradient text-black border-transparent")}> <Rocket className="mr-2 h-4 w-4" /> Beginner </Button>
+                <Button onClick={() => setActiveSkillChallengeFilter('intermediate')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeSkillChallengeFilter === 'intermediate' && "pill-gradient text-black border-transparent")}> <DraftingCompass className="mr-2 h-4 w-4" /> Intermediate </Button>
+                <Button onClick={() => setActiveSkillChallengeFilter('advanced')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeSkillChallengeFilter === 'advanced' && "pill-gradient text-black border-transparent")}> <Trophy className="mr-2 h-4 w-4" /> Advanced </Button>
             </div>
             <ContentCarousel
               key="skill-challenges-voice-carousel"
@@ -326,13 +372,13 @@ export default function VoiceAiPage() {
         </section>
 
         <section>
-          <h2 className="text-3xl font-headline uiux-icon-gradient mb-4 font-medium">Trends & Updates</h2>
+          <h2 className="text-3xl font-headline voice-ai-icon-gradient mb-4 font-medium">Trends & Updates</h2>
             <div className="flex gap-2 overflow-x-auto pb-4 mb-4">
-                <Button onClick={() => setActiveTrendsFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'all' && "bg-primary text-primary-foreground")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
-                <Button onClick={() => setActiveTrendsFilter('assistant')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'assistant' && "bg-primary text-primary-foreground")}> <MessageSquareHeart className="mr-2 h-4 w-4" /> Assistant & Intelligence </Button>
-                <Button onClick={() => setActiveTrendsFilter('platform')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'platform' && "bg-primary text-primary-foreground")}> <Layers className="mr-2 h-4 w-4" /> Platform & Infrastructure </Button>
-                <Button onClick={() => setActiveTrendsFilter('ops')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'ops' && "bg-primary text-primary-foreground")}> <BarChart className="mr-2 h-4 w-4" /> Analytics & Operations </Button>
-                <Button onClick={() => setActiveTrendsFilter('data')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeTrendsFilter === 'data' && "bg-primary text-primary-foreground")}> <Database className="mr-2 h-4 w-4" /> Data & Growth </Button>
+                <Button onClick={() => setActiveTrendsFilter('all')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeTrendsFilter === 'all' && "pill-gradient text-black border-transparent")}> <LayoutGrid className="mr-2 h-4 w-4" /> All </Button>
+                <Button onClick={() => setActiveTrendsFilter('assistant')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeTrendsFilter === 'assistant' && "pill-gradient text-black border-transparent")}> <MessageSquareHeart className="mr-2 h-4 w-4" /> Assistant & Intelligence </Button>
+                <Button onClick={() => setActiveTrendsFilter('platform')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeTrendsFilter === 'platform' && "pill-gradient text-black border-transparent")}> <Layers className="mr-2 h-4 w-4" /> Platform & Infrastructure </Button>
+                <Button onClick={() => setActiveTrendsFilter('ops')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeTrendsFilter === 'ops' && "pill-gradient text-black border-transparent")}> <BarChart className="mr-2 h-4 w-4" /> Analytics & Operations </Button>
+                <Button onClick={() => setActiveTrendsFilter('data')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0 border-accent text-white", activeTrendsFilter === 'data' && "pill-gradient text-black border-transparent")}> <Database className="mr-2 h-4 w-4" /> Data & Growth </Button>
             </div>
             <ContentCarousel
               key="trends-updates-voice-carousel"
@@ -347,5 +393,3 @@ export default function VoiceAiPage() {
     </div>
   );
 }
-
-    
