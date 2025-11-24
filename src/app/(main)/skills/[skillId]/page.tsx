@@ -70,11 +70,11 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
             {isVisualGeneration ? (
-                <>
-                    <h1 className="font-wordmark text-7xl md:text-8xl" style={{...titleStyle, lineHeight: 1}}>Video</h1>
-                    <h1 className="font-wordmark text-7xl md:text-8xl" style={{...titleStyle, lineHeight: 1}}>Generation</h1>
+                <div className="flex flex-col">
+                    <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Video</h1>
+                    <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Generation</h1>
                     <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
-                </>
+                </div>
             ) : (
                 <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
                     {skill.name}
