@@ -67,6 +67,13 @@ export default function VisualGenerationPage() {
         .visual-generation-page .border-accent {
             border-color: #f97316;
         }
+        .visual-generation-page .bg-primary {
+            background-color: #f97316;
+        }
+        .visual-generation-page .bg-primary:hover {
+            background-color: #f97316;
+            opacity: 0.9;
+        }
       `}</style>
       
        <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
