@@ -16,9 +16,8 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding') {
-    // This is handled by src/app/(main)/skills/vibecoding/page.tsx
-    // But as a fallback, we can prevent rendering this generic page for it.
+  if (skill.id === 'vibecoding' || skill.id === 'uiux') {
+    // These pages have dedicated files
     notFound();
   }
 
@@ -47,6 +46,19 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     // Fallback to just category notes if no specific skill notes found
     return categoryNotes.slice(0, 5); // Limit to 5 to avoid overwhelming the user
   }
+  
+  const titleStyle =
+    skill.id === 'voice-ai'
+      ? {
+          background: 'linear-gradient(to bottom, #FFFFFF 45%, #06b6d4 100%)',
+          WebkitBackgroundClip: 'text',
+          WebkitTextFillColor: 'transparent',
+        }
+      : {
+          background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)',
+          WebkitBackgroundClip: 'text',
+          WebkitTextFillColor: 'transparent',
+        };
 
   return (
     <div className="space-y-12">
@@ -60,7 +72,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-          <h1 className="text-6xl md:text-7xl font-wordmark" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
             {skill.name}
           </h1>
         </div>
