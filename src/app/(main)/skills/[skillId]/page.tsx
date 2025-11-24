@@ -8,6 +8,7 @@ import placeholderImages from '@/lib/placeholder-images.json';
 import React from 'react';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
 import type { Skill } from '@/lib/types';
+import { cn } from '@/lib/utils';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
   const resolvedParams = React.use(params);
@@ -17,7 +18,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai') {
     // These pages have dedicated files
     notFound();
   }
@@ -54,6 +55,8 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     WebkitTextFillColor: 'transparent',
   };
 
+  const isVisualGeneration = skill.id === 'visual-generation';
+
   return (
     <div className="space-y-12">
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
@@ -66,7 +69,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
+          <h1 className={cn("font-wordmark", isVisualGeneration ? "text-5xl md:text-6xl" : "text-6xl md:text-7xl")} style={titleStyle}>
             {skill.name}
           </h1>
         </div>
