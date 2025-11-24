@@ -137,6 +137,10 @@
     "genai": {
       "url": "https://picsum.photos/seed/406/800/600",
       "hint": "artificial intelligence"
+    },
+    "voice-ai": {
+      "url": "https://picsum.photos/seed/408/800/600",
+      "hint": "sound wave"
     }
   },
   "notes": {
@@ -687,6 +691,314 @@
     "uiux-trend-15": {
       "url": "https://picsum.photos/seed/907/600/400",
       "hint": "real-time collaboration"
+    },
+    "voice-beginner-1": {
+      "url": "https://picsum.photos/seed/1001/600/400",
+      "hint": "voice interface"
+    },
+    "voice-beginner-2": {
+      "url": "https://picsum.photos/seed/1002/600/400",
+      "hint": "robot assistant"
+    },
+    "voice-beginner-3": {
+      "url": "https://picsum.photos/seed/1003/600/400",
+      "hint": "cloud processing"
+    },
+    "voice-beginner-4": {
+      "url": "https://picsum.photos/seed/1004/600/400",
+      "hint": "api integration"
+    },
+    "voice-beginner-5": {
+      "url": "https://picsum.photos/seed/1005/600/400",
+      "hint": "call flow"
+    },
+    "voice-beginner-6": {
+      "url": "https://picsum.photos/seed/1006/600/400",
+      "hint": "phone number"
+    },
+    "voice-beginner-7": {
+      "url": "https://picsum.photos/seed/1007/600/400",
+      "hint": "server webhook"
+    },
+    "voice-beginner-8": {
+      "url": "https://picsum.photos/seed/1008/600/400",
+      "hint": "json code"
+    },
+    "voice-beginner-9": {
+      "url": "https://picsum.photos/seed/1009/600/400",
+      "hint": "audio waveform"
+    },
+    "voice-beginner-10": {
+      "url": "https://picsum.photos/seed/1010/600/400",
+      "hint": "speech synthesis"
+    },
+    "voice-beginner-11": {
+      "url": "https://picsum.photos/seed/1011/600/400",
+      "hint": "speed latency"
+    },
+    "voice-beginner-12": {
+      "url": "https://picsum.photos/seed/1012/600/400",
+      "hint": "customer support"
+    },
+    "voice-beginner-13": {
+      "url": "https://picsum.photos/seed/1013/600/400",
+      "hint": "dynamic data"
+    },
+    "voice-beginner-14": {
+      "url": "https://picsum.photos/seed/1014/600/400",
+      "hint": "marketing campaign"
+    },
+    "voice-beginner-15": {
+      "url": "https://picsum.photos/seed/1015/600/400",
+      "hint": "safety shield"
+    },
+    "voice-project-1": {
+      "url": "https://picsum.photos/seed/1016/600/400",
+      "hint": "front desk"
+    },
+    "voice-project-2": {
+      "url": "https://picsum.photos/seed/1017/600/400",
+      "hint": "calendar booking"
+    },
+    "voice-project-3": {
+      "url": "https://picsum.photos/seed/1018/600/400",
+      "hint": "spreadsheet automation"
+    },
+    "voice-project-4": {
+      "url": "https://picsum.photos/seed/1019/600/400",
+      "hint": "sales funnel"
+    },
+    "voice-project-5": {
+      "url": "https://picsum.photos/seed/1020/600/400",
+      "hint": "missed call"
+    },
+    "voice-project-6": {
+      "url": "https://picsum.photos/seed/1021/600/400",
+      "hint": "personalized gift"
+    },
+    "voice-project-7": {
+      "url": "https://picsum.photos/seed/1022/600/400",
+      "hint": "language translation"
+    },
+    "voice-project-8": {
+      "url": "https://picsum.photos/seed/1023/600/400",
+      "hint": "call transfer"
+    },
+    "voice-project-9": {
+      "url": "https://picsum.photos/seed/1024/600/400",
+      "hint": "data pipeline"
+    },
+    "voice-project-10": {
+      "url": "https://picsum.photos/seed/1025/600/400",
+      "hint": "dynamic content"
+    },
+    "voice-project-11": {
+      "url": "https://picsum.photos/seed/1026/600/400",
+      "hint": "call center"
+    },
+    "voice-tool-1": {
+      "url": "https://picsum.photos/seed/1027/600/400",
+      "hint": "voice platform"
+    },
+    "voice-tool-2": {
+      "url": "https://picsum.photos/seed/1028/600/400",
+      "hint": "automation workflow"
+    },
+    "voice-tool-3": {
+      "url": "https://picsum.photos/seed/1029/600/400",
+      "hint": "data storage"
+    },
+    "voice-tool-4": {
+      "url": "https://picsum.photos/seed/1030/600/400",
+      "hint": "audio transcription"
+    },
+    "voice-tool-5": {
+      "url": "https://picsum.photos/seed/1031/600/400",
+      "hint": "text to"
+    },
+    "voice-tool-6": {
+      "url": "https://picsum.photos/seed/1032/600/400",
+      "hint": "language model"
+    },
+    "voice-tool-7": {
+      "url": "https://picsum.photos/seed/1033/600/400",
+      "hint": "webhook integration"
+    },
+    "voice-tool-8": {
+      "url": "https://picsum.photos/seed/1034/600/400",
+      "hint": "http request"
+    },
+    "voice-tool-9": {
+      "url": "https://picsum.photos/seed/1035/600/400",
+      "hint": "api development"
+    },
+    "voice-tool-10": {
+      "url": "https://picsum.photos/seed/1036/600/400",
+      "hint": "cloud storage"
+    },
+    "voice-tool-11": {
+      "url": "https://picsum.photos/seed/1037/600/400",
+      "hint": "data dashboard"
+    },
+    "voice-tool-12": {
+      "url": "https://picsum.photos/seed/1038/600/400",
+      "hint": "crm software"
+    },
+    "voice-study-1": {
+      "url": "https://picsum.photos/seed/1039/600/400",
+      "hint": "tradesman tools"
+    },
+    "voice-study-2": {
+      "url": "https://picsum.photos/seed/1040/600/400",
+      "hint": "appointment reminder"
+    },
+    "voice-study-3": {
+      "url": "https://picsum.photos/seed/1041/600/400",
+      "hint": "clinic reception"
+    },
+    "voice-study-4": {
+      "url": "https://picsum.photos/seed/1042/600/400",
+      "hint": "high scale"
+    },
+    "voice-study-5": {
+      "url": "https://picsum.photos/seed/1043/600/400",
+      "hint": "call center"
+    },
+    "voice-study-6": {
+      "url": "https://picsum.photos/seed/1044/600/400",
+      "hint": "sales funnel"
+    },
+    "voice-study-7": {
+      "url": "https://picsum.photos/seed/1045/600/400",
+      "hint": "personalized marketing"
+    },
+    "voice-study-8": {
+      "url": "https://picsum.photos/seed/1046/600/400",
+      "hint": "customer history"
+    },
+    "voice-study-9": {
+      "url": "https://picsum.photos/seed/1047/600/400",
+      "hint": "call analytics"
+    },
+    "voice-study-10": {
+      "url": "https://picsum.photos/seed/1048/600/400",
+      "hint": "agent handoff"
+    },
+    "voice-community-1": {
+      "url": "https://picsum.photos/seed/1049/600/400",
+      "hint": "campaign template"
+    },
+    "voice-community-2": {
+      "url": "https://picsum.photos/seed/1050/600/400",
+      "hint": "lead funnel"
+    },
+    "voice-community-3": {
+      "url": "https://picsum.photos/seed/1051/600/400",
+      "hint": "webhook template"
+    },
+    "voice-community-4": {
+      "url": "https://picsum.photos/seed/1052/600/400",
+      "hint": "personalization pack"
+    },
+    "voice-community-5": {
+      "url": "https://picsum.photos/seed/1053/600/400",
+      "hint": "language template"
+    },
+    "voice-community-6": {
+      "url": "https://picsum.photos/seed/1054/600/400",
+      "hint": "pizza order"
+    },
+    "voice-community-7": {
+      "url": "https://picsum.photos/seed/1055/600/400",
+      "hint": "booking assistant"
+    },
+    "voice-community-8": {
+      "url": "https://picsum.photos/seed/1056/600/400",
+      "hint": "transfer cookbook"
+    },
+    "voice-community-9": {
+      "url": "https://picsum.photos/seed/1057/600/400",
+      "hint": "summary template"
+    },
+    "voice-community-10": {
+      "url": "https://picsum.photos/seed/1058/600/400",
+      "hint": "assistant export"
+    },
+    "voice-challenge-1": {
+      "url": "https://picsum.photos/seed/1059/600/400",
+      "hint": "receptionist challenge"
+    },
+    "voice-challenge-2": {
+      "url": "https://picsum.photos/seed/1060/600/400",
+      "hint": "outbound challenge"
+    },
+    "voice-challenge-3": {
+      "url": "https://picsum.photos/seed/1061/600/400",
+      "hint": "thank you"
+    },
+    "voice-challenge-4": {
+      "url": "https://picsum.photos/seed/1062/600/400",
+      "hint": "dynamic prompt"
+    },
+    "voice-challenge-5": {
+      "url": "https://picsum.photos/seed/1063/600/400",
+      "hint": "lead status"
+    },
+    "voice-challenge-6": {
+      "url": "https://picsum.photos/seed/1064/600/400",
+      "hint": "transcript summary"
+    },
+    "voice-challenge-7": {
+      "url": "https://picsum.photos/seed/1065/600/400",
+      "hint": "transient assistant"
+    },
+    "voice-challenge-8": {
+      "url": "https://picsum.photos/seed/1066/600/400",
+      "hint": "warm transfer"
+    },
+    "voice-challenge-9": {
+      "url": "https://picsum.photos/seed/1067/600/400",
+      "hint": "outbound campaign"
+    },
+    "voice-trend-1": {
+      "url": "https://picsum.photos/seed/1068/600/400",
+      "hint": "transient assistants"
+    },
+    "voice-trend-2": {
+      "url": "https://picsum.photos/seed/1069/600/400",
+      "hint": "dynamic variables"
+    },
+    "voice-trend-3": {
+      "url": "https://picsum.photos/seed/1070/600/400",
+      "hint": "no-code pipeline"
+    },
+    "voice-trend-4": {
+      "url": "https://picsum.photos/seed/1071/600/400",
+      "hint": "real-time llm"
+    },
+    "voice-trend-5": {
+      "url": "https://picsum.photos/seed/1072/600/400",
+      "hint": "natural speech"
+    },
+    "voice-trend-6": {
+      "url": "https://picsum.photos/seed/1073/600/400",
+      "hint": "call summaries"
+    },
+    "voice-trend-7": {
+      "url": "https://picsum.photos/seed/1074/600/400",
+      "hint": "rate limits"
+    },
+    "voice-trend-8": {
+      "url": "https://picsum.photos/seed/1075/600/400",
+      "hint": "scalable storage"
+    },
+    "voice-trend-9": {
+      "url": "https://picsum.photos/seed/1076/600/400",
+      "hint": "ethical compliance"
+    },
+    "voice-trend-10": {
+      "url": "https://picsum.photos/seed/1077/600/400",
+      "hint": "community templates"
     }
   }
 }

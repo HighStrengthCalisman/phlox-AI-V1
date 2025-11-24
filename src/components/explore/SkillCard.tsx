@@ -23,6 +23,8 @@ export function SkillCard({ skill }: SkillCardProps) {
       router.push(`/skills/vibecoding`);
     } else if (skill.id === 'uiux') {
       router.push('/skills/uiux');
+    } else if (skill.id === 'voice-ai') {
+      router.push('/skills/voice-ai');
     } else {
       router.push(`/skills/${skill.id}`);
     }
