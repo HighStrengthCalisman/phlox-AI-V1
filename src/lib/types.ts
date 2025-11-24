@@ -33,7 +33,7 @@ export type Skill = {
   id: string;
   name: string;
   description: string;
-  gradient: string;
+  gradient: { from: string; to: string };
   color: string;
 };
 
@@ -77,4 +77,3 @@ export const ALL_SKILLS = [
   'AI for E-Commerce',
   'AI for Everyday Life',
 ];
-

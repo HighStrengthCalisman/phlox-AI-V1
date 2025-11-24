@@ -7,10 +7,11 @@ import Image from 'next/image';
 import placeholderImages from '@/lib/placeholder-images.json';
 import React from 'react';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
+import type { Skill } from '@/lib/types';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
   const resolvedParams = React.use(params);
-  const skill = skills.find(s => s.id === resolvedParams.skillId);
+  const skill = skills.find(s => s.id === resolvedParams.skillId) as Skill | undefined;
 
   if (!skill) {
     notFound();
@@ -47,18 +48,11 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     return categoryNotes.slice(0, 5); // Limit to 5 to avoid overwhelming the user
   }
   
-  const titleStyle =
-    skill.id === 'voice-ai'
-      ? {
-          background: 'linear-gradient(to bottom, #FFFFFF 45%, #06b6d4 100%)',
-          WebkitBackgroundClip: 'text',
-          WebkitTextFillColor: 'transparent',
-        }
-      : {
-          background: 'linear-gradient(to bottom, #FFFFFF 45%, #3706EB 100%)',
-          WebkitBackgroundClip: 'text',
-          WebkitTextFillColor: 'transparent',
-        };
+  const titleStyle = {
+    background: `linear-gradient(to bottom, #FFFFFF 45%, ${skill.gradient.to} 100%)`,
+    WebkitBackgroundClip: 'text',
+    WebkitTextFillColor: 'transparent',
+  };
 
   return (
     <div className="space-y-12">
