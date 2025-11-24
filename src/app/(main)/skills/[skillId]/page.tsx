@@ -69,9 +69,14 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
             {skill.id === 'automation-generation' ? (
                <div className="flex flex-col" style={{lineHeight: '1'}}>
-                  <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Automation</h1>
-                  <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Generation</h1>
+                  <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Automation</h1>
+                  <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Generation</h1>
                </div>
+            ) : skill.id === 'visual-generation' ? (
+                 <div className="flex flex-col" style={{lineHeight: '1'}}>
+                    <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Video</h1>
+                    <h1 className="font-wordmark text-7xl md:text-8xl" style={titleStyle}>Generation</h1>
+                </div>
             ) : (
                 <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
                     {skill.name}
