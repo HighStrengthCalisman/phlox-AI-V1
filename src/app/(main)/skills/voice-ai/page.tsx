@@ -234,6 +234,7 @@ export default function VoiceAiPage() {
         }
         .voice-ai-page .bg-gradient-to-b.from-\\[rgba\\(131\\,97\\,255\\,0\\.5\\)\\] {
             --tw-gradient-from: rgb(45 212 191 / 0.5);
+            background-image: linear-gradient(to bottom, var(--tw-gradient-from), var(--tw-gradient-to));
         }
         .voice-ai-page .to-\\[rgba\\(55\\,6\\,235\\,0\\.5\\)\\] {
             --tw-gradient-to: rgb(45 212 191 / 0.5);
@@ -393,3 +394,5 @@ export default function VoiceAiPage() {
     </div>
   );
 }
+
+    
