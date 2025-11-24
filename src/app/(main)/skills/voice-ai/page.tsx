@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import Image from 'next/image';
@@ -73,25 +74,17 @@ const miniProjectsSubCategories: { [key: string]: string[] } = {
 
 const toolsNeededSubCategories: { [key: string]: string[] } = {
     core: [
-        'VAPI or Retell (voice agent provider)',
-        'Automation tools — Make.com or Zapier',
-        'Lead storage — Google Sheets / CSV / CRM',
+        'VAPI', 'Retell AI', 'Make.com', 'Zapier', 'Google Sheets', 'CSV', 'HubSpot', 'Airtable', 'Notion', 'Salesforce'
     ],
     services: [
-        'Transcription — Deepgram',
-        'TTS — 11Labs / PlayHT',
-        'LLMs — GPT/OpenAI',
+        'Deepgram (STT)', '11Labs (TTS)', 'PlayHT (TTS)', 'OpenAI GPT models'
     ],
     essentials: [
-        'Webhook endpoints (Make, Node, Python, serverless)',
-        'HTTP tools for POST triggers',
-        'JSON editor / Postman',
+        'Webhook.site', 'Pipedream', 'Postman', 'Insomnia', 'VS Code JSON Editor'
     ],
     scaling: [
-        'Call recording storage (S3/Cloud)',
-        'Dashboarding (Sheets → Looker/Datastudio)',
-        'CRM integrations (HubSpot / Airtable / Notion / Salesforce)',
-    ],
+        'Amazon S3 (call recordings)', 'Google Cloud Storage', 'Looker Studio', 'Google Data Studio', 'Airtable Interfaces', 'HubSpot Reports'
+    ]
 };
 
 const caseStudiesSubCategories: { [key: string]: string[] } = {
@@ -189,12 +182,19 @@ export default function VoiceAiPage() {
   const [activeTrendsFilter, setActiveTrendsFilter] = useState<TrendsFilter>('all');
 
   const getNotesForCategory = (category: string, filter: string, subCategories: { [key:string]: string[] } ) => {
-    const allNotes = notes.filter(note => note.category === category);
-    if (filter === 'all') {
-      return allNotes;
+    const allNotes = notes.filter(note => note.category === category && note.subCategory === filter);
+     if (filter === 'all') {
+      return notes.filter(note => note.category === category);
     }
-    const titles = subCategories[filter as keyof typeof subCategories] || [];
-    return allNotes.filter(note => titles.includes(note.title));
+    return allNotes;
+  }
+
+  const getFilteredToolsCourses = () => {
+    const allToolsCourses = courses.filter(course => course.category === 'tools-needed-voice');
+    if (activeToolsFilter === 'all') {
+      return allToolsCourses;
+    }
+    return allToolsCourses.filter(course => course.toolCategory === activeToolsFilter);
   }
   
   return (
@@ -265,13 +265,11 @@ export default function VoiceAiPage() {
                 <Button onClick={() => setActiveToolsFilter('essentials')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'essentials' && "bg-primary text-primary-foreground")}> <Wrench className="mr-2 h-4 w-4" /> Dev / No-Code Essentials </Button>
                 <Button onClick={() => setActiveToolsFilter('scaling')} variant="outline" className={cn("h-10 rounded-full flex-shrink-0", activeToolsFilter === 'scaling' && "bg-primary text-primary-foreground")}> <TrendingUp className="mr-2 h-4 w-4" /> Optional / Analytics & Scaling </Button>
             </div>
-          <ContentCarousel
-            key="tools-needed-voice-carousel"
-            title=""
-            items={getNotesForCategory('tools-needed-voice', activeToolsFilter, toolsNeededSubCategories)}
-            itemType="note"
-            selectedSkills={['Voice AI']}
-          />
+            <CircleCardCarousel
+              key="tools-needed-voice-carousel"
+              title=""
+              courses={getFilteredToolsCourses()}
+            />
         </section>
 
         <section>
