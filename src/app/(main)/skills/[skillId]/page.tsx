@@ -55,6 +55,10 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     WebkitTextFillColor: 'transparent',
   };
 
+  const isAutomationGeneration = skill.id === 'automation-generation';
+  const isContentWriting = skill.id === 'content-writing';
+
+
   return (
     <div className="space-y-12">
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
@@ -67,9 +71,21 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-            <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
+            {isAutomationGeneration ? (
+              <div className="flex flex-col" style={{lineHeight: '1'}}>
+                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Automation</h1>
+                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Generation</h1>
+              </div>
+            ) : isContentWriting ? (
+              <div className="flex flex-col" style={{lineHeight: '1'}}>
+                <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Content Writing</h1>
+                <h2 className="font-wordmark text-4xl md:text-5xl" style={titleStyle}>with AI</h2>
+              </div>
+            ) : (
+               <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
                 {skill.name}
             </h1>
+            )}
         </div>
       </div>
 
