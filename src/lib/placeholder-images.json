@@ -319,6 +319,66 @@
     "vg-tool-29": {
       "url": "https://picsum.photos/seed/1229/200/200",
       "hint": "storage drive"
+    },
+    "ag-tool-1": {
+      "url": "https://picsum.photos/seed/1501/200/200",
+      "hint": "automation"
+    },
+    "ag-tool-2": {
+      "url": "https://picsum.photos/seed/1502/200/200",
+      "hint": "nodes"
+    },
+    "ag-tool-3": {
+      "url": "https://picsum.photos/seed/1503/200/200",
+      "hint": "ai model"
+    },
+    "ag-tool-4": {
+      "url": "https://picsum.photos/seed/1504/200/200",
+      "hint": "spreadsheet"
+    },
+    "ag-tool-5": {
+      "url": "https://picsum.photos/seed/1505/200/200",
+      "hint": "cloud drive"
+    },
+    "ag-tool-6": {
+      "url": "https://picsum.photos/seed/1506/200/200",
+      "hint": "calendar icon"
+    },
+    "ag-tool-7": {
+      "url": "https://picsum.photos/seed/1507/200/200",
+      "hint": "database table"
+    },
+    "ag-tool-8": {
+      "url": "https://picsum.photos/seed/1508/200/200",
+      "hint": "notes icon"
+    },
+    "ag-tool-9": {
+      "url": "https://picsum.photos/seed/1509/200/200",
+      "hint": "chat app"
+    },
+    "ag-tool-10": {
+      "url": "https://picsum.photos/seed/1510/200/200",
+      "hint": "api code"
+    },
+    "ag-tool-11": {
+      "url": "https://picsum.photos/seed/1511/200/200",
+      "hint": "authentication lock"
+    },
+    "ag-tool-12": {
+      "url": "https://picsum.photos/seed/1512/200/200",
+      "hint": "json code"
+    },
+    "ag-tool-13": {
+      "url": "https://picsum.photos/seed/1513/200/200",
+      "hint": "webhook icon"
+    },
+    "ag-tool-14": {
+      "url": "https://picsum.photos/seed/1514/200/200",
+      "hint": "text parsing"
+    },
+    "ag-tool-15": {
+      "url": "https://picsum.photos/seed/1515/200/200",
+      "hint": "binary code"
     }
   },
   "skills": {
@@ -361,6 +421,10 @@
     "visual-generation": {
       "url": "https://picsum.photos/seed/409/800/600",
       "hint": "video generation"
+    },
+    "automation-generation": {
+      "url": "https://picsum.photos/seed/410/800/600",
+      "hint": "workflow automation"
     }
   },
   "notes": {
@@ -1799,6 +1863,266 @@
     "vg-trend-21": {
       "url": "https://picsum.photos/seed/1432/600/400",
       "hint": "ai film"
+    },
+    "ag-beginner-1": {
+      "url": "https://picsum.photos/seed/1601/600/400",
+      "hint": "automation platform"
+    },
+    "ag-beginner-2": {
+      "url": "https://picsum.photos/seed/1602/600/400",
+      "hint": "ai no-code"
+    },
+    "ag-beginner-3": {
+      "url": "https://picsum.photos/seed/1603/600/400",
+      "hint": "workflow overview"
+    },
+    "ag-beginner-4": {
+      "url": "https://picsum.photos/seed/1604/600/400",
+      "hint": "building blocks"
+    },
+    "ag-beginner-5": {
+      "url": "https://picsum.photos/seed/1605/600/400",
+      "hint": "api key"
+    },
+    "ag-beginner-6": {
+      "url": "https://picsum.photos/seed/1606/600/400",
+      "hint": "automation trigger"
+    },
+    "ag-beginner-7": {
+      "url": "https://picsum.photos/seed/1607/600/400",
+      "hint": "cost structure"
+    },
+    "ag-beginner-8": {
+      "url": "https://picsum.photos/seed/1608/600/400",
+      "hint": "ui dashboard"
+    },
+    "ag-beginner-9": {
+      "url": "https://picsum.photos/seed/1609/600/400",
+      "hint": "app communication"
+    },
+    "ag-beginner-10": {
+      "url": "https://picsum.photos/seed/1610/600/400",
+      "hint": "data types"
+    },
+    "ag-beginner-11": {
+      "url": "https://picsum.photos/seed/1611/600/400",
+      "hint": "data structures"
+    },
+    "ag-beginner-12": {
+      "url": "https://picsum.photos/seed/1612/600/400",
+      "hint": "module inputs"
+    },
+    "ag-beginner-13": {
+      "url": "https://picsum.photos/seed/1613/600/400",
+      "hint": "debugging code"
+    },
+    "ag-beginner-14": {
+      "url": "https://picsum.photos/seed/1614/600/400",
+      "hint": "search records"
+    },
+    "ag-beginner-15": {
+      "url": "https://picsum.photos/seed/1615/600/400",
+      "hint": "http get"
+    },
+    "ag-beginner-16": {
+      "url": "https://picsum.photos/seed/1616/600/400",
+      "hint": "data filters"
+    },
+    "ag-beginner-17": {
+      "url": "https://picsum.photos/seed/1617/600/400",
+      "hint": "data routers"
+    },
+    "ag-beginner-18": {
+      "url": "https://picsum.photos/seed/1618/600/400",
+      "hint": "ai modules"
+    },
+    "ag-beginner-19": {
+      "url": "https://picsum.photos/seed/1619/600/400",
+      "hint": "scheduling triggers"
+    },
+    "ag-project-1": {
+      "url": "https://picsum.photos/seed/1620/600/400",
+      "hint": "youtube tracker"
+    },
+    "ag-project-2": {
+      "url": "https://picsum.photos/seed/1621/600/400",
+      "hint": "lead automation"
+    },
+    "ag-project-3": {
+      "url": "https://picsum.photos/seed/1622/600/400",
+      "hint": "text summarizer"
+    },
+    "ag-project-4": {
+      "url": "https://picsum.photos/seed/1623/600/400",
+      "hint": "whatsapp bot"
+    },
+    "ag-project-5": {
+      "url": "https://picsum.photos/seed/1624/600/400",
+      "hint": "text extractor"
+    },
+    "ag-study-1": {
+      "url": "https://picsum.photos/seed/1625/600/400",
+      "hint": "competitor tracker"
+    },
+    "ag-study-2": {
+      "url": "https://picsum.photos/seed/1626/600/400",
+      "hint": "ai chatbot"
+    },
+    "ag-study-3": {
+      "url": "https://picsum.photos/seed/1627/600/400",
+      "hint": "panic app"
+    },
+    "ag-study-4": {
+      "url": "https://picsum.photos/seed/1628/600/400",
+      "hint": "resume processing"
+    },
+    "ag-study-5": {
+      "url": "https://picsum.photos/seed/1629/600/400",
+      "hint": "lead research"
+    },
+    "ag-community-1": {
+      "url": "https://picsum.photos/seed/1630/600/400",
+      "hint": "community blueprints"
+    },
+    "ag-community-2": {
+      "url": "https://picsum.photos/seed/1631/600/400",
+      "hint": "shared workflows"
+    },
+    "ag-community-3": {
+      "url": "https://picsum.photos/seed/1632/600/400",
+      "hint": "whatsapp bots"
+    },
+    "ag-community-4": {
+      "url": "https://picsum.photos/seed/1633/600/400",
+      "hint": "agency templates"
+    },
+    "ag-community-5": {
+      "url": "https://picsum.photos/seed/1634/600/400",
+      "hint": "marketing automation"
+    },
+    "ag-community-6": {
+      "url": "https://picsum.photos/seed/1635/600/400",
+      "hint": "content pipelines"
+    },
+    "ag-community-7": {
+      "url": "https://picsum.photos/seed/1636/600/400",
+      "hint": "ai utilities"
+    },
+    "ag-community-8": {
+      "url": "https://picsum.photos/seed/1637/600/400",
+      "hint": "operations automation"
+    },
+    "ag-challenge-1": {
+      "url": "https://picsum.photos/seed/1638/600/400",
+      "hint": "webhook flow"
+    },
+    "ag-challenge-2": {
+      "url": "https://picsum.photos/seed/1639/600/400",
+      "hint": "form extraction"
+    },
+    "ag-challenge-3": {
+      "url": "https://picsum.photos/seed/1640/600/400",
+      "hint": "filters routers"
+    },
+    "ag-challenge-4": {
+      "url": "https://picsum.photos/seed/1641/600/400",
+      "hint": "ai summarizer"
+    },
+    "ag-challenge-5": {
+      "url": "https://picsum.photos/seed/1642/600/400",
+      "hint": "handle arrays"
+    },
+    "ag-challenge-6": {
+      "url": "https://picsum.photos/seed/1643/600/400",
+      "hint": "iterators aggregators"
+    },
+    "ag-challenge-7": {
+      "url": "https://picsum.photos/seed/1644/600/400",
+      "hint": "merge apis"
+    },
+    "ag-challenge-8": {
+      "url": "https://picsum.photos/seed/1645/600/400",
+      "hint": "regex extraction"
+    },
+    "ag-challenge-9": {
+      "url": "https://picsum.photos/seed/1646/600/400",
+      "hint": "debug modules"
+    },
+    "ag-challenge-10": {
+      "url": "https://picsum.photos/seed/1647/600/400",
+      "hint": "content generator"
+    },
+    "ag-challenge-11": {
+      "url": "https://picsum.photos/seed/1648/600/400",
+      "hint": "custom api"
+    },
+    "ag-challenge-12": {
+      "url": "https://picsum.photos/seed/1649/600/400",
+      "hint": "binary workflow"
+    },
+    "ag-challenge-13": {
+      "url": "https://picsum.photos/seed/1650/600/400",
+      "hint": "error handling"
+    },
+    "ag-challenge-14": {
+      "url": "https://picsum.photos/seed/1651/600/400",
+      "hint": "crud automation"
+    },
+    "ag-challenge-15": {
+      "url": "https://picsum.photos/seed/1652/600/400",
+      "hint": "zapier replacement"
+    },
+    "ag-challenge-16": {
+      "url": "https://picsum.photos/seed/1653/600/400",
+      "hint": "autonomous agent"
+    },
+    "ag-trend-1": {
+      "url": "https://picsum.photos/seed/1654/600/400",
+      "hint": "llm workflows"
+    },
+    "ag-trend-2": {
+      "url": "https://picsum.photos/seed/1655/600/400",
+      "hint": "agent automations"
+    },
+    "ag-trend-3": {
+      "url": "https://picsum.photos/seed/1656/600/400",
+      "hint": "prompt chaining"
+    },
+    "ag-trend-4": {
+      "url": "https://picsum.photos/seed/1657/600/400",
+      "hint": "ai research"
+    },
+    "ag-trend-5": {
+      "url": "https://picsum.photos/seed/1658/600/400",
+      "hint": "native modules"
+    },
+    "ag-trend-6": {
+      "url": "https://picsum.photos/seed/1659/600/400",
+      "hint": "open-source tool"
+    },
+    "ag-trend-7": {
+      "url": "https://picsum.photos/seed/1660/600/400",
+      "hint": "zapier alternative"
+    },
+    "ag-trend-8": {
+      "url": "https://picsum.photos/seed/1661/600/400",
+      "hint": "automation agency"
+    },
+    "ag-trend-9": {
+      "url": "https://picsum.photos/seed/1662/600/400",
+      "hint": "core operation"
+    },
+    "ag-trend-10": {
+      "url": "https://picsum.photos/seed/1663/600/400",
+      "hint": "freelancer demand"
+    },
+    "ag-trend-11": {
+      "url": "https://picsum.photos/seed/1664/600/400",
+      "hint": "universal api"
+    },
+    "ag-trend-12": {
+      "url": "https://picsum.photos/seed/1665/600/400",
+      "hint": "automation budget"
     }
   }
 }
