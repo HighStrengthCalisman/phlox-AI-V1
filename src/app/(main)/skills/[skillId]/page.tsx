@@ -85,7 +85,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
               </div>
             ) : isMarketingAds ? (
                 <div className="flex flex-col" style={{lineHeight: '1'}}>
-                    <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>AI for Marketing</h1>
+                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>AI for Marketing</h1>
                     <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>& Ads</h1>
                 </div>
             ) : (
