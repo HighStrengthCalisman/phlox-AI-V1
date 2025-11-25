@@ -467,6 +467,74 @@
     "cw-tool-22": {
       "url": "https://picsum.photos/seed/1722/200/200",
       "hint": "audio transcript"
+    },
+    "ma-tool-1": {
+      "url": "https://picsum.photos/seed/2001/200/200",
+      "hint": "landing page"
+    },
+    "ma-tool-2": {
+      "url": "https://picsum.photos/seed/2002/200/200",
+      "hint": "ad copy"
+    },
+    "ma-tool-3": {
+      "url": "https://picsum.photos/seed/2003/200/200",
+      "hint": "custom gpt"
+    },
+    "ma-tool-4": {
+      "url": "https://picsum.photos/seed/2004/200/200",
+      "hint": "voice control"
+    },
+    "ma-tool-5": {
+      "url": "https://picsum.photos/seed/2005/200/200",
+      "hint": "language model"
+    },
+    "ma-tool-6": {
+      "url": "https://picsum.photos/seed/2006/200/200",
+      "hint": "meta logo"
+    },
+    "ma-tool-7": {
+      "url": "https://picsum.photos/seed/2007/200/200",
+      "hint": "budget test"
+    },
+    "ma-tool-8": {
+      "url": "https://picsum.photos/seed/2008/200/200",
+      "hint": "creative upload"
+    },
+    "ma-tool-9": {
+      "url": "https://picsum.photos/seed/2009/200/200",
+      "hint": "image generator"
+    },
+    "ma-tool-10": {
+      "url": "https://picsum.photos/seed/2010/200/200",
+      "hint": "video generator"
+    },
+    "ma-tool-11": {
+      "url": "https://picsum.photos/seed/2011/200/200",
+      "hint": "script writer"
+    },
+    "ma-tool-12": {
+      "url": "https://picsum.photos/seed/2012/200/200",
+      "hint": "page host"
+    },
+    "ma-tool-13": {
+      "url": "https://picsum.photos/seed/2013/200/200",
+      "hint": "email marketing"
+    },
+    "ma-tool-14": {
+      "url": "https://picsum.photos/seed/2014/200/200",
+      "hint": "tracking analytics"
+    },
+    "ma-tool-15": {
+      "url": "https://picsum.photos/seed/2015/200/200",
+      "hint": "ogilvy ad"
+    },
+    "ma-tool-16": {
+      "url": "https://picsum.photos/seed/2016/200/200",
+      "hint": "schwartz framework"
+    },
+    "ma-tool-17": {
+      "url": "https://picsum.photos/seed/2017/200/200",
+      "hint": "swipe file"
     }
   },
   "skills": {
@@ -517,6 +585,10 @@
     "content-writing": {
       "url": "https://picsum.photos/seed/411/800/600",
       "hint": "writing on"
+    },
+    "marketing-ads": {
+      "url": "https://picsum.photos/seed/412/800/600",
+      "hint": "marketing chart"
     }
   },
   "notes": {
@@ -2527,6 +2599,186 @@
     "cw-trend-18": {
       "url": "https://picsum.photos/seed/1878/600/400",
       "hint": "content business"
+    },
+    "ma-beginner-1": {
+      "url": "https://picsum.photos/seed/2101/600/400",
+      "hint": "recurring revenue"
+    },
+    "ma-beginner-2": {
+      "url": "https://picsum.photos/seed/2102/600/400",
+      "hint": "ai advertising"
+    },
+    "ma-beginner-3": {
+      "url": "https://picsum.photos/seed/2103/600/400",
+      "hint": "simple scales"
+    },
+    "ma-beginner-4": {
+      "url": "https://picsum.photos/seed/2104/600/400",
+      "hint": "simple funnel"
+    },
+    "ma-beginner-5": {
+      "url": "https://picsum.photos/seed/2105/600/400",
+      "hint": "funnel structure"
+    },
+    "ma-beginner-6": {
+      "url": "https://picsum.photos/seed/2106/600/400",
+      "hint": "message consistency"
+    },
+    "ma-beginner-7": {
+      "url": "https://picsum.photos/seed/2107/600/400",
+      "hint": "realistic messaging"
+    },
+    "ma-beginner-8": {
+      "url": "https://picsum.photos/seed/2108/600/400",
+      "hint": "ad hierarchy"
+    },
+    "ma-beginner-9": {
+      "url": "https://picsum.photos/seed/2109/600/400",
+      "hint": "persuasion principles"
+    },
+    "ma-beginner-10": {
+      "url": "https://picsum.photos/seed/2110/600/400",
+      "hint": "long-form copy"
+    },
+    "ma-beginner-11": {
+      "url": "https://picsum.photos/seed/2111/600/400",
+      "hint": "322 method"
+    },
+    "ma-beginner-12": {
+      "url": "https://picsum.photos/seed/2112/600/400",
+      "hint": "gpt analysis"
+    },
+    "ma-beginner-13": {
+      "url": "https://picsum.photos/seed/2113/600/400",
+      "hint": "voice prompting"
+    },
+    "ma-beginner-14": {
+      "url": "https://picsum.photos/seed/2114/600/400",
+      "hint": "ai vibe"
+    },
+    "ma-beginner-15": {
+      "url": "https://picsum.photos/seed/2115/600/400",
+      "hint": "ogilvy principles"
+    },
+    "ma-beginner-16": {
+      "url": "https://picsum.photos/seed/2116/600/400",
+      "hint": "schwartz awareness"
+    },
+    "ma-beginner-17": {
+      "url": "https://picsum.photos/seed/2117/600/400",
+      "hint": "advertising rules"
+    },
+    "ma-project-1": {
+      "url": "https://picsum.photos/seed/2118/600/400",
+      "hint": "simple landing"
+    },
+    "ma-project-2": {
+      "url": "https://picsum.photos/seed/2119/600/400",
+      "hint": "ai copywriter"
+    },
+    "ma-project-3": {
+      "url": "https://picsum.photos/seed/2120/600/400",
+      "hint": "headline variations"
+    },
+    "ma-project-4": {
+      "url": "https://picsum.photos/seed/2121/600/400",
+      "hint": "primary text"
+    },
+    "ma-project-5": {
+      "url": "https://picsum.photos/seed/2122/600/400",
+      "hint": "email sequence"
+    },
+    "ma-project-6": {
+      "url": "https://picsum.photos/seed/2123/600/400",
+      "hint": "ogilvy style"
+    },
+    "ma-project-7": {
+      "url": "https://picsum.photos/seed/2124/600/400",
+      "hint": "schwartz style"
+    },
+    "ma-study-1": {
+      "url": "https://picsum.photos/seed/2125/600/400",
+      "hint": "academy funnel"
+    },
+    "ma-study-2": {
+      "url": "https://picsum.photos/seed/2126/600/400",
+      "hint": "322 method"
+    },
+    "ma-study-3": {
+      "url": "https://picsum.photos/seed/2127/600/400",
+      "hint": "classic styles"
+    },
+    "ma-study-4": {
+      "url": "https://picsum.photos/seed/2128/600/400",
+      "hint": "proven frameworks"
+    },
+    "ma-study-5": {
+      "url": "https://picsum.photos/seed/2129/600/400",
+      "hint": "real results"
+    },
+    "ma-community-1": {
+      "url": "https://picsum.photos/seed/2130/600/400",
+      "hint": "headline selection"
+    },
+    "ma-community-2": {
+      "url": "https://picsum.photos/seed/2131/600/400",
+      "hint": "ad legends"
+    },
+    "ma-community-3": {
+      "url": "https://picsum.photos/seed/2132/600/400",
+      "hint": "copywriting styles"
+    },
+    "ma-community-4": {
+      "url": "https://picsum.photos/seed/2133/600/400",
+      "hint": "funnel sharing"
+    },
+    "ma-challenge-1": {
+      "url": "https://picsum.photos/seed/2134/600/400",
+      "hint": "322 funnel"
+    },
+    "ma-challenge-2": {
+      "url": "https://picsum.photos/seed/2135/600/400",
+      "hint": "ogilvy funnel"
+    },
+    "ma-challenge-3": {
+      "url": "https://picsum.photos/seed/2136/600/400",
+      "hint": "schwartz funnel"
+    },
+    "ma-challenge-4": {
+      "url": "https://picsum.photos/seed/2137/600/400",
+      "hint": "diagnose ads"
+    },
+    "ma-challenge-5": {
+      "url": "https://picsum.photos/seed/2138/600/400",
+      "hint": "nurture set"
+    },
+    "ma-challenge-6": {
+      "url": "https://picsum.photos/seed/2139/600/400",
+      "hint": "budget funnel"
+    },
+    "ma-trend-1": {
+      "url": "https://picsum.photos/seed/2140/600/400",
+      "hint": "specialized gpts"
+    },
+    "ma-trend-2": {
+      "url": "https://picsum.photos/seed/2141/600/400",
+      "hint": "simple pages"
+    },
+    "ma-trend-3": {
+      "url": "https://picsum.photos/seed/2142/600/400",
+      "hint": "founder copywriting"
+    },
+    "ma-trend-4": {
+      "url": "https://picsum.photos/seed/2143/600/400",
+      "hint": "classic philosophies"
+    },
+    "ma-trend-5": {
+      "url": "https://picsum.photos/seed/2144/600/400",
+      "hint": "ai director"
+    },
+    "ma-trend-6": {
+      "url": "https://picsum.photos/seed/2145/600/400",
+      "hint": "cohesive funnels"
     }
   }
 }

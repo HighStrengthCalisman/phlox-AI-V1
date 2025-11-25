@@ -19,7 +19,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads') {
     // These pages have dedicated files
     notFound();
   }

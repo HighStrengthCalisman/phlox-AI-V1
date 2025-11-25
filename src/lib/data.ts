@@ -222,7 +222,7 @@ export const courses: Course[] = [
       { id: 'ag-tool-14', title: 'Regex / text parsing', toolCategory: 'services' },
       { id: 'ag-tool-15', title: 'Binary file handling', toolCategory: 'services' },
     ].map(tool => ({ ...tool, type: 'circle', category: 'tools-needed-ag', skill: 'Automation Generation' } as Course)),
-     ...[
+    ...[
       { id: 'cw-tool-1', title: 'ChatGPT', toolCategory: 'core-ai' },
       { id: 'cw-tool-2', title: 'ChatGPT Interface', toolCategory: 'core-ai' },
       { id: 'cw-tool-3', title: 'GPT Store', toolCategory: 'core-ai' },
@@ -246,6 +246,25 @@ export const courses: Course[] = [
       { id: 'cw-tool-21', title: 'Code execution sandbox', toolCategory: 'multimodal-tools' },
       { id: 'cw-tool-22', title: 'Audio-to-transcript', toolCategory: 'multimodal-tools' },
     ].map(tool => ({ ...tool, type: 'circle', category: 'tools-needed-cw', skill: 'Content Writing with AI' } as Course)),
+    ...[
+        { id: 'ma-tool-1', title: 'Simple LP Builder', toolCategory: 'landing-page' },
+        { id: 'ma-tool-2', title: '322 Ad Copywriter GPT', toolCategory: 'ai-copywriting' },
+        { id: 'ma-tool-3', title: 'Custom GPTs', toolCategory: 'ai-copywriting' },
+        { id: 'ma-tool-4', title: 'Apple Voice Control', toolCategory: 'ai-copywriting' },
+        { id: 'ma-tool-5', title: 'Advanced LLM', toolCategory: 'ai-copywriting' },
+        { id: 'ma-tool-6', title: 'Meta Ads', toolCategory: 'platforms' },
+        { id: 'ma-tool-7', title: 'Budget Testing Tools', toolCategory: 'platforms' },
+        { id: 'ma-tool-8', title: 'Creative Upload Tools', toolCategory: 'platforms' },
+        { id: 'ma-tool-9', title: 'AI Image Generators', toolCategory: 'creativity' },
+        { id: 'ma-tool-10', title: 'AI Video Generators', toolCategory: 'creativity' },
+        { id: 'ma-tool-11', title: 'AI Scriptwriters', toolCategory: 'creativity' },
+        { id: 'ma-tool-12', title: 'Landing Page Host', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-13', title: 'Email Marketing Software', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-14', title: 'Tracking & Analytics', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-15', title: 'Ogilvy Ads', toolCategory: 'research' },
+        { id: 'ma-tool-16', title: 'Eugene Schwartz Frameworks', toolCategory: 'research' },
+        { id: 'ma-tool-17', title: 'Swipe Files', toolCategory: 'research' },
+    ].map(tool => ({ ...tool, type: 'circle', category: 'tools-needed-marketing', skill: 'AI for Marketing & Ads' } as Course)),
 ];
 
 export const notes: Note[] = [
@@ -881,7 +900,7 @@ export const notes: Note[] = [
     { id: 'ag-trend-12', title: 'Increased automation budgets', category: 'trends-updates-ag', subCategory: 'industry' },
   ].map(note => ({ ...note, tags: ['Automation Generation'], price: 0, content: `Learn about ${note.title}` })),
   ...[
-    // Beginner Tutorials
+    // Content Writing
     { id: 'cw-beginner-1', title: 'ChatGPT: GPT-series overview', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
     { id: 'cw-beginner-2', title: 'ChatGPT: Multimodal inputs', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
     { id: 'cw-beginner-3', title: 'ChatGPT: Context-length + token concepts', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
@@ -891,20 +910,18 @@ export const notes: Note[] = [
     { id: 'cw-beginner-7', title: 'Claude: Artifacts window & Projects system', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
     { id: 'cw-beginner-8', title: 'Gemini: Google’s multimodal-first architecture', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
     { id: 'cw-beginner-9', title: 'Gemini: Family overview (Nano, Pro, Ultra)', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
-    { id: 'cw-beginner-10', title: 'Gemini: Workspace integration', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
+    { id: 'cw-beginner-10', title: 'Gemini: Integrated deeply with Google Workspace', category: 'beginner-tutorials-cw', subCategory: 'what-are-ai' },
     { id: 'cw-beginner-11', title: 'What is Prompt Engineering?', category: 'beginner-tutorials-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-beginner-12', title: 'Zero-shot, few-shot, system prompts', category: 'beginner-tutorials-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-beginner-13', title: 'Why AI hallucinates and how to prevent it', category: 'beginner-tutorials-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-beginner-14', title: 'How tokens work (cost, limits, structure)', category: 'beginner-tutorials-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-beginner-15', title: 'Linguistics: Syntax', category: 'beginner-tutorials-cw', subCategory: 'linguistics' },
     { id: 'cw-beginner-16', title: 'Linguistics: Semantics & Pragmatics', category: 'beginner-tutorials-cw', subCategory: 'linguistics' },
-    { id: 'cw-beginner-17', title: 'ChatGPT Interface: Custom instructions & Memory', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
-    { id: 'cw-beginner-18', title: 'Claude Interface: Artifacts & Extended Thinking', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
-    { id: 'cw-beginner-19', title: 'Gemini Interface: Multimodal input & Live voice', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
+    { id: 'cw-beginner-17', title: 'ChatGPT: Model dropdown, Custom instructions, Memory, GPT Store', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
+    { id: 'cw-beginner-18', title: 'Claude: Artifacts panel, Feature Preview, Extended Thinking, Projects', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
+    { id: 'cw-beginner-19', title: 'Gemini: Multimodal input, Live voice, Workspace integration', category: 'beginner-tutorials-cw', subCategory: 'interfaces' },
     { id: 'cw-beginner-20', title: 'Beginner Concepts: JSON & REST APIs', category: 'beginner-tutorials-cw', subCategory: 'data-workflow' },
     { id: 'cw-beginner-21', title: 'Beginner Concepts: Structured Prompts', category: 'beginner-tutorials-cw', subCategory: 'data-workflow' },
-
-    // Mini Projects
     { id: 'cw-project-1', title: 'Build a Spoken-English Mentor', category: 'mini-projects-cw', subCategory: 'writing-language' },
     { id: 'cw-project-2', title: 'Create a Prompt Library System', category: 'mini-projects-cw', subCategory: 'writing-language' },
     { id: 'cw-project-3', title: 'Text Summarizer Pipeline', category: 'mini-projects-cw', subCategory: 'writing-language' },
@@ -913,16 +930,12 @@ export const notes: Note[] = [
     { id: 'cw-project-6', title: 'Infographic Generator', category: 'mini-projects-cw', subCategory: 'creative' },
     { id: 'cw-project-7', title: 'Image/Video Breakdown Project', category: 'mini-projects-cw', subCategory: 'creative' },
     { id: 'cw-project-8', title: 'Voice-to-Document System', category: 'mini-projects-cw', subCategory: 'multimodal' },
-
-    // Case Studies
     { id: 'cw-study-1', title: 'Poor Prompt vs Good Prompt (ChatGPT)', category: 'case-studies-cw', subCategory: 'prompting' },
     { id: 'cw-study-2', title: 'Full App Built from PRD (Claude)', category: 'case-studies-cw', subCategory: 'app-dev' },
     { id: 'cw-study-3', title: 'Video Analysis & Script Writing (Gemini)', category: 'case-studies-cw', subCategory: 'video-analysis' },
     { id: 'cw-study-4', title: 'Data Cleaning → Dashboard Workflow', category: 'case-studies-cw', subCategory: 'data-workflow' },
     { id: 'cw-study-5', title: 'Long-Document Research', category: 'case-studies-cw', subCategory: 'doc-research' },
     { id: 'cw-study-6', title: 'Extended Reasoning Comparison', category: 'case-studies-cw', subCategory: 'reasoning' },
-
-    // Community Creations
     { id: 'cw-community-1', title: 'ChatGPT Teacher Mode', category: 'community-creations-cw', subCategory: 'prompt-libraries' },
     { id: 'cw-community-2', title: 'Claude Structured Prompt Patterns', category: 'community-creations-cw', subCategory: 'prompt-libraries' },
     { id: 'cw-community-3', title: 'Gemini Vision Prompts', category: 'community-creations-cw', subCategory: 'prompt-libraries' },
@@ -935,8 +948,6 @@ export const notes: Note[] = [
     { id: 'cw-community-10', title: 'Research automation', category: 'community-creations-cw', subCategory: 'workflow-templates' },
     { id: 'cw-community-11', title: 'Content generation pipelines', category: 'community-creations-cw', subCategory: 'workflow-templates' },
     { id: 'cw-community-12', title: 'AI-powered editors', category: 'community-creations-cw', subCategory: 'workflow-templates' },
-
-    // Skill Challenges
     { id: 'cw-challenge-1', title: 'Rebuild the same prompt for all 3 models', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-challenge-2', title: 'Compare how each model responds', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-challenge-3', title: 'Optimize for best performance', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
@@ -946,12 +957,10 @@ export const notes: Note[] = [
     { id: 'cw-challenge-7', title: 'Upload an image to Gemini → analyze', category: 'skill-challenges-cw', subCategory: 'multimodal' },
     { id: 'cw-challenge-8', title: 'Upload description to Midjourney → design', category: 'skill-challenges-cw', subCategory: 'multimodal' },
     { id: 'cw-challenge-9', title: 'Upload output to Claude → build interaction', category: 'skill-challenges-cw', subCategory: 'multimodal' },
-    { id: 'cw-challenge-10', title: 'Solve 5 logic puzzles with all models', category: 'skill-challenges-cw', subCategory: 'reasoning' },
+    { id: 'cw-challenge-10', title: 'Solve 5 logic puzzles', category: 'skill-challenges-cw', subCategory: 'reasoning' },
     { id: 'cw-challenge-11', title: 'Write a story using ChatGPT', category: 'skill-challenges-cw', subCategory: 'creativity' },
     { id: 'cw-challenge-12', title: 'Ask Claude to build the book cover', category: 'skill-challenges-cw', subCategory: 'creativity' },
     { id: 'cw-challenge-13', title: 'Ask Gemini to turn it into a visual storyboard', category: 'skill-challenges-cw', subCategory: 'creativity' },
-
-    // Trends & Updates
     { id: 'cw-trend-1', title: 'ChatGPT: improved reasoning + multimodal + agents', category: 'trends-updates-cw', subCategory: 'model-evolution' },
     { id: 'cw-trend-2', title: 'Claude: best at coding + long reasoning', category: 'trends-updates-cw', subCategory: 'model-evolution' },
     { id: 'cw-trend-3', title: 'Gemini: strongest for image/video understanding', category: 'trends-updates-cw', subCategory: 'model-evolution' },
@@ -971,6 +980,54 @@ export const notes: Note[] = [
     { id: 'cw-trend-17', title: 'AI in research & academia', category: 'trends-updates-cw', subCategory: 'industry-impact' },
     { id: 'cw-trend-18', title: 'AI for content businesses', category: 'trends-updates-cw', subCategory: 'industry-impact' },
   ].map(note => ({ ...note, tags: ['Content Writing', 'AI'], price: 0, content: `Learn about ${note.title}` })),
+  // Marketing & Ads
+  ...[
+    { id: 'ma-beginner-1', title: 'How AI enables 5-figure/month recurring revenue', category: 'beginner-tutorials-marketing', subCategory: 'intro' },
+    { id: 'ma-beginner-2', title: 'Using AI for landing pages, ads, creatives, emails', category: 'beginner-tutorials-marketing', subCategory: 'intro' },
+    { id: 'ma-beginner-3', title: 'Principle: Simple scales. Complex fails.', category: 'beginner-tutorials-marketing', subCategory: 'intro' },
+    { id: 'ma-beginner-4', title: 'Why simple funnels outperform over-designed ones', category: 'beginner-tutorials-marketing', subCategory: 'intro' },
+    { id: 'ma-beginner-5', title: 'Structure: Landing Page → Ad Copy → Creative → Email → Scaling', category: 'beginner-tutorials-marketing', subCategory: 'funnel' },
+    { id: 'ma-beginner-6', title: 'Importance of message consistency end-to-end', category: 'beginner-tutorials-marketing', subCategory: 'funnel' },
+    { id: 'ma-beginner-7', title: 'Expectations vs outcomes: how to set realistic messaging', category: 'beginner-tutorials-marketing', subCategory: 'funnel' },
+    { id: 'ma-beginner-8', title: 'Ad hierarchy: Headline, Primary text, Creative, Landing page', category: 'beginner-tutorials-marketing', subCategory: 'conversion' },
+    { id: 'ma-beginner-9', title: 'Principles: persuasion, clarity, proof, positioning', category: 'beginner-tutorials-marketing', subCategory: 'conversion' },
+    { id: 'ma-beginner-10', title: 'How long-form copy educates → converts', category: 'beginner-tutorials-marketing', subCategory: 'conversion' },
+    { id: 'ma-beginner-11', title: 'Explanation of the 322 Method', category: 'beginner-tutorials-marketing', subCategory: 'copywriting' },
+    { id: 'ma-beginner-12', title: 'How GPT analyzes landing pages for direction', category: 'beginner-tutorials-marketing', subCategory: 'copywriting' },
+    { id: 'ma-beginner-13', title: 'How to drive AI using conversational/voice prompting', category: 'beginner-tutorials-marketing', subCategory: 'copywriting' },
+    { id: 'ma-beginner-14', title: 'Getting AI to "understand your vibe"', category: 'beginner-tutorials-marketing', subCategory: 'copywriting' },
+    { id: 'ma-beginner-15', title: 'David Ogilvy’s principles', category: 'beginner-tutorials-marketing', subCategory: 'classic' },
+    { id: 'ma-beginner-16', title: 'Eugene Schwartz’s levels of awareness', category: 'beginner-tutorials-marketing', subCategory: 'classic' },
+    { id: 'ma-beginner-17', title: 'Rules: clarity, specificity, simplicity, proof, research', category: 'beginner-tutorials-marketing', subCategory: 'classic' },
+    { id: 'ma-project-1', title: 'Build a Simple Landing Page', category: 'mini-projects-marketing', subCategory: 'landing-page' },
+    { id: 'ma-project-2', title: 'Feed a Landing Page Into an AI Copywriter', category: 'mini-projects-marketing', subCategory: 'ai-copywriting' },
+    { id: 'ma-project-3', title: 'Generate 10 Headline Variations', category: 'mini-projects-marketing', subCategory: 'ai-copywriting' },
+    { id: 'ma-project-4', title: 'Generate Long-Form Primary Text', category: 'mini-projects-marketing', subCategory: 'ai-copywriting' },
+    { id: 'ma-project-5', title: 'Build the Email Sequence', category: 'mini-projects-marketing', subCategory: 'email-sequence' },
+    { id: 'ma-project-6', title: 'Rewrite Ads in Ogilvy Style', category: 'mini-projects-marketing', subCategory: 'classic-ads' },
+    { id: 'ma-project-7', title: 'Rewrite Ads in Eugene Schwartz Style', category: 'mini-projects-marketing', subCategory: 'classic-ads' },
+    { id: 'ma-study-1', title: 'Disruptor Academy Funnel', category: 'case-studies-marketing', subCategory: 'disruptor-academy' },
+    { id: 'ma-study-2', title: '322 Method Execution', category: 'case-studies-marketing', subCategory: '322-method' },
+    { id: 'ma-study-3', title: 'Classic Advertising Styles', category: 'case-studies-marketing', subCategory: 'classic-styles' },
+    { id: 'ma-study-4', title: 'Rebuilding Proven Framework Messaging', category: 'case-studies-marketing', subCategory: 'proven-frameworks' },
+    { id: 'ma-study-5', title: 'Real Ad Account Results', category: 'case-studies-marketing', subCategory: 'real-results' },
+    { id: 'ma-community-1', title: 'Comment-Based Headline Selection', category: 'community-creations-marketing', subCategory: 'headline-selection' },
+    { id: 'ma-community-2', title: 'Public Suggestion List for “Ad Legends”', category: 'community-creations-marketing', subCategory: 'ad-legends' },
+    { id: 'ma-community-3', title: 'Expanded Copywriting Styles', category: 'community-creations-marketing', subCategory: 'copywriting-styles' },
+    { id: 'ma-community-4', title: 'Funnel Sharing & Replication', category: 'community-creations-marketing', subCategory: 'funnel-sharing' },
+    { id: 'ma-challenge-1', title: 'Build the Full 322 Funnel', category: 'skill-challenges-marketing', subCategory: '322-funnel' },
+    { id: 'ma-challenge-2', title: 'Rewrite Entire Funnel in Ogilvy Style', category: 'skill-challenges-marketing', subCategory: 'ogilvy-style' },
+    { id: 'ma-challenge-3', title: 'Rewrite Funnel in Schwartz Style', category: 'skill-challenges-marketing', subCategory: 'schwartz-style' },
+    { id: 'ma-challenge-4', title: 'Diagnose Bad Ads', category: 'skill-challenges-marketing', subCategory: 'diagnose-ads' },
+    { id: 'ma-challenge-5', title: 'Build a 5-Email Nurture Set', category: 'skill-challenges-marketing', subCategory: 'nurture-set' },
+    { id: 'ma-challenge-6', title: 'Run Funnel With $5/day', category: 'skill-challenges-marketing', subCategory: 'budget-funnel' },
+    { id: 'ma-trend-1', title: 'Rise of AI-Specialized GPTs', category: 'trends-updates-marketing', subCategory: 'specialized-gpts' },
+    { id: 'ma-trend-2', title: 'Simple Landing Pages Dominate', category: 'trends-updates-marketing', subCategory: 'simple-landing-pages' },
+    { id: 'ma-trend-3', title: 'Founder-Style Copywriting Surge', category: 'trends-updates-marketing', subCategory: 'founder-copywriting' },
+    { id: 'ma-trend-4', title: 'Revival of Classic Ad Philosophies', category: 'trends-updates-marketing', subCategory: 'classic-philosophies' },
+    { id: 'ma-trend-5', title: 'AI as Creative Director', category: 'trends-updates-marketing', subCategory: 'ai-creative-director' },
+    { id: 'ma-trend-6', title: 'Fully Cohesive Funnels Becoming the Norm', category: 'trends-updates-marketing', subCategory: 'cohesive-funnels' },
+  ].map(note => ({ ...note, tags: ['AI for Marketing & Ads'], price: 0, content: `Learn about ${note.title}` })),
 ].flat();
 
 
