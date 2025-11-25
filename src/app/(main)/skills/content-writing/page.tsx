@@ -98,7 +98,7 @@ export default function ContentWritingPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
            <div className="flex flex-col" style={{lineHeight: '1'}}>
-              <h1 className="font-wordmark text-6xl md:text-7xl" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #22c55e 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Content Writing</h1>
+              <h1 className="font-wordmark text-5xl md:text-6xl" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #22c55e 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>Content Writing</h1>
               <h2 className="font-wordmark text-5xl md:text-6xl" style={{ background: 'linear-gradient(to bottom, #FFFFFF 45%, #22c55e 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent' }}>with AI</h2>
            </div>
         </div>
@@ -236,3 +236,5 @@ export default function ContentWritingPage() {
     </div>
   );
 }
+
+    
