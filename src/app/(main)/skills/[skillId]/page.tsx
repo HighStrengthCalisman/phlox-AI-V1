@@ -1,4 +1,5 @@
 
+
 'use client';
 
 import { notFound } from 'next/navigation';
@@ -18,7 +19,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing') {
     // These pages have dedicated files
     notFound();
   }
@@ -78,7 +79,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
               </div>
             ) : isContentWriting ? (
               <div className="flex flex-col" style={{lineHeight: '1'}}>
-                <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Content Writing</h1>
+                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Content Writing</h1>
                 <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
               </div>
             ) : (
