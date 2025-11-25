@@ -58,6 +58,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
 
   const isAutomationGeneration = skill.id === 'automation-generation';
   const isContentWriting = skill.id === 'content-writing';
+  const isMarketingAds = skill.id === 'marketing-ads';
 
 
   return (
@@ -79,9 +80,14 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
               </div>
             ) : isContentWriting ? (
               <div className="flex flex-col" style={{lineHeight: '1'}}>
-                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Content Writing</h1>
+                <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Content Writing</h1>
                 <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
               </div>
+            ) : isMarketingAds ? (
+                <div className="flex flex-col" style={{lineHeight: '1'}}>
+                    <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>AI for Marketing</h1>
+                    <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>& Ads</h1>
+                </div>
             ) : (
                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
                 {skill.name}
