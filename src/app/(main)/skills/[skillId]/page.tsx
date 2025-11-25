@@ -79,7 +79,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
             ) : isContentWriting ? (
               <div className="flex flex-col" style={{lineHeight: '1'}}>
                 <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Content Writing</h1>
-                <h2 className="font-wordmark text-4xl md:text-5xl" style={titleStyle}>with AI</h2>
+                <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
               </div>
             ) : (
                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
