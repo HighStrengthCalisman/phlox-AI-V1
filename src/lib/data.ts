@@ -255,16 +255,33 @@ export const courses: Course[] = [
         { id: 'ma-tool-6', title: 'Meta Ads', toolCategory: 'platforms' },
         { id: 'ma-tool-7', title: 'Budget Testing Tools', toolCategory: 'platforms' },
         { id: 'ma-tool-8', title: 'Creative Upload Tools', toolCategory: 'platforms' },
-        { id: 'ma-tool-9', title: 'AI Image Generators', toolCategory: 'creativity' },
-        { id: 'ma-tool-10', title: 'AI Video Generators', toolCategory: 'creativity' },
-        { id: 'ma-tool-11', title: 'AI Scriptwriters', toolCategory: 'creativity' },
-        { id: 'ma-tool-12', title: 'Landing Page Host', toolCategory: 'infrastructure' },
-        { id: 'ma-tool-13', title: 'Email Marketing Software', toolCategory: 'infrastructure' },
-        { id: 'ma-tool-14', title: 'Tracking & Analytics', toolCategory: 'infrastructure' },
-        { id: 'ma-tool-15', title: 'Ogilvy Ads', toolCategory: 'research' },
-        { id: 'ma-tool-16', title: 'Eugene Schwartz Frameworks', toolCategory: 'research' },
-        { id: 'ma-tool-17', title: 'Swipe Files', toolCategory: 'research' },
+        { id: 'ma-tool-9', title: 'AI image + video generators', toolCategory: 'creativity' },
+        { id: 'ma-tool-10', title: 'AI scriptwriters for email + long copy', toolCategory: 'creativity' },
+        { id: 'ma-tool-11', title: 'Landing page host', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-12', title: 'Email marketing software', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-13', title: 'Tracking & analytics', toolCategory: 'infrastructure' },
+        { id: 'ma-tool-14', title: 'Ogilvy ads', toolCategory: 'research' },
+        { id: 'ma-tool-15', title: 'Eugene Schwartz frameworks', toolCategory: 'research' },
+        { id: 'ma-tool-16', title: 'Swipe files', toolCategory: 'research' },
     ].map(tool => ({ ...tool, type: 'circle', category: 'tools-needed-marketing', skill: 'AI for Marketing & Ads' } as Course)),
+    ...[
+      { id: 'sm-tool-1', title: 'ChatGPT / GPT', toolCategory: 'ai-model' },
+      { id: 'sm-tool-2', title: 'GPT-generated brand voice components', toolCategory: 'brand-voice' },
+      { id: 'sm-tool-3', title: 'Custom brand voice template', toolCategory: 'brand-voice' },
+      { id: 'sm-tool-4', title: 'Descript', toolCategory: 'transcription' },
+      { id: 'sm-tool-5', title: 'Accounts Reached', toolCategory: 'analytics' },
+      { id: 'sm-tool-6', title: 'Plays', toolCategory: 'analytics' },
+      { id: 'sm-tool-7', title: 'Likes', toolCategory: 'analytics' },
+      { id: 'sm-tool-8', title: 'Saves', toolCategory: 'analytics' },
+      { id: 'sm-tool-9', title: 'Shares', toolCategory: 'analytics' },
+      { id: 'sm-tool-10', title: 'Comments', toolCategory: 'analytics' },
+      { id: 'sm-tool-11', title: 'Dedicated newsletter inbox', toolCategory: 'research' },
+      { id: 'sm-tool-12', title: 'Industry newsletters', toolCategory: 'research' },
+      { id: 'sm-tool-13', title: 'Creator accounts for trend tracking', toolCategory: 'research' },
+      { id: 'sm-tool-14', title: 'Smartphone / Camera', toolCategory: 'production' },
+      { id: 'sm-tool-15', title: 'Basic lighting setup', toolCategory: 'production' },
+      { id: 'sm-tool-16', title: 'Video editing software', toolCategory: 'production' },
+  ].map(tool => ({ ...tool, type: 'circle', category: 'tools-needed-social', skill: 'AI for Social Media Content' } as Course)),
 ];
 
 export const notes: Note[] = [
@@ -948,7 +965,7 @@ export const notes: Note[] = [
     { id: 'cw-community-10', title: 'Research automation', category: 'community-creations-cw', subCategory: 'workflow-templates' },
     { id: 'cw-community-11', title: 'Content generation pipelines', category: 'community-creations-cw', subCategory: 'workflow-templates' },
     { id: 'cw-community-12', title: 'AI-powered editors', category: 'community-creations-cw', subCategory: 'workflow-templates' },
-    { id: 'cw-challenge-1', title: 'Rebuild the same prompt for all 3 models', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
+    { id: 'cw-challenge-1', title: 'Rebuild the same prompt for ChatGPT, Claude, Gemini', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-challenge-2', title: 'Compare how each model responds', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-challenge-3', title: 'Optimize for best performance', category: 'skill-challenges-cw', subCategory: 'prompt-engineering' },
     { id: 'cw-challenge-4', title: 'Feed broken code → Claude fixes', category: 'skill-challenges-cw', subCategory: 'coding' },
@@ -1028,6 +1045,51 @@ export const notes: Note[] = [
     { id: 'ma-trend-5', title: 'AI as Creative Director', category: 'trends-updates-marketing', subCategory: 'ai-creative-director' },
     { id: 'ma-trend-6', title: 'Fully Cohesive Funnels Becoming the Norm', category: 'trends-updates-marketing', subCategory: 'cohesive-funnels' },
   ].map(note => ({ ...note, tags: ['AI for Marketing & Ads'], price: 0, content: `Learn about ${note.title}` })),
+  ...[
+    // AI for Social Media Content - Beginner Tutorials
+    { id: 'sm-beginner-1', title: 'How AI Becomes a Social Media Agent', category: 'beginner-tutorials-social', subCategory: 'agent' },
+    { id: 'sm-beginner-2', title: 'Understanding Brand Voice', category: 'beginner-tutorials-social', subCategory: 'brand-voice' },
+    { id: 'sm-beginner-3', title: 'The Importance of Data Training', category: 'beginner-tutorials-social', subCategory: 'data-training' },
+    { id: 'sm-beginner-4', title: 'The 3 F’s of Emotional Hooks', category: 'beginner-tutorials-social', subCategory: 'hooks' },
+    { id: 'sm-beginner-5', title: 'The Value Equation (Alex Hormozi)', category: 'beginner-tutorials-social', subCategory: 'value-equation' },
+    
+    // AI for Social Media Content - Mini Projects
+    { id: 'sm-project-1', title: 'Build Your Brand Voice Template', category: 'mini-projects-social', subCategory: 'build-template' },
+    { id: 'sm-project-2', title: 'Transcribe Your Best Videos', category: 'mini-projects-social', subCategory: 'transcribe-videos' },
+    { id: 'sm-project-3', title: 'Log & Feed Your Metrics to GPT', category: 'mini-projects-social', subCategory: 'log-metrics' },
+    { id: 'sm-project-4', title: 'Generate Hooks Using the Value Equation', category: 'mini-projects-social', subCategory: 'generate-hooks' },
+    { id: 'sm-project-5', title: 'Create a Timestamp-Based Script Template', category: 'mini-projects-social', subCategory: 'create-script' },
+    { id: 'sm-project-6', title: 'Build a Newsletter Research System', category: 'mini-projects-social', subCategory: 'research-system' },
+    
+    // AI for Social Media Content - Case Studies
+    { id: 'sm-study-1', title: '3K → 100K Followers in 22 Days', category: 'case-studies-social', subCategory: 'growth' },
+    { id: 'sm-study-2', title: 'Ego Content → Value Content Shift', category: 'case-studies-social', subCategory: 'content-shift' },
+    { id: 'sm-study-3', title: 'Agent GPT Personalization', category: 'case-studies-social', subCategory: 'personalization' },
+    { id: 'sm-study-4', title: 'Training AI With Metrics', category: 'case-studies-social', subCategory: 'training' },
+    { id: 'sm-study-5', title: 'Using the 3 F’s for Virality', category: 'case-studies-social', subCategory: 'virality' },
+    
+    // AI for Social Media Content - Community Creations
+    { id: 'sm-community-1', title: 'Shared Templates & Prompts', category: 'community-creations-social', subCategory: 'templates' },
+    { id: 'sm-community-2', title: 'CTA Testing With the Community', category: 'community-creations-social', subCategory: 'cta-testing' },
+    { id: 'sm-community-3', title: 'Public Teaching & Workflow Building', category: 'community-creations-social', subCategory: 'public-teaching' },
+    { id: 'sm-community-4', title: 'Copycat Workflow Adoption', category: 'community-creations-social', subCategory: 'workflow-adoption' },
+
+    // AI for Social Media Content - Skill Challenges
+    { id: 'sm-challenge-1', title: 'Build Your GPT Brand Voice', category: 'skill-challenges-social', subCategory: 'brand-voice' },
+    { id: 'sm-challenge-2', title: 'Transcription Pattern Analysis', category: 'skill-challenges-social', subCategory: 'transcription-analysis' },
+    { id: 'sm-challenge-3', title: 'Metric-Based Optimization', category: 'skill-challenges-social', subCategory: 'metric-optimization' },
+    { id: 'sm-challenge-4', title: '16-Hook Generator', category: 'skill-challenges-social', subCategory: 'hook-generator' },
+    { id: 'sm-challenge-5', title: '1-Minute Script Build', category: 'skill-challenges-social', subCategory: 'script-build' },
+    { id: 'sm-challenge-6', title: 'Daily Research Hour', category: 'skill-challenges-social', subCategory: 'research-hour' },
+
+    // AI for Social Media Content - Trends & Updates
+    { id: 'sm-trend-1', title: 'AI as Personal Creative Agents', category: 'trends-updates-social', subCategory: 'creative-agents' },
+    { id: 'sm-trend-2', title: 'Shift From Ego Content to Service Content', category: 'trends-updates-social', subCategory: 'service-content' },
+    { id: 'sm-trend-3', title: 'Data-Driven Creativity', category: 'trends-updates-social', subCategory: 'data-creativity' },
+    { id: 'sm-trend-4', title: 'Emotional Hooks Dominating Feeds', category: 'trends-updates-social', subCategory: 'emotional-hooks' },
+    { id: 'sm-trend-5', title: 'Research-First Creator Culture', category: 'trends-updates-social', subCategory: 'research-first' },
+    { id: 'sm-trend-6', title: 'Strong CTAs Becoming Mandatory', category: 'trends-updates-social', subCategory: 'strong-ctas' },
+  ].map(note => ({ ...note, tags: ['AI for Social Media Content'], price: 0, content: `Learn about ${note.title}` })),
 ].flat();
 
 

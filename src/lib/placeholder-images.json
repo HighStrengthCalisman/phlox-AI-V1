@@ -506,35 +506,95 @@
     },
     "ma-tool-10": {
       "url": "https://picsum.photos/seed/2010/200/200",
-      "hint": "video generator"
-    },
-    "ma-tool-11": {
-      "url": "https://picsum.photos/seed/2011/200/200",
       "hint": "script writer"
     },
-    "ma-tool-12": {
+    "ma-tool-11": {
       "url": "https://picsum.photos/seed/2012/200/200",
       "hint": "page host"
     },
-    "ma-tool-13": {
+    "ma-tool-12": {
       "url": "https://picsum.photos/seed/2013/200/200",
       "hint": "email marketing"
     },
-    "ma-tool-14": {
+    "ma-tool-13": {
       "url": "https://picsum.photos/seed/2014/200/200",
       "hint": "tracking analytics"
     },
-    "ma-tool-15": {
+    "ma-tool-14": {
       "url": "https://picsum.photos/seed/2015/200/200",
       "hint": "ogilvy ad"
     },
-    "ma-tool-16": {
+    "ma-tool-15": {
       "url": "https://picsum.photos/seed/2016/200/200",
       "hint": "schwartz framework"
     },
-    "ma-tool-17": {
+    "ma-tool-16": {
       "url": "https://picsum.photos/seed/2017/200/200",
       "hint": "swipe file"
+    },
+    "sm-tool-1": {
+      "url": "https://picsum.photos/seed/2201/200/200",
+      "hint": "chatgpt logo"
+    },
+    "sm-tool-2": {
+      "url": "https://picsum.photos/seed/2202/200/200",
+      "hint": "brand voice"
+    },
+    "sm-tool-3": {
+      "url": "https://picsum.photos/seed/2203/200/200",
+      "hint": "voice template"
+    },
+    "sm-tool-4": {
+      "url": "https://picsum.photos/seed/2204/200/200",
+      "hint": "transcription app"
+    },
+    "sm-tool-5": {
+      "url": "https://picsum.photos/seed/2205/200/200",
+      "hint": "analytics reach"
+    },
+    "sm-tool-6": {
+      "url": "https://picsum.photos/seed/2206/200/200",
+      "hint": "video plays"
+    },
+    "sm-tool-7": {
+      "url": "https://picsum.photos/seed/2207/200/200",
+      "hint": "like icon"
+    },
+    "sm-tool-8": {
+      "url": "https://picsum.photos/seed/2208/200/200",
+      "hint": "save icon"
+    },
+    "sm-tool-9": {
+      "url": "https://picsum.photos/seed/2209/200/200",
+      "hint": "share icon"
+    },
+    "sm-tool-10": {
+      "url": "https://picsum.photos/seed/2210/200/200",
+      "hint": "comment icon"
+    },
+    "sm-tool-11": {
+      "url": "https://picsum.photos/seed/2211/200/200",
+      "hint": "newsletter inbox"
+    },
+    "sm-tool-12": {
+      "url": "https://picsum.photos/seed/2212/200/200",
+      "hint": "industry news"
+    },
+    "sm-tool-13": {
+      "url": "https://picsum.photos/seed/2213/200/200",
+      "hint": "creator account"
+    },
+    "sm-tool-14": {
+      "url": "https://picsum.photos/seed/2214/200/200",
+      "hint": "smartphone camera"
+    },
+    "sm-tool-15": {
+      "url": "https://picsum.photos/seed/2215/200/200",
+      "hint": "lighting setup"
+    },
+    "sm-tool-16": {
+      "url": "https://picsum.photos/seed/2216/200/200",
+      "hint": "video editing"
     }
   },
   "skills": {
@@ -589,6 +649,10 @@
     "marketing-ads": {
       "url": "https://picsum.photos/seed/412/800/600",
       "hint": "marketing chart"
+    },
+    "social-media": {
+      "url": "https://picsum.photos/seed/413/800/600",
+      "hint": "social network"
     }
   },
   "notes": {
@@ -2779,6 +2843,134 @@
     "ma-trend-6": {
       "url": "https://picsum.photos/seed/2145/600/400",
       "hint": "cohesive funnels"
+    },
+    "sm-beginner-1": {
+      "url": "https://picsum.photos/seed/2301/600/400",
+      "hint": "social agent"
+    },
+    "sm-beginner-2": {
+      "url": "https://picsum.photos/seed/2302/600/400",
+      "hint": "brand voice"
+    },
+    "sm-beginner-3": {
+      "url": "https://picsum.photos/seed/2303/600/400",
+      "hint": "data training"
+    },
+    "sm-beginner-4": {
+      "url": "https://picsum.photos/seed/2304/600/400",
+      "hint": "emotional hooks"
+    },
+    "sm-beginner-5": {
+      "url": "https://picsum.photos/seed/2305/600/400",
+      "hint": "value equation"
+    },
+    "sm-project-1": {
+      "url": "https://picsum.photos/seed/2306/600/400",
+      "hint": "voice template"
+    },
+    "sm-project-2": {
+      "url": "https://picsum.photos/seed/2307/600/400",
+      "hint": "video transcription"
+    },
+    "sm-project-3": {
+      "url": "https://picsum.photos/seed/2308/600/400",
+      "hint": "metrics log"
+    },
+    "sm-project-4": {
+      "url": "https://picsum.photos/seed/2309/600/400",
+      "hint": "hook generation"
+    },
+    "sm-project-5": {
+      "url": "https://picsum.photos/seed/2310/600/400",
+      "hint": "script template"
+    },
+    "sm-project-6": {
+      "url": "https://picsum.photos/seed/2311/600/400",
+      "hint": "research system"
+    },
+    "sm-study-1": {
+      "url": "https://picsum.photos/seed/2312/600/400",
+      "hint": "follower growth"
+    },
+    "sm-study-2": {
+      "url": "https://picsum.photos/seed/2313/600/400",
+      "hint": "value content"
+    },
+    "sm-study-3": {
+      "url": "https://picsum.photos/seed/2314/600/400",
+      "hint": "gpt personalization"
+    },
+    "sm-study-4": {
+      "url": "https://picsum.photos/seed/2315/600/400",
+      "hint": "ai training"
+    },
+    "sm-study-5": {
+      "url": "https://picsum.photos/seed/2316/600/400",
+      "hint": "viral content"
+    },
+    "sm-community-1": {
+      "url": "https://picsum.photos/seed/2317/600/400",
+      "hint": "shared templates"
+    },
+    "sm-community-2": {
+      "url": "https://picsum.photos/seed/2318/600/400",
+      "hint": "cta testing"
+    },
+    "sm-community-3": {
+      "url": "https://picsum.photos/seed/2319/600/400",
+      "hint": "public teaching"
+    },
+    "sm-community-4": {
+      "url": "https://picsum.photos/seed/2320/600/400",
+      "hint": "workflow adoption"
+    },
+    "sm-challenge-1": {
+      "url": "https://picsum.photos/seed/2321/600/400",
+      "hint": "gpt brand"
+    },
+    "sm-challenge-2": {
+      "url": "https://picsum.photos/seed/2322/600/400",
+      "hint": "pattern analysis"
+    },
+    "sm-challenge-3": {
+      "url": "https://picsum.photos/seed/2323/600/400",
+      "hint": "metric optimization"
+    },
+    "sm-challenge-4": {
+      "url": "https://picsum.photos/seed/2324/600/400",
+      "hint": "hook generator"
+    },
+    "sm-challenge-5": {
+      "url": "https://picsum.photos/seed/2325/600/400",
+      "hint": "script build"
+    },
+    "sm-challenge-6": {
+      "url": "https://picsum.photos/seed/2326/600/400",
+      "hint": "research hour"
+    },
+    "sm-trend-1": {
+      "url": "https://picsum.photos/seed/2327/600/400",
+      "hint": "creative agents"
+    },
+    "sm-trend-2": {
+      "url": "https://picsum.photos/seed/2328/600/400",
+      "hint": "service content"
+    },
+    "sm-trend-3": {
+      "url": "https://picsum.photos/seed/2329/600/400",
+      "hint": "data creativity"
+    },
+    "sm-trend-4": {
+      "url": "https://picsum.photos/seed/2330/600/400",
+      "hint": "emotional hooks"
+    },
+    "sm-trend-5": {
+      "url": "https://picsum.photos/seed/2331/600/400",
+      "hint": "research-first"
+    },
+    "sm-trend-6": {
+      "url": "https://picsum.photos/seed/2332/600/400",
+      "hint": "strong ctas"
     }
   }
 }
