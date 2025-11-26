@@ -595,6 +595,98 @@
     "sm-tool-16": {
       "url": "https://picsum.photos/seed/2216/200/200",
       "hint": "video editing"
+    },
+    "da-tool-1": {
+      "url": "https://picsum.photos/seed/2401/200/200",
+      "hint": "chatgpt logo"
+    },
+    "da-tool-2": {
+      "url": "https://picsum.photos/seed/2402/200/200",
+      "hint": "claude logo"
+    },
+    "da-tool-3": {
+      "url": "https://picsum.photos/seed/2403/200/200",
+      "hint": "gemini logo"
+    },
+    "da-tool-4": {
+      "url": "https://picsum.photos/seed/2404/200/200",
+      "hint": "julius ai"
+    },
+    "da-tool-5": {
+      "url": "https://picsum.photos/seed/2405/200/200",
+      "hint": "power bi"
+    },
+    "da-tool-6": {
+      "url": "https://picsum.photos/seed/2406/200/200",
+      "hint": "custom visuals"
+    },
+    "da-tool-7": {
+      "url": "https://picsum.photos/seed/2407/200/200",
+      "hint": "matplotlib chart"
+    },
+    "da-tool-8": {
+      "url": "https://picsum.photos/seed/2408/200/200",
+      "hint": "plotly chart"
+    },
+    "da-tool-9": {
+      "url": "https://picsum.photos/seed/2409/200/200",
+      "hint": "python logo"
+    },
+    "da-tool-10": {
+      "url": "https://picsum.photos/seed/2410/200/200",
+      "hint": "pandas logo"
+    },
+    "da-tool-11": {
+      "url": "https://picsum.photos/seed/2411/200/200",
+      "hint": "numpy logo"
+    },
+    "da-tool-12": {
+      "url": "https://picsum.photos/seed/2412/200/200",
+      "hint": "sql database"
+    },
+    "da-tool-13": {
+      "url": "https://picsum.photos/seed/2413/200/200",
+      "hint": "quadratic ai"
+    },
+    "da-tool-14": {
+      "url": "https://picsum.photos/seed/2414/200/200",
+      "hint": "excel logo"
+    },
+    "da-tool-15": {
+      "url": "https://picsum.photos/seed/2415/200/200",
+      "hint": "google sheets"
+    },
+    "da-tool-16": {
+      "url": "https://picsum.photos/seed/2416/200/200",
+      "hint": "csv file"
+    },
+    "da-tool-17": {
+      "url": "https://picsum.photos/seed/2417/200/200",
+      "hint": "jupyter notebook"
+    },
+    "da-tool-18": {
+      "url": "https://picsum.photos/seed/2418/200/200",
+      "hint": "html editor"
+    },
+    "da-tool-19": {
+      "url": "https://picsum.photos/seed/2419/200/200",
+      "hint": "postgresql logo"
+    },
+    "da-tool-20": {
+      "url": "https://picsum.photos/seed/2420/200/200",
+      "hint": "mysql logo"
+    },
+    "da-tool-21": {
+      "url": "https://picsum.photos/seed/2421/200/200",
+      "hint": "cloud storage"
+    },
+    "da-tool-22": {
+      "url": "https://picsum.photos/seed/2422/200/200",
+      "hint": "github logo"
+    },
+    "da-tool-23": {
+      "url": "https://picsum.photos/seed/2423/200/200",
+      "hint": "prompt library"
     }
   },
   "skills": {
@@ -653,6 +745,10 @@
     "social-media": {
       "url": "https://picsum.photos/seed/413/800/600",
       "hint": "social network"
+    },
+    "data-analysis": {
+      "url": "https://picsum.photos/seed/414/800/600",
+      "hint": "data charts"
     }
   },
   "notes": {
@@ -2352,316 +2448,360 @@
       "url": "https://picsum.photos/seed/1665/600/400",
       "hint": "automation budget"
     },
-    "cw-beginner-1": {
+    "cw-mega-beginner-1": {
       "url": "https://picsum.photos/seed/1801/600/400",
-      "hint": "gpt logo"
+      "hint": "gpt overview"
     },
-    "cw-beginner-2": {
+    "cw-mega-beginner-2": {
       "url": "https://picsum.photos/seed/1802/600/400",
-      "hint": "multimodal interface"
+      "hint": "multimodal input"
     },
-    "cw-beginner-3": {
+    "cw-mega-beginner-3": {
       "url": "https://picsum.photos/seed/1803/600/400",
       "hint": "token concept"
     },
-    "cw-beginner-4": {
+    "cw-mega-beginner-4": {
       "url": "https://picsum.photos/seed/1804/600/400",
       "hint": "chat history"
     },
-    "cw-beginner-5": {
+    "cw-mega-beginner-5": {
       "url": "https://picsum.photos/seed/1805/600/400",
-      "hint": "anthropic logo"
+      "hint": "anthropic ai"
     },
-    "cw-beginner-6": {
+    "cw-mega-beginner-6": {
       "url": "https://picsum.photos/seed/1806/600/400",
-      "hint": "claude logo"
+      "hint": "claude overview"
     },
-    "cw-beginner-7": {
+    "cw-mega-beginner-7": {
       "url": "https://picsum.photos/seed/1807/600/400",
-      "hint": "artifact icon"
+      "hint": "artifacts system"
     },
-    "cw-beginner-8": {
+    "cw-mega-beginner-8": {
       "url": "https://picsum.photos/seed/1808/600/400",
-      "hint": "gemini architecture"
+      "hint": "multimodal architecture"
     },
-    "cw-beginner-9": {
+    "cw-mega-beginner-9": {
       "url": "https://picsum.photos/seed/1809/600/400",
-      "hint": "gemini logo"
+      "hint": "gemini family"
     },
-    "cw-beginner-10": {
+    "cw-mega-beginner-10": {
       "url": "https://picsum.photos/seed/1810/600/400",
+      "hint": "multimodal processing"
+    },
+    "cw-mega-beginner-11": {
+      "url": "https://picsum.photos/seed/1811/600/400",
       "hint": "workspace integration"
     },
-    "cw-beginner-11": {
-      "url": "https://picsum.photos/seed/1811/600/400",
+    "cw-mega-beginner-12": {
+      "url": "https://picsum.photos/seed/1812/600/400",
       "hint": "prompt engineering"
     },
-    "cw-beginner-12": {
-      "url": "https://picsum.photos/seed/1812/600/400",
+    "cw-mega-beginner-13": {
+      "url": "https://picsum.photos/seed/1813/600/400",
+      "hint": "high salary"
+    },
+    "cw-mega-beginner-14": {
+      "url": "https://picsum.photos/seed/1814/600/400",
       "hint": "system prompt"
     },
-    "cw-beginner-13": {
-      "url": "https://picsum.photos/seed/1813/600/400",
+    "cw-mega-beginner-15": {
+      "url": "https://picsum.photos/seed/1815/600/400",
+      "hint": "simulated intelligence"
+    },
+    "cw-mega-beginner-16": {
+      "url": "https://picsum.photos/seed/1816/600/400",
       "hint": "ai hallucination"
     },
-    "cw-beginner-14": {
-      "url": "https://picsum.photos/seed/1814/600/400",
+    "cw-mega-beginner-17": {
+      "url": "https://picsum.photos/seed/1817/600/400",
       "hint": "token structure"
     },
-    "cw-beginner-15": {
-      "url": "https://picsum.photos/seed/1815/600/400",
+    "cw-mega-beginner-18": {
+      "url": "https://picsum.photos/seed/1818/600/400",
       "hint": "syntax tree"
     },
-    "cw-beginner-16": {
-      "url": "https://picsum.photos/seed/1816/600/400",
+    "cw-mega-beginner-19": {
+      "url": "https://picsum.photos/seed/1819/600/400",
       "hint": "semantic network"
     },
-    "cw-beginner-17": {
-      "url": "https://picsum.photos/seed/1817/600/400",
+    "cw-mega-beginner-20": {
+      "url": "https://picsum.photos/seed/1820/600/400",
+      "hint": "pragmatics concept"
+    },
+    "cw-mega-beginner-21": {
+      "url": "https://picsum.photos/seed/1821/600/400",
+      "hint": "morphology diagram"
+    },
+    "cw-mega-beginner-22": {
+      "url": "https://picsum.photos/seed/1822/600/400",
+      "hint": "discourse structure"
+    },
+    "cw-mega-beginner-23": {
+      "url": "https://picsum.photos/seed/1823/600/400",
+      "hint": "language style"
+    },
+    "cw-mega-beginner-24": {
+      "url": "https://picsum.photos/seed/1824/600/400",
       "hint": "chatgpt interface"
     },
-    "cw-beginner-18": {
-      "url": "https://picsum.photos/seed/1818/600/400",
+    "cw-mega-beginner-25": {
+      "url": "https://picsum.photos/seed/1825/600/400",
       "hint": "claude interface"
     },
-    "cw-beginner-19": {
-      "url": "https://picsum.photos/seed/1819/600/400",
+    "cw-mega-beginner-26": {
+      "url": "https://picsum.photos/seed/1826/600/400",
       "hint": "gemini interface"
     },
-    "cw-beginner-20": {
-      "url": "https://picsum.photos/seed/1820/600/400",
-      "hint": "json api"
+    "cw-mega-beginner-27": {
+      "url": "https://picsum.photos/seed/1827/600/400",
+      "hint": "json code"
     },
-    "cw-beginner-21": {
-      "url": "https://picsum.photos/seed/1821/600/400",
-      "hint": "structured prompt"
+    "cw-mega-beginner-28": {
+      "url": "https://picsum.photos/seed/1828/600/400",
+      "hint": "rest api"
     },
-    "cw-project-1": {
-      "url": "https://picsum.photos/seed/1822/600/400",
+    "cw-mega-beginner-29": {
+      "url": "https://picsum.photos/seed/1829/600/400",
+      "hint": "structured input"
+    },
+    "cw-mega-beginner-30": {
+      "url": "https://picsum.photos/seed/1830/600/400",
+      "hint": "structured prompts"
+    },
+    "cw-mega-beginner-31": {
+      "url": "https://picsum.photos/seed/1831/600/400",
+      "hint": "debugging ai"
+    },
+    "cw-mega-project-1": {
+      "url": "https://picsum.photos/seed/1832/600/400",
       "hint": "english teacher"
     },
-    "cw-project-2": {
-      "url": "https://picsum.photos/seed/1823/600/400",
+    "cw-mega-project-2": {
+      "url": "https://picsum.photos/seed/1833/600/400",
       "hint": "prompt library"
     },
-    "cw-project-3": {
-      "url": "https://picsum.photos/seed/1824/600/400",
+    "cw-mega-project-3": {
+      "url": "https://picsum.photos/seed/1834/600/400",
       "hint": "text summarizer"
     },
-    "cw-project-4": {
-      "url": "https://picsum.photos/seed/1825/600/400",
-      "hint": "web app"
+    "cw-mega-project-4": {
+      "url": "https://picsum.photos/seed/1835/600/400",
+      "hint": "simple web"
     },
-    "cw-project-5": {
-      "url": "https://picsum.photos/seed/1826/600/400",
-      "hint": "data dashboard"
+    "cw-mega-project-5": {
+      "url": "https://picsum.photos/seed/1836/600/400",
+      "hint": "messy dataset"
     },
-    "cw-project-6": {
-      "url": "https://picsum.photos/seed/1827/600/400",
-      "hint": "infographic design"
+    "cw-mega-project-6": {
+      "url": "https://picsum.photos/seed/1837/600/400",
+      "hint": "infographic generator"
     },
-    "cw-project-7": {
-      "url": "https://picsum.photos/seed/1828/600/400",
+    "cw-mega-project-7": {
+      "url": "https://picsum.photos/seed/1838/600/400",
       "hint": "video breakdown"
     },
-    "cw-project-8": {
-      "url": "https://picsum.photos/seed/1829/600/400",
-      "hint": "voice document"
+    "cw-mega-project-8": {
+      "url": "https://picsum.photos/seed/1839/600/400",
+      "hint": "voice to"
     },
-    "cw-study-1": {
-      "url": "https://picsum.photos/seed/1830/600/400",
+    "cw-mega-study-1": {
+      "url": "https://picsum.photos/seed/1840/600/400",
       "hint": "good prompt"
     },
-    "cw-study-2": {
-      "url": "https://picsum.photos/seed/1831/600/400",
-      "hint": "app development"
+    "cw-mega-study-2": {
+      "url": "https://picsum.photos/seed/1841/600/400",
+      "hint": "prd app"
     },
-    "cw-study-3": {
-      "url": "https://picsum.photos/seed/1832/600/400",
+    "cw-mega-study-3": {
+      "url": "https://picsum.photos/seed/1842/600/400",
       "hint": "video analysis"
     },
-    "cw-study-4": {
-      "url": "https://picsum.photos/seed/1833/600/400",
-      "hint": "data workflow"
+    "cw-mega-study-4": {
+      "url": "https://picsum.photos/seed/1843/600/400",
+      "hint": "data cleaning"
     },
-    "cw-study-5": {
-      "url": "https://picsum.photos/seed/1834/600/400",
-      "hint": "document research"
+    "cw-mega-study-5": {
+      "url": "https://picsum.photos/seed/1844/600/400",
+      "hint": "long document"
     },
-    "cw-study-6": {
-      "url": "https://picsum.photos/seed/1835/600/400",
-      "hint": "reasoning comparison"
+    "cw-mega-study-6": {
+      "url": "https://picsum.photos/seed/1845/600/400",
+      "hint": "extended reasoning"
     },
-    "cw-community-1": {
-      "url": "https://picsum.photos/seed/1836/600/400",
+    "cw-mega-community-1": {
+      "url": "https://picsum.photos/seed/1846/600/400",
       "hint": "teacher mode"
     },
-    "cw-community-2": {
-      "url": "https://picsum.photos/seed/1837/600/400",
+    "cw-mega-community-2": {
+      "url": "https://picsum.photos/seed/1847/600/400",
       "hint": "prompt patterns"
     },
-    "cw-community-3": {
-      "url": "https://picsum.photos/seed/1838/600/400",
+    "cw-mega-community-3": {
+      "url": "https://picsum.photos/seed/1848/600/400",
       "hint": "vision prompts"
     },
-    "cw-community-4": {
-      "url": "https://picsum.photos/seed/1839/600/400",
+    "cw-mega-community-4": {
+      "url": "https://picsum.photos/seed/1849/600/400",
       "hint": "artifacts dashboard"
     },
-    "cw-community-5": {
-      "url": "https://picsum.photos/seed/1840/600/400",
+    "cw-mega-community-5": {
+      "url": "https://picsum.photos/seed/1850/600/400",
       "hint": "mini games"
     },
-    "cw-community-6": {
-      "url": "https://picsum.photos/seed/1841/600/400",
+    "cw-mega-community-6": {
+      "url": "https://picsum.photos/seed/1851/600/400",
       "hint": "code interpreters"
     },
-    "cw-community-7": {
-      "url": "https://picsum.photos/seed/1842/600/400",
+    "cw-mega-community-7": {
+      "url": "https://picsum.photos/seed/1852/600/400",
       "hint": "video storyboards"
     },
-    "cw-community-8": {
-      "url": "https://picsum.photos/seed/1843/600/400",
+    "cw-mega-community-8": {
+      "url": "https://picsum.photos/seed/1853/600/400",
       "hint": "video scripts"
     },
-    "cw-community-9": {
-      "url": "https://picsum.photos/seed/1844/600/400",
+    "cw-mega-community-9": {
+      "url": "https://picsum.photos/seed/1854/600/400",
       "hint": "ai visuals"
     },
-    "cw-community-10": {
-      "url": "https://picsum.photos/seed/1845/600/400",
+    "cw-mega-community-10": {
+      "url": "https://picsum.photos/seed/1855/600/400",
       "hint": "research automation"
     },
-    "cw-community-11": {
-      "url": "https://picsum.photos/seed/1846/600/400",
-      "hint": "content pipeline"
+    "cw-mega-community-11": {
+      "url": "https://picsum.photos/seed/1856/600/400",
+      "hint": "content pipelines"
     },
-    "cw-community-12": {
-      "url": "https://picsum.photos/seed/1847/600/400",
+    "cw-mega-community-12": {
+      "url": "https://picsum.photos/seed/1857/600/400",
       "hint": "ai editors"
     },
-    "cw-challenge-1": {
-      "url": "https://picsum.photos/seed/1848/600/400",
+    "cw-mega-challenge-1": {
+      "url": "https://picsum.photos/seed/1858/600/400",
       "hint": "rebuild prompt"
     },
-    "cw-challenge-2": {
-      "url": "https://picsum.photos/seed/1849/600/400",
+    "cw-mega-challenge-2": {
+      "url": "https://picsum.photos/seed/1859/600/400",
       "hint": "compare response"
     },
-    "cw-challenge-3": {
-      "url": "https://picsum.photos/seed/1850/600/400",
+    "cw-mega-challenge-3": {
+      "url": "https://picsum.photos/seed/1860/600/400",
       "hint": "optimize performance"
     },
-    "cw-challenge-4": {
-      "url": "https://picsum.photos/seed/1851/600/400",
+    "cw-mega-challenge-4": {
+      "url": "https://picsum.photos/seed/1861/600/400",
       "hint": "broken code"
     },
-    "cw-challenge-5": {
-      "url": "https://picsum.photos/seed/1852/600/400",
+    "cw-mega-challenge-5": {
+      "url": "https://picsum.photos/seed/1862/600/400",
       "hint": "refactor documentation"
     },
-    "cw-challenge-6": {
-      "url": "https://picsum.photos/seed/1853/600/400",
+    "cw-mega-challenge-6": {
+      "url": "https://picsum.photos/seed/1863/600/400",
       "hint": "ui review"
     },
-    "cw-challenge-7": {
-      "url": "https://picsum.photos/seed/1854/600/400",
+    "cw-mega-challenge-7": {
+      "url": "https://picsum.photos/seed/1864/600/400",
       "hint": "image analysis"
     },
-    "cw-challenge-8": {
-      "url": "https://picsum.photos/seed/1855/600/400",
+    "cw-mega-challenge-8": {
+      "url": "https://picsum.photos/seed/1865/600/400",
       "hint": "midjourney design"
     },
-    "cw-challenge-9": {
-      "url": "https://picsum.photos/seed/1856/600/400",
+    "cw-mega-challenge-9": {
+      "url": "https://picsum.photos/seed/1866/600/400",
       "hint": "build interaction"
     },
-    "cw-challenge-10": {
-      "url": "https://picsum.photos/seed/1857/600/400",
+    "cw-mega-challenge-10": {
+      "url": "https://picsum.photos/seed/1867/600/400",
       "hint": "logic puzzle"
     },
-    "cw-challenge-11": {
-      "url": "https://picsum.photos/seed/1858/600/400",
+    "cw-mega-challenge-11": {
+      "url": "https://picsum.photos/seed/1868/600/400",
+      "hint": "reasoning comparison"
+    },
+    "cw-mega-challenge-12": {
+      "url": "https://picsum.photos/seed/1869/600/400",
       "hint": "write story"
     },
-    "cw-challenge-12": {
-      "url": "https://picsum.photos/seed/1859/600/400",
+    "cw-mega-challenge-13": {
+      "url": "https://picsum.photos/seed/1870/600/400",
       "hint": "book cover"
     },
-    "cw-challenge-13": {
-      "url": "https://picsum.photos/seed/1860/600/400",
+    "cw-mega-challenge-14": {
+      "url": "https://picsum.photos/seed/1871/600/400",
       "hint": "visual storyboard"
     },
-    "cw-trend-1": {
-      "url": "https://picsum.photos/seed/1861/600/400",
-      "hint": "chatgpt evolution"
+    "cw-mega-trend-1": {
+      "url": "https://picsum.photos/seed/1872/600/400",
+      "hint": "model evolution"
     },
-    "cw-trend-2": {
-      "url": "https://picsum.photos/seed/1862/600/400",
-      "hint": "claude evolution"
+    "cw-mega-trend-2": {
+      "url": "https://picsum.photos/seed/1873/600/400",
+      "hint": "claude coding"
     },
-    "cw-trend-3": {
-      "url": "https://picsum.photos/seed/1863/600/400",
-      "hint": "gemini evolution"
+    "cw-mega-trend-3": {
+      "url": "https://picsum.photos/seed/1874/600/400",
+      "hint": "gemini understanding"
     },
-    "cw-trend-4": {
-      "url": "https://picsum.photos/seed/1864/600/400",
+    "cw-mega-trend-4": {
+      "url": "https://picsum.photos/seed/1875/600/400",
       "hint": "gmail automation"
     },
-    "cw-trend-5": {
-      "url": "https://picsum.photos/seed/1865/600/400",
+    "cw-mega-trend-5": {
+      "url": "https://picsum.photos/seed/1876/600/400",
       "hint": "sheets formulas"
     },
-    "cw-trend-6": {
-      "url": "https://picsum.photos/seed/1866/600/400",
+    "cw-mega-trend-6": {
+      "url": "https://picsum.photos/seed/1877/600/400",
       "hint": "office writing"
     },
-    "cw-trend-7": {
-      "url": "https://picsum.photos/seed/1867/600/400",
+    "cw-mega-trend-7": {
+      "url": "https://picsum.photos/seed/1878/600/400",
       "hint": "code generation"
     },
-    "cw-trend-8": {
-      "url": "https://picsum.photos/seed/1868/600/400",
+    "cw-mega-trend-8": {
+      "url": "https://picsum.photos/seed/1879/600/400",
       "hint": "text to"
     },
-    "cw-trend-9": {
-      "url": "https://picsum.photos/seed/1869/600/400",
+    "cw-mega-trend-9": {
+      "url": "https://picsum.photos/seed/1880/600/400",
       "hint": "text to"
     },
-    "cw-trend-10": {
-      "url": "https://picsum.photos/seed/1870/600/400",
+    "cw-mega-trend-10": {
+      "url": "https://picsum.photos/seed/1881/600/400",
       "hint": "text to"
     },
-    "cw-trend-11": {
-      "url": "https://picsum.photos/seed/1871/600/400",
+    "cw-mega-trend-11": {
+      "url": "https://picsum.photos/seed/1882/600/400",
       "hint": "video editing"
     },
-    "cw-trend-12": {
-      "url": "https://picsum.photos/seed/1872/600/400",
+    "cw-mega-trend-12": {
+      "url": "https://picsum.photos/seed/1883/600/400",
       "hint": "chatgpt assistants"
     },
-    "cw-trend-13": {
-      "url": "https://picsum.photos/seed/1873/600/400",
+    "cw-mega-trend-13": {
+      "url": "https://picsum.photos/seed/1884/600/400",
       "hint": "claude bots"
     },
-    "cw-trend-14": {
-      "url": "https://picsum.photos/seed/1874/600/400",
+    "cw-mega-trend-14": {
+      "url": "https://picsum.photos/seed/1885/600/400",
       "hint": "gemini automation"
     },
-    "cw-trend-15": {
-      "url": "https://picsum.photos/seed/1875/600/400",
+    "cw-mega-trend-15": {
+      "url": "https://picsum.photos/seed/1886/600/400",
       "hint": "manual writing"
     },
-    "cw-trend-16": {
-      "url": "https://picsum.photos/seed/1876/600/400",
+    "cw-mega-trend-16": {
+      "url": "https://picsum.photos/seed/1887/600/400",
       "hint": "engineering tasks"
     },
-    "cw-trend-17": {
-      "url": "https://picsum.photos/seed/1877/600/400",
+    "cw-mega-trend-17": {
+      "url": "https://picsum.photos/seed/1888/600/400",
       "hint": "research academia"
     },
-    "cw-trend-18": {
-      "url": "https://picsum.photos/seed/1878/600/400",
+    "cw-mega-trend-18": {
+      "url": "https://picsum.photos/seed/1889/600/400",
       "hint": "content business"
     },
     "ma-beginner-1": {
@@ -2971,6 +3111,490 @@
     "sm-trend-6": {
       "url": "https://picsum.photos/seed/2332/600/400",
       "hint": "strong ctas"
+    },
+    "da-beginner-1": {
+      "url": "https://picsum.photos/seed/2501/600/400",
+      "hint": "data analysis"
+    },
+    "da-beginner-2": {
+      "url": "https://picsum.photos/seed/2502/600/400",
+      "hint": "ai analytics"
+    },
+    "da-beginner-3": {
+      "url": "https://picsum.photos/seed/2503/600/400",
+      "hint": "human reasoning"
+    },
+    "da-beginner-4": {
+      "url": "https://picsum.photos/seed/2504/600/400",
+      "hint": "troubleshooting syntax"
+    },
+    "da-beginner-5": {
+      "url": "https://picsum.photos/seed/2505/600/400",
+      "hint": "context data"
+    },
+    "da-beginner-6": {
+      "url": "https://picsum.photos/seed/2506/600/400",
+      "hint": "natural language"
+    },
+    "da-beginner-7": {
+      "url": "https://picsum.photos/seed/2507/600/400",
+      "hint": "ai hallucination"
+    },
+    "da-beginner-8": {
+      "url": "https://picsum.photos/seed/2508/600/400",
+      "hint": "ai verification"
+    },
+    "da-beginner-9": {
+      "url": "https://picsum.photos/seed/2509/600/400",
+      "hint": "second analyst"
+    },
+    "da-beginner-10": {
+      "url": "https://picsum.photos/seed/2510/600/400",
+      "hint": "ai ethics"
+    },
+    "da-beginner-11": {
+      "url": "https://picsum.photos/seed/2511/600/400",
+      "hint": "achieve framework"
+    },
+    "da-beginner-12": {
+      "url": "https://picsum.photos/seed/2512/600/400",
+      "hint": "dig framework"
+    },
+    "da-beginner-13": {
+      "url": "https://picsum.photos/seed/2513/600/400",
+      "hint": "analysis goals"
+    },
+    "da-beginner-14": {
+      "url": "https://picsum.photos/seed/2514/600/400",
+      "hint": "business problems"
+    },
+    "da-beginner-15": {
+      "url": "https://picsum.photos/seed/2515/600/400",
+      "hint": "business language"
+    },
+    "da-beginner-16": {
+      "url": "https://picsum.photos/seed/2516/600/400",
+      "hint": "ai assumptions"
+    },
+    "da-beginner-17": {
+      "url": "https://picsum.photos/seed/2517/600/400",
+      "hint": "ai documentation"
+    },
+    "da-beginner-18": {
+      "url": "https://picsum.photos/seed/2518/600/400",
+      "hint": "prompt engineering"
+    },
+    "da-beginner-19": {
+      "url": "https://picsum.photos/seed/2519/600/400",
+      "hint": "multi-step reasoning"
+    },
+    "da-beginner-20": {
+      "url": "https://picsum.photos/seed/2520/600/400",
+      "hint": "human validation"
+    },
+    "da-beginner-21": {
+      "url": "https://picsum.photos/seed/2521/600/400",
+      "hint": "describe dataset"
+    },
+    "da-beginner-22": {
+      "url": "https://picsum.photos/seed/2522/600/400",
+      "hint": "missing data"
+    },
+    "da-beginner-23": {
+      "url": "https://picsum.photos/seed/2523/600/400",
+      "hint": "validate columns"
+    },
+    "da-beginner-24": {
+      "url": "https://picsum.photos/seed/2524/600/400",
+      "hint": "exploratory data"
+    },
+    "da-beginner-25": {
+      "url": "https://picsum.photos/seed/2525/600/400",
+      "hint": "pattern discovery"
+    },
+    "da-beginner-26": {
+      "url": "https://picsum.photos/seed/2526/600/400",
+      "hint": "explain charts"
+    },
+    "da-beginner-27": {
+      "url": "https://picsum.photos/seed/2527/600/400",
+      "hint": "generate code"
+    },
+    "da-beginner-28": {
+      "url": "https://picsum.photos/seed/2528/600/400",
+      "hint": "debug code"
+    },
+    "da-beginner-29": {
+      "url": "https://picsum.photos/seed/2529/600/400",
+      "hint": "natural-language filtering"
+    },
+    "da-beginner-30": {
+      "url": "https://picsum.photos/seed/2530/600/400",
+      "hint": "actionable insights"
+    },
+    "da-beginner-31": {
+      "url": "https://picsum.photos/seed/2531/600/400",
+      "hint": "excel limits"
+    },
+    "da-beginner-32": {
+      "url": "https://picsum.photos/seed/2532/600/400",
+      "hint": "quadratic ai"
+    },
+    "da-beginner-33": {
+      "url": "https://picsum.photos/seed/2533/600/400",
+      "hint": "web-based spreadsheet"
+    },
+    "da-beginner-34": {
+      "url": "https://picsum.photos/seed/2534/600/400",
+      "hint": "import excel"
+    },
+    "da-beginner-35": {
+      "url": "https://picsum.photos/seed/2535/600/400",
+      "hint": "connect database"
+    },
+    "da-beginner-36": {
+      "url": "https://picsum.photos/seed/2536/600/400",
+      "hint": "security access"
+    },
+    "da-beginner-37": {
+      "url": "https://picsum.photos/seed/2537/600/400",
+      "hint": "ai commands"
+    },
+    "da-beginner-38": {
+      "url": "https://picsum.photos/seed/2538/600/400",
+      "hint": "code cells"
+    },
+    "da-beginner-39": {
+      "url": "https://picsum.photos/seed/2539/600/400",
+      "hint": "run python"
+    },
+    "da-beginner-40": {
+      "url": "https://picsum.photos/seed/2540/600/400",
+      "hint": "collaborate spreadsheet"
+    },
+    "da-project-1": {
+      "url": "https://picsum.photos/seed/2541/600/400",
+      "hint": "complex logic"
+    },
+    "da-project-2": {
+      "url": "https://picsum.photos/seed/2542/600/400",
+      "hint": "workshop registration"
+    },
+    "da-project-3": {
+      "url": "https://picsum.photos/seed/2543/600/400",
+      "hint": "salary dataset"
+    },
+    "da-project-4": {
+      "url": "https://picsum.photos/seed/2544/600/400",
+      "hint": "job market"
+    },
+    "da-project-5": {
+      "url": "https://picsum.photos/seed/2545/600/400",
+      "hint": "sales trend"
+    },
+    "da-project-6": {
+      "url": "https://picsum.photos/seed/2546/600/400",
+      "hint": "natural language"
+    },
+    "da-project-7": {
+      "url": "https://picsum.photos/seed/2547/600/400",
+      "hint": "anomaly detection"
+    },
+    "da-project-8": {
+      "url": "https://picsum.photos/seed/2548/600/400",
+      "hint": "summarization dashboard"
+    },
+    "da-project-9": {
+      "url": "https://picsum.photos/seed/2549/600/400",
+      "hint": "expense validation"
+    },
+    "da-project-10": {
+      "url": "https://picsum.photos/seed/2550/600/400",
+      "hint": "forecasting trend"
+    },
+    "da-project-11": {
+      "url": "https://picsum.photos/seed/2551/600/400",
+      "hint": "power bi"
+    },
+    "da-project-12": {
+      "url": "https://picsum.photos/seed/2552/600/400",
+      "hint": "row bucket"
+    },
+    "da-project-13": {
+      "url": "https://picsum.photos/seed/2553/600/400",
+      "hint": "interaction issues"
+    },
+    "da-project-14": {
+      "url": "https://picsum.photos/seed/2554/600/400",
+      "hint": "auto-refreshing report"
+    },
+    "da-project-15": {
+      "url": "https://picsum.photos/seed/2555/600/400",
+      "hint": "superstore dataset"
+    },
+    "da-project-16": {
+      "url": "https://picsum.photos/seed/2556/600/400",
+      "hint": "employee salary"
+    },
+    "da-project-17": {
+      "url": "https://picsum.photos/seed/2557/600/400",
+      "hint": "department filtering"
+    },
+    "da-project-18": {
+      "url": "https://picsum.photos/seed/2558/600/400",
+      "hint": "salary visualization"
+    },
+    "da-project-19": {
+      "url": "https://picsum.photos/seed/2559/600/400",
+      "hint": "iris dataset"
+    },
+    "da-project-20": {
+      "url": "https://picsum.photos/seed/2560/600/400",
+      "hint": "csv analysis"
+    },
+    "da-project-21": {
+      "url": "https://picsum.photos/seed/2561/600/400",
+      "hint": "live analysis"
+    },
+    "da-study-1": {
+      "url": "https://picsum.photos/seed/2562/600/400",
+      "hint": "power bi"
+    },
+    "da-study-2": {
+      "url": "https://picsum.photos/seed/2563/600/400",
+      "hint": "auto-refresh dashboard"
+    },
+    "da-study-3": {
+      "url": "https://picsum.photos/seed/2564/600/400",
+      "hint": "regional profitability"
+    },
+    "da-study-4": {
+      "url": "https://picsum.photos/seed/2565/600/400",
+      "hint": "decline diagnosis"
+    },
+    "da-study-5": {
+      "url": "https://picsum.photos/seed/2566/600/400",
+      "hint": "dominance validation"
+    },
+    "da-study-6": {
+      "url": "https://picsum.photos/seed/2567/600/400",
+      "hint": "job filtering"
+    },
+    "da-study-7": {
+      "url": "https://picsum.photos/seed/2568/600/400",
+      "hint": "attendee profiling"
+    },
+    "da-study-8": {
+      "url": "https://picsum.photos/seed/2569/600/400",
+      "hint": "expense validation"
+    },
+    "da-study-9": {
+      "url": "https://picsum.photos/seed/2570/600/400",
+      "hint": "enterprise forecasting"
+    },
+    "da-study-10": {
+      "url": "https://picsum.photos/seed/2571/600/400",
+      "hint": "market intelligence"
+    },
+    "da-study-11": {
+      "url": "https://picsum.photos/seed/2572/600/400",
+      "hint": "debugging dialogue"
+    },
+    "da-study-12": {
+      "url": "https://picsum.photos/seed/2573/600/400",
+      "hint": "grouping logic"
+    },
+    "da-study-13": {
+      "url": "https://picsum.photos/seed/2574/600/400",
+      "hint": "etl spreadsheet"
+    },
+    "da-study-14": {
+      "url": "https://picsum.photos/seed/2575/600/400",
+      "hint": "secure workflows"
+    },
+    "da-study-15": {
+      "url": "https://picsum.photos/seed/2576/600/400",
+      "hint": "business recommendations"
+    },
+    "da-community-1": {
+      "url": "https://picsum.photos/seed/2577/600/400",
+      "hint": "troubleshooting threads"
+    },
+    "da-community-2": {
+      "url": "https://picsum.photos/seed/2578/600/400",
+      "hint": "dax libraries"
+    },
+    "da-community-3": {
+      "url": "https://picsum.photos/seed/2579/600/400",
+      "hint": "auto-refresh templates"
+    },
+    "da-community-4": {
+      "url": "https://picsum.photos/seed/2580/600/400",
+      "hint": "eda notebooks"
+    },
+    "da-community-5": {
+      "url": "https://picsum.photos/seed/2581/600/400",
+      "hint": "superstore templates"
+    },
+    "da-community-6": {
+      "url": "https://picsum.photos/seed/2582/600/400",
+      "hint": "forecasting playbooks"
+    },
+    "da-community-7": {
+      "url": "https://picsum.photos/seed/2583/600/400",
+      "hint": "prompt packs"
+    },
+    "da-community-8": {
+      "url": "https://picsum.photos/seed/2584/600/400",
+      "hint": "troubleshooting flows"
+    },
+    "da-community-9": {
+      "url": "https://picsum.photos/seed/2585/600/400",
+      "hint": "analysis threads"
+    },
+    "da-community-10": {
+      "url": "https://picsum.photos/seed/2586/600/400",
+      "hint": "html auto-refresh"
+    },
+    "da-community-11": {
+      "url": "https://picsum.photos/seed/2587/600/400",
+      "hint": "ai dashboards"
+    },
+    "da-community-12": {
+      "url": "https://picsum.photos/seed/2588/600/400",
+      "hint": "ethics frameworks"
+    },
+    "da-community-13": {
+      "url": "https://picsum.photos/seed/2589/600/400",
+      "hint": "error-handling prompts"
+    },
+    "da-community-14": {
+      "url": "https://picsum.photos/seed/2590/600/400",
+      "hint": "spreadsheet demos"
+    },
+    "da-community-15": {
+      "url": "https://picsum.photos/seed/2591/600/400",
+      "hint": "job dashboards"
+    },
+    "da-challenge-1": {
+      "url": "https://picsum.photos/seed/2592/600/400",
+      "hint": "raw dataset"
+    },
+    "da-challenge-2": {
+      "url": "https://picsum.photos/seed/2593/600/400",
+      "hint": "detect hallucinations"
+    },
+    "da-challenge-3": {
+      "url": "https://picsum.photos/seed/2594/600/400",
+      "hint": "eda framework"
+    },
+    "da-challenge-4": {
+      "url": "https://picsum.photos/seed/2595/600/400",
+      "hint": "business questions"
+    },
+    "da-challenge-5": {
+      "url": "https://picsum.photos/seed/2596/600/400",
+      "hint": "ai charts"
+    },
+    "da-challenge-6": {
+      "url": "https://picsum.photos/seed/2597/600/400",
+      "hint": "validate output"
+    },
+    "da-challenge-7": {
+      "url": "https://picsum.photos/seed/2598/600/400",
+      "hint": "traceability document"
+    },
+    "da-challenge-8": {
+      "url": "https://picsum.photos/seed/2599/600/400",
+      "hint": "unstructured prompts"
+    },
+    "da-challenge-9": {
+      "url": "https://picsum.photos/seed/2600/600/400",
+      "hint": "forecast data"
+    },
+    "da-challenge-10": {
+      "url": "https://picsum.photos/seed/2601/600/400",
+      "hint": "reproduce analysis"
+    },
+    "da-challenge-11": {
+      "url": "https://picsum.photos/seed/2602/600/400",
+      "hint": "fix dax"
+    },
+    "da-challenge-12": {
+      "url": "https://picsum.photos/seed/2603/600/400",
+      "hint": "grouped tables"
+    },
+    "da-challenge-13": {
+      "url": "https://picsum.photos/seed/2604/600/400",
+      "hint": "matplotlib charts"
+    },
+    "da-challenge-14": {
+      "url": "https://picsum.photos/seed/2605/600/400",
+      "hint": "faulty assumptions"
+    },
+    "da-challenge-15": {
+      "url": "https://picsum.photos/seed/2606/600/400",
+      "hint": "business recommendations"
+    },
+    "da-trend-1": {
+      "url": "https://picsum.photos/seed/2607/600/400",
+      "hint": "context-aware tools"
+    },
+    "da-trend-2": {
+      "url": "https://picsum.photos/seed/2608/600/400",
+      "hint": "conversational bi"
+    },
+    "da-trend-3": {
+      "url": "https://picsum.photos/seed/2609/600/400",
+      "hint": "notebook ai"
+    },
+    "da-trend-4": {
+      "url": "https://picsum.photos/seed/2610/600/400",
+      "hint": "second analyst"
+    },
+    "da-trend-5": {
+      "url": "https://picsum.photos/seed/2611/600/400",
+      "hint": "automated insight"
+    },
+    "da-trend-6": {
+      "url": "https://picsum.photos/seed/2612/600/400",
+      "hint": "no-code forecasting"
+    },
+    "da-trend-7": {
+      "url": "https://picsum.photos/seed/2613/600/400",
+      "hint": "fast debugging"
+    },
+    "da-trend-8": {
+      "url": "https://picsum.photos/seed/2614/600/400",
+      "hint": "analyst review"
+    },
+    "da-trend-9": {
+      "url": "https://picsum.photos/seed/2615/600/400",
+      "hint": "embedded ai"
+    },
+    "da-trend-10": {
+      "url": "https://picsum.photos/seed/2616/600/400",
+      "hint": "ai-native spreadsheets"
+    },
+    "da-trend-11": {
+      "url": "https://picsum.photos/seed/2617/600/400",
+      "hint": "browser big-data"
+    },
+    "da-trend-12": {
+      "url": "https://picsum.photos/seed/2618/600/400",
+      "hint": "multi-model analysis"
+    },
+    "da-trend-13": {
+      "url": "https://picsum.photos/seed/2619/600/400",
+      "hint": "verified data"
+    },
+    "da-trend-14": {
+      "url": "https://picsum.photos/seed/2620/600/400",
+      "hint": "prompt engineering"
+    },
+    "da-trend-15": {
+      "url": "https://picsum.photos/seed/2621/600/400",
+      "hint": "ai analytics"
     }
   }
 }
