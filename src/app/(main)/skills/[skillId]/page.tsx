@@ -61,6 +61,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
   const isMarketingAds = skill.id === 'marketing-ads';
   const isSocialMedia = skill.id === 'social-media';
   const isDataAnalysis = skill.id === 'data-analysis';
+  const isPresentationsDocs = skill.id === 'presentations-docs';
 
 
   return (
@@ -99,6 +100,11 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
                 <div className="flex flex-col" style={{lineHeight: '1'}}>
                     <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Data Analysis</h1>
                     <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
+                </div>
+            ) : isPresentationsDocs ? (
+                 <div className="flex flex-col" style={{lineHeight: '1'}}>
+                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>AI for Presentations</h1>
+                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>& Documents</h1>
                 </div>
             ) : (
                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
