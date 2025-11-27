@@ -19,7 +19,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs') {
     // These pages have dedicated files
     notFound();
   }
@@ -56,14 +56,6 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     WebkitTextFillColor: 'transparent',
   };
 
-  const isAutomationGeneration = skill.id === 'automation-generation';
-  const isContentWriting = skill.id === 'content-writing';
-  const isMarketingAds = skill.id === 'marketing-ads';
-  const isSocialMedia = skill.id === 'social-media';
-  const isDataAnalysis = skill.id === 'data-analysis';
-  const isPresentationsDocs = skill.id === 'presentations-docs';
-
-
   return (
     <div className="space-y-12">
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
@@ -76,42 +68,9 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-            {isAutomationGeneration ? (
-              <div className="flex flex-col" style={{lineHeight: '1'}}>
-                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Automation</h1>
-                <h1 className="font-wordmark text-6xl md:text-7xl" style={titleStyle}>Generation</h1>
-              </div>
-            ) : isContentWriting ? (
-              <div className="flex flex-col" style={{lineHeight: '1'}}>
-                <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Content Writing</h1>
-                <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
-              </div>
-            ) : isMarketingAds ? (
-                <div className="flex flex-col" style={{lineHeight: '1'}}>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>AI for Marketing</h1>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>& Ads</h1>
-                </div>
-            ) : isSocialMedia ? (
-                <div className="flex flex-col" style={{lineHeight: '1'}}>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>AI for Social</h1>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Media Content</h1>
-                </div>
-            ) : isDataAnalysis ? (
-                <div className="flex flex-col" style={{lineHeight: '1'}}>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Data Analysis</h1>
-                    <h2 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>with AI</h2>
-                </div>
-            ) : isPresentationsDocs ? (
-                 <div className="flex flex-col" style={{lineHeight: '1'}}>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>AI for</h1>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>Presentations</h1>
-                    <h1 className="font-wordmark text-5xl md:text-6xl" style={titleStyle}>&amp; Documents</h1>
-                </div>
-            ) : (
-               <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
-                {skill.name}
+            <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
+              {skill.name}
             </h1>
-            )}
         </div>
       </div>
 
@@ -133,3 +92,5 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     </div>
   );
 }
+
+    

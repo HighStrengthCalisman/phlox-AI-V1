@@ -44,8 +44,8 @@ export type Course = {
   skill: string;
   type: 'horizontal' | 'circle';
   badge?: string;
-  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'tools-needed' | 'tools-needed-voice' | 'tools-needed-vg' | 'tools-needed-ag' | 'tools-needed-cw' | 'tools-needed-marketing' | 'tools-needed-social' | 'tools-needed-da';
-  toolCategory?: 'design' | 'research' | 'testing' | 'ai' | 'core' | 'services' | 'essentials' | 'scaling' | 'analytics' | 'primary-video' | 'primary-image' | 'support' | 'reference' | 'hardware' | 'core-ai' | 'technical' | 'multimodal-tools' | 'landing-page' | 'ai-copywriting' | 'platforms' | 'creativity' | 'infrastructure' | 'ai-model' | 'brand-voice' | 'transcription' | 'production' | 'ai-models' | 'bi-visualization' | 'programming-analysis' | 'spreadsheet-data' | 'infra-support';
+  category?: 'basics' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'tools-needed' | 'tools-needed-voice' | 'tools-needed-vg' | 'tools-needed-ag' | 'tools-needed-cw' | 'tools-needed-marketing' | 'tools-needed-social' | 'tools-needed-da' | 'tools-needed-pd';
+  toolCategory?: 'design' | 'research' | 'testing' | 'ai' | 'core' | 'services' | 'essentials' | 'scaling' | 'analytics' | 'primary-video' | 'primary-image' | 'support' | 'reference' | 'hardware' | 'core-ai' | 'technical' | 'multimodal-tools' | 'landing-page' | 'ai-copywriting' | 'platforms' | 'creativity' | 'infrastructure' | 'ai-model' | 'brand-voice' | 'transcription' | 'production' | 'ai-models' | 'bi-visualization' | 'programming-analysis' | 'spreadsheet-data' | 'infra-support' | 'presentation-design' | 'document-creation' | 'research-analysis' | 'visual-asset-tools';
 };
 
 export type Note = {
@@ -55,7 +55,7 @@ export type Note = {
   price: number;
   content: string;
   badge?: string;
-  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'core' | 'software' | 'beginner-tutorials' | 'mini-projects' | 'case-studies' | 'community-creations' | 'skill-challenges' | 'trends-updates' | 'beginner-tutorials-voice' | 'mini-projects-voice' | 'case-studies-voice' | 'community-creations-voice' | 'skill-challenges-voice' | 'trends-updates-voice' | 'beginner-tutorials-vg' | 'mini-projects-vg' | 'case-studies-vg' | 'community-creations-vg' | 'skill-challenges-vg' | 'trends-updates-vg' | 'beginner-tutorials-ag' | 'mini-projects-ag' | 'case-studies-ag' | 'community-creations-ag' | 'skill-challenges-ag' | 'trends-updates-ag' | 'beginner-tutorials-cw-mega' | 'mini-projects-cw-mega' | 'case-studies-cw-mega' | 'community-creations-cw-mega' | 'skill-challenges-cw-mega' | 'trends-updates-cw-mega' | 'beginner-tutorials-marketing' | 'mini-projects-marketing' | 'case-studies-marketing' | 'community-creations-marketing' | 'skill-challenges-marketing' | 'trends-updates-marketing' | 'beginner-tutorials-social' | 'mini-projects-social' | 'case-studies-social' | 'community-creations-social' | 'skill-challenges-social' | 'trends-updates-social' | 'beginner-tutorials-da' | 'mini-projects-da' | 'case-studies-da' | 'community-creations-da' | 'skill-challenges-da' | 'trends-updates-da';
+  category?: 'basics' | 'pro-tips' | 'community' | 'demanded' | 'tools' | 'projects' | 'career' | 'next' | 'core' | 'software' | 'beginner-tutorials' | 'mini-projects' | 'case-studies' | 'community-creations' | 'skill-challenges' | 'trends-updates' | 'beginner-tutorials-voice' | 'mini-projects-voice' | 'case-studies-voice' | 'community-creations-voice' | 'skill-challenges-voice' | 'trends-updates-voice' | 'beginner-tutorials-vg' | 'mini-projects-vg' | 'case-studies-vg' | 'community-creations-vg' | 'skill-challenges-vg' | 'trends-updates-vg' | 'beginner-tutorials-ag' | 'mini-projects-ag' | 'case-studies-ag' | 'community-creations-ag' | 'skill-challenges-ag' | 'trends-updates-ag' | 'beginner-tutorials-cw-mega' | 'mini-projects-cw-mega' | 'case-studies-cw-mega' | 'community-creations-cw-mega' | 'skill-challenges-cw-mega' | 'trends-updates-cw-mega' | 'beginner-tutorials-marketing' | 'mini-projects-marketing' | 'case-studies-marketing' | 'community-creations-marketing' | 'skill-challenges-marketing' | 'trends-updates-marketing' | 'beginner-tutorials-social' | 'mini-projects-social' | 'case-studies-social' | 'community-creations-social' | 'skill-challenges-social' | 'trends-updates-social' | 'beginner-tutorials-da' | 'mini-projects-da' | 'case-studies-da' | 'community-creations-da' | 'skill-challenges-da' | 'trends-updates-da' | 'beginner-tutorials-pd' | 'mini-projects-pd' | 'case-studies-pd' | 'community-creations-pd' | 'skill-challenges-pd' | 'trends-updates-pd';
   subCategory?: string;
 };
 
@@ -79,3 +79,5 @@ export const ALL_SKILLS = [
   'AI for E-Commerce',
   'AI for Everyday Life',
 ];
+
+    

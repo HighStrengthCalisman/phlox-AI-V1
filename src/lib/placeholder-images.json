@@ -687,6 +687,82 @@
     "da-tool-23": {
       "url": "https://picsum.photos/seed/2423/200/200",
       "hint": "prompt library"
+    },
+    "pd-tool-1": {
+      "url": "https://picsum.photos/seed/2601/200/200",
+      "hint": "gamma logo"
+    },
+    "pd-tool-2": {
+      "url": "https://picsum.photos/seed/2602/200/200",
+      "hint": "chatgpt logo"
+    },
+    "pd-tool-3": {
+      "url": "https://picsum.photos/seed/2603/200/200",
+      "hint": "canva logo"
+    },
+    "pd-tool-4": {
+      "url": "https://picsum.photos/seed/2604/200/200",
+      "hint": "google slides"
+    },
+    "pd-tool-5": {
+      "url": "https://picsum.photos/seed/2605/200/200",
+      "hint": "tome logo"
+    },
+    "pd-tool-6": {
+      "url": "https://picsum.photos/seed/2606/200/200",
+      "hint": "beautiful ai"
+    },
+    "pd-tool-7": {
+      "url": "https://picsum.photos/seed/2607/200/200",
+      "hint": "notion logo"
+    },
+    "pd-tool-8": {
+      "url": "https://picsum.photos/seed/2608/200/200",
+      "hint": "long-form writing"
+    },
+    "pd-tool-9": {
+      "url": "https://picsum.photos/seed/2609/200/200",
+      "hint": "claude logo"
+    },
+    "pd-tool-10": {
+      "url": "https://picsum.photos/seed/2610/200/200",
+      "hint": "google docs"
+    },
+    "pd-tool-11": {
+      "url": "https://picsum.photos/seed/2611/200/200",
+      "hint": "coda logo"
+    },
+    "pd-tool-12": {
+      "url": "https://picsum.photos/seed/2612/200/200",
+      "hint": "perplexity logo"
+    },
+    "pd-tool-13": {
+      "url": "https://picsum.photos/seed/2613/200/200",
+      "hint": "consensus logo"
+    },
+    "pd-tool-14": {
+      "url": "https://picsum.photos/seed/2614/200/200",
+      "hint": "elicit logo"
+    },
+    "pd-tool-15": {
+      "url": "https://picsum.photos/seed/2615/200/200",
+      "hint": "web explorer"
+    },
+    "pd-tool-16": {
+      "url": "https://picsum.photos/seed/2616/200/200",
+      "hint": "midjourney logo"
+    },
+    "pd-tool-17": {
+      "url": "https://picsum.photos/seed/2617/200/200",
+      "hint": "stable diffusion"
+    },
+    "pd-tool-18": {
+      "url": "https://picsum.photos/seed/2618/200/200",
+      "hint": "canva ai"
+    },
+    "pd-tool-19": {
+      "url": "https://picsum.photos/seed/2619/200/200",
+      "hint": "stock photos"
     }
   },
   "skills": {
@@ -749,6 +825,10 @@
     "data-analysis": {
       "url": "https://picsum.photos/seed/414/800/600",
       "hint": "data charts"
+    },
+    "presentations-docs": {
+      "url": "https://picsum.photos/seed/415/800/600",
+      "hint": "presentation slides"
     }
   },
   "notes": {
@@ -3595,6 +3675,214 @@
     "da-trend-15": {
       "url": "https://picsum.photos/seed/2621/600/400",
       "hint": "ai analytics"
+    },
+    "pd-beginner-1": {
+      "url": "https://picsum.photos/seed/2701/600/400",
+      "hint": "ai presentation"
+    },
+    "pd-beginner-2": {
+      "url": "https://picsum.photos/seed/2702/600/400",
+      "hint": "ai prompt"
+    },
+    "pd-beginner-3": {
+      "url": "https://picsum.photos/seed/2703/600/400",
+      "hint": "slide content"
+    },
+    "pd-beginner-4": {
+      "url": "https://picsum.photos/seed/2704/600/400",
+      "hint": "ai writing"
+    },
+    "pd-beginner-5": {
+      "url": "https://picsum.photos/seed/2705/600/400",
+      "hint": "pdf analysis"
+    },
+    "pd-beginner-6": {
+      "url": "https://picsum.photos/seed/2706/600/400",
+      "hint": "storytelling framework"
+    },
+    "pd-beginner-7": {
+      "url": "https://picsum.photos/seed/2707/600/400",
+      "hint": "ai storyline"
+    },
+    "pd-beginner-8": {
+      "url": "https://picsum.photos/seed/2708/600/400",
+      "hint": "slide layout"
+    },
+    "pd-project-1": {
+      "url": "https://picsum.photos/seed/2709/600/400",
+      "hint": "pitch deck"
+    },
+    "pd-project-2": {
+      "url": "https://picsum.photos/seed/2710/600/400",
+      "hint": "pdf summary"
+    },
+    "pd-project-3": {
+      "url": "https://picsum.photos/seed/2711/600/400",
+      "hint": "presentation storyline"
+    },
+    "pd-project-4": {
+      "url": "https://picsum.photos/seed/2712/600/400",
+      "hint": "stock photos"
+    },
+    "pd-study-1": {
+      "url": "https://picsum.photos/seed/2713/600/400",
+      "hint": "market pitch"
+    },
+    "pd-study-2": {
+      "url": "https://picsum.photos/seed/2714/600/400",
+      "hint": "brand expansion"
+    },
+    "pd-study-3": {
+      "url": "https://picsum.photos/seed/2715/600/400",
+      "hint": "market evaluation"
+    },
+    "pd-study-4": {
+      "url": "https://picsum.photos/seed/2716/600/400",
+      "hint": "market scorecard"
+    },
+    "pd-study-5": {
+      "url": "https://picsum.photos/seed/2717/600/400",
+      "hint": "five forces"
+    },
+    "pd-study-6": {
+      "url": "https://picsum.photos/seed/2718/600/400",
+      "hint": "product prioritization"
+    },
+    "pd-study-7": {
+      "url": "https://picsum.photos/seed/2719/600/400",
+      "hint": "investment deck"
+    },
+    "pd-study-8": {
+      "url": "https://picsum.photos/seed/2720/600/400",
+      "hint": "executive summary"
+    },
+    "pd-study-9": {
+      "url": "https://picsum.photos/seed/2721/600/400",
+      "hint": "consulting storytelling"
+    },
+    "pd-study-10": {
+      "url": "https://picsum.photos/seed/2722/600/400",
+      "hint": "pitch deck"
+    },
+    "pd-community-1": {
+      "url": "https://picsum.photos/seed/2723/600/400",
+      "hint": "consulting deck"
+    },
+    "pd-community-2": {
+      "url": "https://picsum.photos/seed/2724/600/400",
+      "hint": "market research"
+    },
+    "pd-community-3": {
+      "url": "https://picsum.photos/seed/2725/600/400",
+      "hint": "product strategy"
+    },
+    "pd-community-4": {
+      "url": "https://picsum.photos/seed/2726/600/400",
+      "hint": "startup fundraising"
+    },
+    "pd-community-5": {
+      "url": "https://picsum.photos/seed/2727/600/400",
+      "hint": "business proposal"
+    },
+    "pd-community-6": {
+      "url": "https://picsum.photos/seed/2728/600/400",
+      "hint": "seo strategy"
+    },
+    "pd-community-7": {
+      "url": "https://picsum.photos/seed/2729/600/400",
+      "hint": "country expansion"
+    },
+    "pd-community-8": {
+      "url": "https://picsum.photos/seed/2730/600/400",
+      "hint": "student presentation"
+    },
+    "pd-community-9": {
+      "url": "https://picsum.photos/seed/2731/600/400",
+      "hint": "stock photo"
+    },
+    "pd-community-10": {
+      "url": "https://picsum.photos/seed/2732/600/400",
+      "hint": "board deck"
+    },
+    "pd-challenge-1": {
+      "url": "https://picsum.photos/seed/2733/600/400",
+      "hint": "research pitch"
+    },
+    "pd-challenge-2": {
+      "url": "https://picsum.photos/seed/2734/600/400",
+      "hint": "market analysis"
+    },
+    "pd-challenge-3": {
+      "url": "https://picsum.photos/seed/2735/600/400",
+      "hint": "validate data"
+    },
+    "pd-challenge-4": {
+      "url": "https://picsum.photos/seed/2736/600/400",
+      "hint": "report to"
+    },
+    "pd-challenge-5": {
+      "url": "https://picsum.photos/seed/2737/600/400",
+      "hint": "reduce report"
+    },
+    "pd-challenge-6": {
+      "url": "https://picsum.photos/seed/2738/600/400",
+      "hint": "seqa framework"
+    },
+    "pd-challenge-7": {
+      "url": "https://picsum.photos/seed/2739/600/400",
+      "hint": "consulting deck"
+    },
+    "pd-challenge-8": {
+      "url": "https://picsum.photos/seed/2740/600/400",
+      "hint": "replace images"
+    },
+    "pd-challenge-9": {
+      "url": "https://picsum.photos/seed/2741/600/400",
+      "hint": "insight-led titles"
+    },
+    "pd-challenge-10": {
+      "url": "https://picsum.photos/seed/2742/600/400",
+      "hint": "executive quality"
+    },
+    "pd-trend-1": {
+      "url": "https://picsum.photos/seed/2743/600/400",
+      "hint": "decision-making"
+    },
+    "pd-trend-2": {
+      "url": "https://picsum.photos/seed/2744/600/400",
+      "hint": "deep research"
+    },
+    "pd-trend-3": {
+      "url": "https://picsum.photos/seed/2745/600/400",
+      "hint": "research automation"
+    },
+    "pd-trend-4": {
+      "url": "https://picsum.photos/seed/2746/600/400",
+      "hint": "business strategy"
+    },
+    "pd-trend-5": {
+      "url": "https://picsum.photos/seed/2747/600/400",
+      "hint": "insight generation"
+    },
+    "pd-trend-6": {
+      "url": "https://picsum.photos/seed/2748/600/400",
+      "hint": "story generation"
+    },
+    "pd-trend-7": {
+      "url": "https://picsum.photos/seed/2749/600/400",
+      "hint": "human-in-the-loop"
+    },
+    "pd-trend-8": {
+      "url": "https://picsum.photos/seed/2750/600/400",
+      "hint": "research analyst"
+    },
+    "pd-trend-9": {
+      "url": "https://picsum.photos/seed/2751/600/400",
+      "hint": "consulting framework"
+    },
+    "pd-trend-10": {
+      "url": "https://picsum.photos/seed/2752/600/400",
+      "hint": "market expansion"
     }
   }
 }
