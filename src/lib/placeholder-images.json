@@ -829,6 +829,38 @@
     "presentations-docs": {
       "url": "https://picsum.photos/seed/415/800/600",
       "hint": "presentation slides"
+    },
+    "chatbot-creation": {
+      "url": "https://picsum.photos/seed/416/800/600",
+      "hint": "chat bot"
+    },
+    "business-productivity": {
+      "url": "https://picsum.photos/seed/417/800/600",
+      "hint": "business graph"
+    },
+    "research-learning": {
+      "url": "https://picsum.photos/seed/418/800/600",
+      "hint": "research books"
+    },
+    "personal-branding": {
+      "url": "https://picsum.photos/seed/419/800/600",
+      "hint": "personal logo"
+    },
+    "video-editing": {
+      "url": "https://picsum.photos/seed/420/800/600",
+      "hint": "video timeline"
+    },
+    "music-audio": {
+      "url": "https://picsum.photos/seed/421/800/600",
+      "hint": "sound waves"
+    },
+    "e-commerce": {
+      "url": "https://picsum.photos/seed/422/800/600",
+      "hint": "online shopping"
+    },
+    "everyday-life": {
+      "url": "https://picsum.photos/seed/423/800/600",
+      "hint": "daily routine"
     }
   },
   "notes": {
