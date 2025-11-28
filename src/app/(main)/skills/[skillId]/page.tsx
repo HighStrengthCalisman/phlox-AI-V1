@@ -56,6 +56,62 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     WebkitTextFillColor: 'transparent',
   };
 
+  const renderTitle = () => {
+    if (skill.id === 'social-media') {
+      return (
+        <>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>AI for Social</h1>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>Media Content</h1>
+        </>
+      )
+    }
+     if (skill.id === 'data-analysis') {
+      return (
+        <>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>Data Analysis</h1>
+          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>with AI</h1>
+        </>
+      )
+    }
+     if (skill.id === 'presentations-docs') {
+      return (
+        <div className="flex flex-col" style={{lineHeight: '1'}}>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for</h1>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>Presentations</h1>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>&amp; Documents</h1>
+        </div>
+      )
+    }
+    if (skill.id === 'chatbot-creation') {
+        return (
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>
+                {skill.name}
+            </h1>
+        )
+    }
+    if (skill.id === 'business-productivity') {
+        return (
+            <>
+                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>AI in Business</h1>
+                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>& Productivity</h1>
+            </>
+        )
+    }
+    if (skill.id === 'marketing-ads') {
+        return (
+            <>
+                <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for Marketing</h1>
+                <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>& Ads</h1>
+            </>
+        )
+    }
+    return (
+        <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
+          {skill.name}
+        </h1>
+    )
+  }
+
   return (
     <div className="space-y-12">
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
@@ -68,9 +124,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         />
         <div className="absolute inset-0 bg-gradient-to-t from-black via-black/80 to-transparent" />
         <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-full max-w-7xl px-8">
-            <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>
-              {skill.name}
-            </h1>
+            {renderTitle()}
         </div>
       </div>
 
