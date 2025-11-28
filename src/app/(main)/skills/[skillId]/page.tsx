@@ -23,7 +23,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation' || skill.id === 'business-productivity' || skill.id === 'research-learning') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation' || skill.id === 'business-productivity' || skill.id === 'research-learning' || skill.id === 'video-editing') {
     // These pages have dedicated files or special handling below
     notFound();
   }
@@ -34,7 +34,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
   const sections = [
     { title: 'Introduction', category: 'basics' },
     { title: 'Advanced Techniques', category: 'demanded' },
-    { title: 'Tools & Platforms', category: 'tools' },
+    { title: 'Tools &amp; Platforms', category: 'tools' },
     { title: 'Project-Based Learning', category: 'projects' },
     { title: 'Community Creations', category: 'community' },
     { title: 'Career Paths', category: 'career' },
@@ -72,8 +72,8 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
      if (skill.id === 'data-analysis') {
       return (
         <>
-          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>Data Analysis</h1>
-          <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>with AI</h1>
+          <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>Data Analysis</h1>
+          <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>with AI</h1>
         </>
       )
     }
@@ -97,7 +97,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         return (
             <>
                 <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>AI in Business</h1>
-                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>& Productivity</h1>
+                <h1 className="text-6xl md:text-7xl font-wordmark" style={titleStyle}>&amp; Productivity</h1>
             </>
         )
     }
@@ -105,7 +105,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
         return (
             <>
                 <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for Marketing</h1>
-                <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>& Ads</h1>
+                <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>&amp; Ads</h1>
             </>
         )
     }
@@ -170,5 +170,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     </div>
   );
 }
+
+    
 
     
