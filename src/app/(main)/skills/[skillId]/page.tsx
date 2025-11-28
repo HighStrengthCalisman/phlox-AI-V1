@@ -23,7 +23,7 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation' || skill.id === 'business-productivity') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation' || skill.id === 'business-productivity' || skill.id === 'research-learning') {
     // These pages have dedicated files or special handling below
     notFound();
   }
@@ -114,6 +114,14 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
           <>
             <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for Research</h1>
             <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>&amp; Learning</h1>
+          </>
+      )
+    }
+     if (skill.id === 'video-editing') {
+      return (
+          <>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for Video Editing</h1>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>&amp; Motion Graphics</h1>
           </>
       )
     }
