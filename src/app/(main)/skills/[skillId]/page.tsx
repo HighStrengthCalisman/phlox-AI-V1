@@ -10,16 +10,20 @@ import React from 'react';
 import { ContentCarousel } from '@/components/home/ContentCarousel';
 import type { Skill } from '@/lib/types';
 import { cn } from '@/lib/utils';
+import { useRouter } from 'next/navigation';
+import { Button } from '@/components/ui/button';
+import { ArrowLeft } from 'lucide-react';
 
 export default function SkillPage({ params }: { params: { skillId: string } }) {
   const resolvedParams = React.use(params);
+  const router = useRouter();
   const skill = skills.find(s => s.id === resolvedParams.skillId) as Skill | undefined;
 
   if (!skill) {
     notFound();
   }
   
-  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation') {
+  if (skill.id === 'vibecoding' || skill.id === 'uiux' || skill.id === 'voice-ai' || skill.id === 'visual-generation' || skill.id === 'automation-generation' || skill.id === 'content-writing' || skill.id === 'marketing-ads' || skill.id === 'social-media' || skill.id === 'data-analysis' || skill.id === 'presentations-docs' || skill.id === 'chatbot-creation' || skill.id === 'business-productivity') {
     // These pages have dedicated files or special handling below
     notFound();
   }
@@ -115,6 +119,10 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
   return (
     <div className="space-y-12">
       <div className="relative h-[350px] w-screen overflow-hidden -translate-x-1/2 left-1/2 -mt-8">
+        <Button variant="ghost" size="icon" className="absolute top-6 left-4 z-10" onClick={() => router.back()}>
+            <ArrowLeft className="w-6 h-6 text-white" />
+            <span className="sr-only">Back</span>
+        </Button>
         <Image
           src={heroImage.url}
           alt={skill.name}
