@@ -111,9 +111,10 @@ export default function SkillPage({ params }: { params: { skillId: string } }) {
     }
      if (skill.id === 'research-learning') {
       return (
-          <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>
-              {skill.name}
-          </h1>
+          <>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>AI for Research</h1>
+            <h1 className="text-5xl md:text-6xl font-wordmark" style={titleStyle}>&amp; Learning</h1>
+          </>
       )
     }
     return (
